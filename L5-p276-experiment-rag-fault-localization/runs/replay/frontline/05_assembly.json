@@ -1,0 +1,23 @@
+{
+  "received": [
+    "W-LW-v2",
+    "W-LW-v1",
+    "FAQ-MX72-11",
+    "S-LW-819",
+    "P-MX72-r3"
+  ],
+  "kept": [
+    "W-LW-v2",
+    "W-LW-v1",
+    "S-LW-819",
+    "P-MX72-r3"
+  ],
+  "dropped": [
+    {
+      "doc_id": "FAQ-MX72-11",
+      "reason": "reference_only"
+    }
+  ],
+  "modified": [],
+  "a1_fields_delivered": null
+}

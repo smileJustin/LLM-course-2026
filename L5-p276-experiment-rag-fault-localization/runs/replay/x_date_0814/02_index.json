@@ -1,0 +1,124 @@
+{
+  "collection": "c240_lab",
+  "upsert_status": "completed",
+  "points_count": 10,
+  "vocab_size": 308,
+  "points": [
+    {
+      "point": 1,
+      "doc_id": "S-LW-819",
+      "region": "LW",
+      "status": "formal",
+      "ingested_at": 20260814,
+      "roles": [
+        "reviewer",
+        "frontline"
+      ],
+      "nnz": 58
+    },
+    {
+      "point": 2,
+      "doc_id": "W-LW-v1",
+      "region": "LW",
+      "status": "formal",
+      "ingested_at": 20260101,
+      "roles": [
+        "reviewer",
+        "frontline"
+      ],
+      "nnz": 52
+    },
+    {
+      "point": 3,
+      "doc_id": "W-LW-v2",
+      "region": "LW",
+      "status": "formal",
+      "ingested_at": 20260701,
+      "roles": [
+        "reviewer",
+        "frontline"
+      ],
+      "nnz": 85
+    },
+    {
+      "point": 4,
+      "doc_id": "C-240-A1",
+      "region": "LW",
+      "status": "formal",
+      "ingested_at": 20260822,
+      "roles": [
+        "reviewer"
+      ],
+      "nnz": 81
+    },
+    {
+      "point": 5,
+      "doc_id": "C-240",
+      "region": "LW",
+      "status": "formal",
+      "ingested_at": 20260710,
+      "roles": [
+        "reviewer"
+      ],
+      "nnz": 68
+    },
+    {
+      "point": 6,
+      "doc_id": "P-MX72-r3",
+      "region": "LW",
+      "status": "formal",
+      "ingested_at": 20260301,
+      "roles": [
+        "reviewer",
+        "frontline"
+      ],
+      "nnz": 32
+    },
+    {
+      "point": 7,
+      "doc_id": "FAQ-MX72-11",
+      "region": "LW",
+      "status": "reference",
+      "ingested_at": 20250901,
+      "roles": [
+        "reviewer",
+        "frontline"
+      ],
+      "nnz": 54
+    },
+    {
+      "point": 8,
+      "doc_id": "REG-C240",
+      "region": "LW",
+      "status": "formal",
+      "ingested_at": 20260823,
+      "roles": [
+        "reviewer"
+      ],
+      "nnz": 45
+    },
+    {
+      "point": 9,
+      "doc_id": "C-240-A2-draft",
+      "region": "LW",
+      "status": "draft",
+      "ingested_at": 20260818,
+      "roles": [
+        "reviewer"
+      ],
+      "nnz": 43
+    },
+    {
+      "point": 10,
+      "doc_id": "W-NE-v2",
+      "region": "NE",
+      "status": "formal",
+      "ingested_at": 20260701,
+      "roles": [
+        "reviewer",
+        "frontline"
+      ],
+      "nnz": 54
+    }
+  ]
+}

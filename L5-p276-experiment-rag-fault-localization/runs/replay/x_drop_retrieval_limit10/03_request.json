@@ -1,0 +1,15 @@
+{
+  "role": "reviewer",
+  "region": "LW",
+  "cutoff": 20260824,
+  "incident_date": "2026-08-20",
+  "limit": 10,
+  "must_not": [
+    "C-240-A1"
+  ],
+  "assembly_fault": null,
+  "evaluator_fault": null,
+  "scenario": "x_drop_retrieval_limit10",
+  "note": "保留排除项，只把 limit 提到 10",
+  "question": "合同 C-240 项下 MX72 设备 2026-08-20 在 LW 地区发生 F17 故障，已过保。维修由谁执行？零件费和现场工时费分别由谁承担？"
+}

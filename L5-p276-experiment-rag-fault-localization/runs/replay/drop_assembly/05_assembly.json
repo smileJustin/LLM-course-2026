@@ -1,0 +1,32 @@
+{
+  "received": [
+    "W-LW-v2",
+    "W-LW-v1",
+    "FAQ-MX72-11",
+    "C-240-A1",
+    "S-LW-819",
+    "C-240",
+    "P-MX72-r3",
+    "REG-C240"
+  ],
+  "kept": [
+    "W-LW-v2",
+    "W-LW-v1",
+    "S-LW-819",
+    "C-240",
+    "P-MX72-r3",
+    "REG-C240"
+  ],
+  "dropped": [
+    {
+      "doc_id": "FAQ-MX72-11",
+      "reason": "reference_only"
+    },
+    {
+      "doc_id": "C-240-A1",
+      "reason": "injected_assembly_drop"
+    }
+  ],
+  "modified": [],
+  "a1_fields_delivered": null
+}

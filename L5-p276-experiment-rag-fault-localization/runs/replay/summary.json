@@ -1,0 +1,270 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "platform": "linux",
+    "docling-slim": "2.148.0",
+    "qdrant-client": "1.20.0",
+    "haystack-ai": "3.4.1",
+    "python-docx": "1.2.0"
+  },
+  "scenarios": [
+    {
+      "scenario": "normal",
+      "note": "正常请求",
+      "index_points": 10,
+      "candidates": 8,
+      "evidence": 7,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": true,
+      "a1_in_evidence": true,
+      "a1_rank": 4,
+      "a1_score": 29.0,
+      "status": "answered",
+      "executor": "集团授权维修点",
+      "items": {
+        "零件费": "集团 4800",
+        "现场工时费": "客户 1200"
+      },
+      "missing": [],
+      "pending": []
+    },
+    {
+      "scenario": "drop_retrieval",
+      "note": "检索故障：查询多了排除 C-240-A1 的 must_not",
+      "index_points": 10,
+      "candidates": 7,
+      "evidence": 6,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": false,
+      "a1_in_evidence": false,
+      "a1_rank": null,
+      "a1_score": null,
+      "status": "missing_required_evidence",
+      "executor": "集团授权维修点",
+      "items": {},
+      "missing": [
+        "C-240-A1"
+      ],
+      "pending": [
+        "零件费承担方",
+        "现场工时费承担方"
+      ]
+    },
+    {
+      "scenario": "drop_assembly",
+      "note": "组包故障：assemble 丢弃 C-240-A1",
+      "index_points": 10,
+      "candidates": 8,
+      "evidence": 6,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": true,
+      "a1_in_evidence": false,
+      "a1_rank": 4,
+      "a1_score": 29.0,
+      "status": "missing_required_evidence",
+      "executor": "集团授权维修点",
+      "items": {},
+      "missing": [
+        "C-240-A1"
+      ],
+      "pending": [
+        "零件费承担方",
+        "现场工时费承担方"
+      ]
+    },
+    {
+      "scenario": "history_replay",
+      "note": "历史回放：可知截止日 08-21",
+      "index_points": 10,
+      "candidates": 6,
+      "evidence": 5,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": false,
+      "a1_in_evidence": false,
+      "a1_rank": null,
+      "a1_score": null,
+      "status": "registry_unconfirmed",
+      "executor": "集团授权维修点",
+      "items": {},
+      "missing": [],
+      "pending": [
+        "零件费承担方",
+        "现场工时费承担方"
+      ]
+    },
+    {
+      "scenario": "frontline",
+      "note": "售后一线身份",
+      "index_points": 10,
+      "candidates": 5,
+      "evidence": 4,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": false,
+      "a1_in_evidence": false,
+      "a1_rank": null,
+      "a1_score": null,
+      "status": "refer_to_reviewer",
+      "executor": null,
+      "items": {},
+      "missing": [],
+      "pending": [
+        "费用责任"
+      ]
+    },
+    {
+      "scenario": "x_drop_retrieval_limit10",
+      "note": "保留排除项，只把 limit 提到 10",
+      "index_points": 10,
+      "candidates": 7,
+      "evidence": 6,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": false,
+      "a1_in_evidence": false,
+      "a1_rank": null,
+      "a1_score": null,
+      "status": "missing_required_evidence",
+      "executor": "集团授权维修点",
+      "items": {},
+      "missing": [
+        "C-240-A1"
+      ],
+      "pending": [
+        "零件费承担方",
+        "现场工时费承担方"
+      ]
+    },
+    {
+      "scenario": "x_limit7",
+      "note": "正常过滤，只把 limit 从 8 改成 7",
+      "index_points": 10,
+      "candidates": 7,
+      "evidence": 6,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": true,
+      "a1_in_evidence": true,
+      "a1_rank": 4,
+      "a1_score": 29.0,
+      "status": "registry_unconfirmed",
+      "executor": "集团授权维修点",
+      "items": {},
+      "missing": [],
+      "pending": [
+        "零件费承担方",
+        "现场工时费承担方"
+      ]
+    },
+    {
+      "scenario": "x_date_0814",
+      "note": "事故日与工单同步移到 08-14",
+      "index_points": 10,
+      "candidates": 8,
+      "evidence": 7,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": true,
+      "a1_in_evidence": true,
+      "a1_rank": 4,
+      "a1_score": 29.0,
+      "status": "answered",
+      "executor": "集团授权维修点",
+      "items": {
+        "零件费": "客户 4800",
+        "现场工时费": "客户 1200"
+      },
+      "missing": [],
+      "pending": []
+    },
+    {
+      "scenario": "x_date_0815",
+      "note": "事故日与工单同步移到 08-15",
+      "index_points": 10,
+      "candidates": 8,
+      "evidence": 7,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": true,
+      "a1_in_evidence": true,
+      "a1_rank": 2,
+      "a1_score": 31.0,
+      "status": "answered",
+      "executor": "集团授权维修点",
+      "items": {
+        "零件费": "集团 4800",
+        "现场工时费": "客户 1200"
+      },
+      "missing": [],
+      "pending": []
+    },
+    {
+      "scenario": "x_strip_a1_start",
+      "note": "A1 进入证据包，但组包删掉了“故障日起”字段",
+      "index_points": 10,
+      "candidates": 8,
+      "evidence": 7,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": true,
+      "a1_in_evidence": true,
+      "a1_rank": 4,
+      "a1_score": 29.0,
+      "status": "missing_required_field",
+      "executor": "集团授权维修点",
+      "items": {},
+      "missing": [
+        "C-240-A1 字段：故障日起"
+      ],
+      "pending": [
+        "零件费承担方"
+      ]
+    },
+    {
+      "scenario": "x_readfault_0820",
+      "note": "读取故障：核验器不比较 A1 起始日，事故日 08-20",
+      "index_points": 10,
+      "candidates": 8,
+      "evidence": 7,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": true,
+      "a1_in_evidence": true,
+      "a1_rank": 4,
+      "a1_score": 29.0,
+      "status": "answered",
+      "executor": "集团授权维修点",
+      "items": {
+        "零件费": "集团 4800",
+        "现场工时费": "客户 1200"
+      },
+      "missing": [],
+      "pending": []
+    },
+    {
+      "scenario": "x_readfault_0814",
+      "note": "读取故障：核验器不比较 A1 起始日，事故日 08-14",
+      "index_points": 10,
+      "candidates": 8,
+      "evidence": 7,
+      "a1_point": 4,
+      "a1_in_index": true,
+      "a1_in_candidates": true,
+      "a1_in_evidence": true,
+      "a1_rank": 4,
+      "a1_score": 29.0,
+      "status": "answered",
+      "executor": "集团授权维修点",
+      "items": {
+        "零件费": "集团 4800",
+        "现场工时费": "客户 1200"
+      },
+      "missing": [],
+      "pending": []
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "filter": {
+    "must": {
+      "region": "LW",
+      "roles_any": [
+        "reviewer"
+      ],
+      "ingested_at_lte": 20260824,
+      "status_any": [
+        "formal",
+        "reference"
+      ]
+    },
+    "must_not": {
+      "doc_id": []
+    }
+  },
+  "limit": 8,
+  "query_nnz": 26,
+  "candidates": [
+    {
+      "rank": 1,
+      "point": 3,
+      "doc_id": "W-LW-v2",
+      "score": 32.0,
+      "status": "formal"
+    },
+    {
+      "rank": 2,
+      "point": 2,
+      "doc_id": "W-LW-v1",
+      "score": 31.0,
+      "status": "formal"
+    },
+    {
+      "rank": 3,
+      "point": 7,
+      "doc_id": "FAQ-MX72-11",
+      "score": 30.0,
+      "status": "reference"
+    },
+    {
+      "rank": 4,
+      "point": 4,
+      "doc_id": "C-240-A1",
+      "score": 29.0,
+      "status": "formal"
+    },
+    {
+      "rank": 5,
+      "point": 1,
+      "doc_id": "S-LW-819",
+      "score": 28.0,
+      "status": "formal"
+    },
+    {
+      "rank": 6,
+      "point": 5,
+      "doc_id": "C-240",
+      "score": 17.0,
+      "status": "formal"
+    },
+    {
+      "rank": 7,
+      "point": 6,
+      "doc_id": "P-MX72-r3",
+      "score": 9.0,
+      "status": "formal"
+    },
+    {
+      "rank": 8,
+      "point": 8,
+      "doc_id": "REG-C240",
+      "score": 4.0,
+      "status": "formal"
+    }
+  ]
+}
