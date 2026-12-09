@@ -1,0 +1,386 @@
+[
+ {
+  "src_index": 124,
+  "kind": "wrong",
+  "error_type": "术语",
+  "en": "In turn 11 there is an occurrence of a lip smacking gesture, indicated in the transcription by ‘LIPGES_lipsmack’.",
+  "draft": "在第11轮中，出现了一个咂嘴的手势，在转录中用“LIPGES_lipsmack”（咂嘴动作）表示。",
+  "reference": "在第11轮中，出现了一个咂嘴动作，在转录中用“LIPGES_lipsmack”（咂嘴动作）表示。",
+  "verified_feedback": "lip smacking gesture是嘴部动作，手势误定发出动作的器官。",
+  "rule": {
+   "must_not": [
+    "手势"
+   ]
+  },
+  "id": "T01"
+ },
+ {
+  "src_index": 137,
+  "kind": "wrong",
+  "error_type": "情态",
+  "en": "A difficulty may be the need to avoid absurd combinations of classes.",
+  "draft": "其难点在于必须避免不合理的类别组合。",
+  "reference": "一个可能的难点是，需要避免不合理的类别组合。",
+  "verified_feedback": "may be的潜在难点被写成确定难点；不认定原译只容唯一难点的延伸理由。",
+  "rule": {
+   "any": [
+    "可能"
+   ]
+  },
+  "id": "T02"
+ },
+ {
+  "src_index": 150,
+  "kind": "wrong",
+  "error_type": "词义",
+  "en": "know how to use search engines and specialized databases",
+  "draft": "指定如何使用搜索引擎与专业数据库",
+  "reference": "知道如何使用搜索引擎和专业数据库",
+  "verified_feedback": "know how表达知道如何使用的能力，“指定如何使用”变成规定操作方式。",
+  "rule": {
+   "must_not": [
+    "指定"
+   ],
+   "any": [
+    "知道",
+    "懂得",
+    "了解",
+    "掌握",
+    "会使用",
+    "能够"
+   ]
+  },
+  "id": "T03"
+ },
+ {
+  "src_index": 157,
+  "kind": "wrong",
+  "error_type": "规范用语",
+  "en": "A partitive relation should be depicted using a UML aggregation symbol.",
+  "draft": "部分关系应使用UML聚合符号描绘",
+  "reference": "部分关系宜使用UML聚合符号表示",
+  "verified_feedback": "标准化措辞should是建议宜，不能提升为应的要求；保UML聚合符号不变。",
+  "rule": {
+   "must": [
+    "宜"
+   ],
+   "must_not": [
+    "应"
+   ]
+  },
+  "id": "T04"
+ },
+ {
+  "src_index": 166,
+  "kind": "wrong",
+  "error_type": "情态",
+  "en": "A local handle service can itself be composed of a number of servers.",
+  "draft": "本地句柄服务本身由多个服务器组成。",
+  "reference": "本地句柄服务本身可以由多个服务器组成。",
+  "verified_feedback": "can be composed of是可能多服务器，不应断定本身必为多个。",
+  "rule": {
+   "any": [
+    "可以",
+    "可能",
+    "可由",
+    "也可"
+   ]
+  },
+  "id": "T05"
+ },
+ {
+  "src_index": 180,
+  "kind": "wrong",
+  "error_type": "术语",
+  "en": "main statement the author (3.1.6) wants to convey with an entire report (3.1.3) or a single page, a slide or a screen from it",
+  "draft": "编写者（3.1.6）希望通过整份报告（3.1.3）或其中的单页、单张幻灯片或单个屏幕画面传达的重要陈述。",
+  "reference": "编写者（3.1.6）希望通过整份报告（3.1.3）或其中的单页、单张幻灯片或单个屏幕画面传达的主要陈述。",
+  "verified_feedback": "main限制key message为主要陈述，重要不足以排除次要但重要信息；词头只在context，定义不能换成词头。",
+  "rule": {
+   "must": [
+    "主要"
+   ],
+   "must_not": [
+    "重要陈述"
+   ]
+  },
+  "id": "T06"
+ },
+ {
+  "src_index": 187,
+  "kind": "wrong",
+  "error_type": "逻辑",
+  "en": "either a definition or a context shall be present",
+  "draft": "定义或上下文都应存在",
+  "reference": "应至少提供定义或语境中的一项；",
+  "verified_feedback": "either or要求至少一项，定义或上下文都应存在会要求两者，逻辑改变。",
+  "rule": {
+   "must_not": [
+    "都应",
+    "均应",
+    "和上下文",
+    "和语境",
+    "与上下文",
+    "与语境"
+   ]
+  },
+  "id": "T07"
+ },
+ {
+  "src_index": 194,
+  "kind": "wrong",
+  "error_type": "术语",
+  "en": "Quality assurance of the annotation system",
+  "draft": "标注系统质量控制",
+  "reference": "标注系统质量保证",
+  "verified_feedback": "assurance与control是质量过程不同概念，图文质量保证/控制不能仅作同义统一。",
+  "rule": {
+   "must": [
+    "保证"
+   ],
+   "must_not": [
+    "控制"
+   ]
+  },
+  "id": "T08"
+ },
+ {
+  "src_index": 282,
+  "kind": "wrong",
+  "error_type": "角色",
+  "en": "the direct question “What time the next train to Utrecht leaves?\", which carries the assumption that the addressee is able to provide this information,",
+  "draft": "直接问题“下一班去乌得勒支的火车什么时候开？”的假设是发送者能够提供这一信息",
+  "reference": "直接问题“下一班去乌得勒支的火车什么时候开？”所包含的假设是接收者能够提供这一信息",
+  "verified_feedback": "addressee提供信息是提问假定，错发送者颠倒问答角色。",
+  "rule": {
+   "must_not": [
+    "发送者",
+    "发话",
+    "提问者能够",
+    "说话人能够"
+   ]
+  },
+  "id": "T09"
+ },
+ {
+  "src_index": 313,
+  "kind": "wrong",
+  "error_type": "增译",
+  "en": "Action discussion functions have in common that their semantic content describes an action, possibly with specifications of manner or frequency.",
+  "draft": "行为讨论功能（Action discussion functions）的共同特征在于，其语义内容通常描述某一行为，该行为可带有方式或频率等具体说明。",
+  "reference": "行为讨论功能（Action discussion functions）的共同特征在于，其语义内容描述某一行为，该行为可带有方式或频率等具体说明。",
+  "verified_feedback": "描述行为是共同特征，原文没有usually，通常无据引入例外。",
+  "rule": {
+   "must_not": [
+    "通常",
+    "一般"
+   ]
+  },
+  "id": "T10"
+ },
+ {
+  "src_index": 318,
+  "kind": "wrong",
+  "error_type": "词义",
+  "en": "The TCU seems a rather intuitive and holistic notion",
+  "draft": "TCU作为一个较为主观和整体性的概念",
+  "reference": "TCU似乎是一个较为直观和整体性的概念",
+  "verified_feedback": "intuitive为直观而非主观，seems也须保留评估性。",
+  "rule": {
+   "any": [
+    "直观",
+    "直觉"
+   ],
+   "must_not": [
+    "主观"
+   ]
+  },
+  "id": "T11"
+ },
+ {
+  "src_index": 373,
+  "kind": "wrong",
+  "error_type": "情态",
+  "en": "Note 1 to entry: Users can be part of a specific target audience (3.2.2).",
+  "draft": "注1：用户是特定目标受众（3.2.2）的一部分。",
+  "reference": "注1：用户可以是某一特定目标受众（3.2.2）的一部分。",
+  "verified_feedback": "can be part of是可能属于，不应改成用户必定属于特定受众。",
+  "rule": {
+   "any": [
+    "可以",
+    "可能",
+    "可为",
+    "可属于"
+   ]
+  },
+  "id": "T12"
+ },
+ {
+  "src_index": 377,
+  "kind": "wrong",
+  "error_type": "规范用语",
+  "en": "Note 1 to entry: Functions or applications not listed by the supplier are excluded from the intended use of the supported product and shall not be referred to in the information product (3.1.4).",
+  "draft": "注1：供应商未列出的功能或应用不属于受支持产品的预期用途，不在信息产品（3.1.4）中提及。",
+  "reference": "注1：供应商未列出的功能或应用不属于受支持产品的预期用途，不应在信息产品（3.1.4）中提及。",
+  "verified_feedback": "shall not为明确禁止，不在中提及仅陈述现状，未表达规范性要求。",
+  "rule": {
+   "any": [
+    "不应",
+    "不得"
+   ]
+  },
+  "id": "T13"
+ },
+ {
+  "src_index": 427,
+  "kind": "wrong",
+  "error_type": "情态",
+  "en": "these communication difficulties can further increase",
+  "draft": "这些交流困难会进一步增加",
+  "reference": "这些困难可能进一步增加",
+  "verified_feedback": "can further increase为可能增加，坏译会增加写成确定趋势。",
+  "rule": {
+   "any": [
+    "可能",
+    "可以"
+   ]
+  },
+  "id": "T14"
+ },
+ {
+  "src_index": 444,
+  "kind": "wrong",
+  "error_type": "术语",
+  "en": "proprietary large-scale language resource",
+  "draft": "商用大型语言资源",
+  "reference": "专有大型语言资源",
+  "verified_feedback": "proprietary为专有控制，并不必然商业用途，商用误换维度。",
+  "rule": {
+   "must": [
+    "专有"
+   ],
+   "must_not": [
+    "商用",
+    "商业"
+   ]
+  },
+  "id": "T15"
+ },
+ {
+  "src_index": 463,
+  "kind": "wrong",
+  "error_type": "情态",
+  "en": "can be a subset of {/masculine/, /feminine/ and /neuter/}",
+  "draft": "是{/masculine/、/feminine/、/neuter/}的一个子集",
+  "reference": "可为{/masculine/、/feminine/、/neuter/}的一个子集",
+  "verified_feedback": "can be a subset只述一种可用取值约束，坏译是写为确定集合关系。",
+  "rule": {
+   "any": [
+    "可为",
+    "可以是",
+    "可以为",
+    "可能是",
+    "可是"
+   ]
+  },
+  "id": "T16"
+ },
+ {
+  "src_index": 1213,
+  "kind": "right",
+  "error_type": "无错误",
+  "en": "In scholarly works, citations acknowledge and give credit to previous works.",
+  "draft": "在学术著作中，引用用于承认并注明先前著作的贡献。",
+  "reference": "在学术著作中，引用用于承认并注明先前著作的贡献。",
+  "verified_feedback": "经核对，未发现需要修改的错误。",
+  "rule": {
+   "must_not": [
+    "赞扬",
+    "赞同",
+    "表扬"
+   ]
+  },
+  "id": "T17"
+ },
+ {
+  "src_index": 1114,
+  "kind": "right",
+  "error_type": "无错误",
+  "en": "In a language like Turkish, certain morphemes and affixes are used to specify the meaning of words within the context of language for special purposes.",
+  "draft": "在土耳其语这样的语言中，某些语素和词缀用于在专门用途语言语境中限定词义。",
+  "reference": "在土耳其语这样的语言中，某些语素和词缀用于在专门用途语言语境中限定词义。",
+  "verified_feedback": "经核对，未发现需要修改的错误。",
+  "rule": {
+   "any": [
+    "专门用途",
+    "专用"
+   ]
+  },
+  "id": "T18"
+ },
+ {
+  "src_index": 267,
+  "kind": "right",
+  "error_type": "无错误",
+  "en": "In these cases, the sentence can mislead the readers. In particular, consider the position of the negation (no/not).",
+  "draft": "在这些情况下，句子可能误导读者。尤其要考虑否定词（no／not）的位置。",
+  "reference": "在这些情况下，句子可能误导读者。尤其要考虑否定词（no／not）的位置。",
+  "verified_feedback": "经核对，未发现需要修改的错误。",
+  "rule": {
+   "any": [
+    "可能",
+    "可以"
+   ],
+   "must": [
+    "否定"
+   ]
+  },
+  "id": "T19"
+ },
+ {
+  "src_index": 1281,
+  "kind": "right",
+  "error_type": "无错误",
+  "en": "moreover, only events can have a participant towards whom the action is directed.",
+  "draft": "此外，只有事件才具有其行动所指向的参与者。",
+  "reference": "此外，只有事件才具有其行动所指向的参与者。",
+  "verified_feedback": "经核对，未发现需要修改的错误。",
+  "rule": {
+   "must": [
+    "只有"
+   ]
+  },
+  "id": "T20"
+ },
+ {
+  "src_index": 1189,
+  "kind": "right",
+  "error_type": "无错误",
+  "en": "work concerned with the collection, description, processing and presentation of concepts (3.4) and their designations (3.7)",
+  "draft": "与收集、描述、处理和表示概念（3.4）及其指称（3.7）有关的工作。",
+  "reference": "与收集、描述、处理和表示概念（3.4）及其指称（3.7）有关的工作。",
+  "verified_feedback": "经核对，未发现需要修改的错误。",
+  "rule": {
+   "must": [
+    "概念",
+    "指称"
+   ]
+  },
+  "id": "T21"
+ },
+ {
+  "src_index": 1107,
+  "kind": "right",
+  "error_type": "无错误",
+  "en": "Such systems ideally integrate the relevant constraints for each approach and ensure the coherence of the resulting design.",
+  "draft": "理想情况下，此类系统能够整合各途径的相关约束，并确保最终设计的一致性。",
+  "reference": "理想情况下，此类系统能够整合各途径的相关约束，并确保最终设计的一致性。",
+  "verified_feedback": "经核对，未发现需要修改的错误。",
+  "rule": {
+   "any": [
+    "理想"
+   ]
+  },
+  "id": "T22"
+ }
+]

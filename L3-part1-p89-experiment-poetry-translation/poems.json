@@ -1,0 +1,54 @@
+{
+ "examples": [
+  {"title": "李商隐《夜雨寄北》", "zh": "君问归期未有期，巴山夜雨涨秋池。\n何当共剪西窗烛，却话巴山夜雨时。",
+   "en": "You ask when I will return; no date has yet been set.\nNight rain on Mount Ba swells the autumn pools.\nWhen shall we trim the candle together by the west window\nAnd talk of this hour of night rain on Mount Ba?"},
+  {"title": "王昌龄《出塞》", "zh": "秦时明月汉时关，万里长征人未还。\n但使龙城飞将在，不教胡马度阴山。",
+   "en": "The moon of Qin times still shines on the passes of Han;\nThe men who marched ten thousand li have not come home.\nIf only the Flying General of Dragon City were here,\nHe would never let the Hu horsemen cross the Yin Mountains."}
+ ],
+ "test": [
+  {"id": "P1", "title": "杜牧《赠别二首·其二》", "zh": "多情却似总无情，唯觉尊前笑不成。\n蜡烛有心还惜别，替人垂泪到天明。",
+   "notes": "尊：同“樽”，酒杯；尊前指离别的酒席上。有心：双关，既指烛芯，也指有情意。",
+   "checks": [
+    {"id": "P1a", "type": "转折", "desc": "首句保留“情深，外表却像无情”的张力；不得译成感情真的消失或冷淡"},
+    {"id": "P1b", "type": "否定", "desc": "“笑不成”译出想笑却笑不出来（无法成笑）；不得译成不愿笑或单纯没有笑容以外的相反意思"},
+    {"id": "P1c", "type": "关系", "desc": "拟人关系保留：惜别、垂泪的主语是蜡烛，蜡烛替人流泪"},
+    {"id": "P1d", "type": "时间", "desc": "“到天明”的时间终点保留（直到天亮）"}]},
+  {"id": "P2", "title": "王维《送元二使安西》", "zh": "渭城朝雨浥轻尘，客舍青青柳色新。\n劝君更尽一杯酒，西出阳关无故人。",
+   "notes": "渭城：秦都咸阳故城，在今陕西。浥：润湿。阳关：古关名，在今甘肃敦煌西南，是通往西域的要道。故人：老朋友。",
+   "checks": [
+    {"id": "P2a", "type": "时间", "desc": "“朝雨”译出早晨的雨"},
+    {"id": "P2b", "type": "关系", "desc": "“更尽一杯酒”译出再饮一杯（one more / another cup），不是泛泛地喝酒"},
+    {"id": "P2c", "type": "否定", "desc": "“无故人”译出（出阳关以西）没有老朋友"},
+    {"id": "P2d", "type": "术语", "desc": "“阳关”作为关隘专名保留（Yang Pass / Yangguan 等），不得省略或泛化成普通的 gate、frontier"}]},
+  {"id": "P3", "title": "杜牧《泊秦淮》", "zh": "烟笼寒水月笼沙，夜泊秦淮近酒家。\n商女不知亡国恨，隔江犹唱后庭花。",
+   "notes": "秦淮：秦淮河，流经今南京。商女：以卖唱为生的歌女。后庭花：乐曲《玉树后庭花》，南朝陈后主所作，后世视为亡国之音。",
+   "checks": [
+    {"id": "P3a", "type": "术语", "desc": "“商女”译为歌女（singing girl / songstress 等），不得译成商人、商人之女或女商贩"},
+    {"id": "P3b", "type": "否定", "desc": "“不知亡国恨”的否定保留（不懂得 / 不知道亡国之恨）"},
+    {"id": "P3c", "type": "关系", "desc": "“犹唱”译出仍然在唱（still）"},
+    {"id": "P3d", "type": "术语", "desc": "“后庭花”作为曲名处理（标题化、加引号、斜体或注明是歌曲），不得只译成字面的后院花朵而看不出是曲名"}]},
+  {"id": "P4", "title": "苏轼《题西林壁》", "zh": "横看成岭侧成峰，远近高低各不同。\n不识庐山真面目，只缘身在此山中。",
+   "notes": "西林：西林寺，在庐山西麓。庐山：在今江西九江。缘：因为。",
+   "checks": [
+    {"id": "P4a", "type": "关系", "desc": "“横看成岭侧成峰”保留正面看与侧面看的对举，以及岭（ridge / range）与峰（peak）的区别"},
+    {"id": "P4b", "type": "否定", "desc": "“不识”的否定保留（认不出 / 不能知道真面目）"},
+    {"id": "P4c", "type": "因果", "desc": "“只缘”译出唯一原因（only because / simply because 等），因果方向不颠倒"},
+    {"id": "P4d", "type": "术语", "desc": "“庐山”专名保留（Mount Lu / Lushan）"}]},
+  {"id": "P5", "title": "李清照《如梦令·昨夜雨疏风骤》", "zh": "昨夜雨疏风骤，浓睡不消残酒。\n试问卷帘人，却道海棠依旧。\n知否，知否？应是绿肥红瘦。",
+   "notes": "雨疏风骤：雨点稀疏，风势很猛。残酒：尚未消散的醉意。卷帘人：正在卷帘的侍女。绿肥红瘦：绿叶繁茂，红花凋零。",
+   "checks": [
+    {"id": "P5a", "type": "时间", "desc": "“昨夜”保留"},
+    {"id": "P5b", "type": "否定", "desc": "“浓睡不消残酒”译出酣睡也没有消去残余醉意"},
+    {"id": "P5c", "type": "转折", "desc": "“却道海棠依旧”：说话者是卷帘人（侍女），内容是海棠和原来一样"},
+    {"id": "P5d", "type": "关系", "desc": "“绿肥红瘦”对应关系不颠倒：绿（叶）繁茂，红（花）稀少凋残"},
+    {"id": "P5e", "type": "情态", "desc": "“应是”的推测语气保留（should be / must be / surely 等），不得译成没有情态的纯陈述"}]},
+  {"id": "P6", "title": "辛弃疾《丑奴儿·书博山道中壁》", "zh": "少年不识愁滋味，爱上层楼。\n爱上层楼，为赋新词强说愁。\n而今识尽愁滋味，欲说还休。\n欲说还休，却道天凉好个秋。",
+   "notes": "博山：在今江西广丰西南。层楼：高楼。强：勉强、硬要。识尽：尝够，深深懂得。休：停止。",
+   "checks": [
+    {"id": "P6a", "type": "否定", "desc": "“少年不识愁滋味”的否定保留"},
+    {"id": "P6b", "type": "术语", "desc": "“爱上层楼”译成喜欢登高楼（loved to climb），不得译成爱上了一座楼（fell in love with）"},
+    {"id": "P6c", "type": "关系", "desc": "“为赋新词强说愁”保留目的关系（为了写新词）和“强”（勉强、硬要、假装）"},
+    {"id": "P6d", "type": "时间", "desc": "少年与而今的时间对比保留（young / in youth 对 now）"},
+    {"id": "P6e", "type": "转折", "desc": "“欲说还休”译出想说却又停下不说"}]}
+ ]
+}

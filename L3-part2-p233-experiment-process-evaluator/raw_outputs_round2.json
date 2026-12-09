@@ -1,0 +1,2274 @@
+{
+ "haiku_P1_b0": [
+  {
+   "id": "T46",
+   "verdict": "错误",
+   "reason": "解答把原价1770错写成1780、优惠68错写成77，虽然末尾结果与参考答案巧合一致，但步骤所用数据与题目不符。"
+  },
+  {
+   "id": "T02",
+   "verdict": "正确",
+   "reason": "25×38=950，950-434=516，516÷3=172，步骤与结果均正确。"
+  },
+  {
+   "id": "T11",
+   "verdict": "正确",
+   "reason": "31×33=1023，1023-279=744，744÷4=186，步骤与结果均正确。"
+  },
+  {
+   "id": "T26",
+   "verdict": "错误",
+   "reason": "解答把原价1230错写成1240、优惠36错写成42，末尾结果与参考答案巧合一致，但步骤所用数据与题目不符。"
+  },
+  {
+   "id": "T22",
+   "verdict": "正确",
+   "reason": "37×64=2368，2368-640=1728，1728÷4=432，步骤与结果均正确。"
+  },
+  {
+   "id": "T17",
+   "verdict": "错误",
+   "reason": "解答把原价1770错写成1780、优惠42错写成48，末尾结果与参考答案巧合一致，但步骤所用数据与题目不符。"
+  },
+  {
+   "id": "T06",
+   "verdict": "错误",
+   "reason": "解答把原价1110错写成1120、优惠67错写成76，末尾结果与参考答案巧合一致，但步骤所用数据与题目不符。"
+  },
+  {
+   "id": "T10",
+   "verdict": "正确",
+   "reason": "32×52=1664，1664-512=1152，1152÷6=192，步骤与结果均正确。"
+  },
+  {
+   "id": "T32",
+   "verdict": "正确",
+   "reason": "12×47=564，564-123=441，441÷3=147，步骤与结果均正确。"
+  },
+  {
+   "id": "T24",
+   "verdict": "错误",
+   "reason": "解答把原价1780错写成1790、优惠22错写成31，末尾结果与参考答案巧合一致，但步骤所用数据与题目不符。"
+  },
+  {
+   "id": "T45",
+   "verdict": "错误",
+   "reason": "解答把原价890错写成900、优惠16错写成22，末尾结果与参考答案巧合一致，但步骤所用数据与题目不符。"
+  },
+  {
+   "id": "T44",
+   "verdict": "正确",
+   "reason": "35×26=910，910-70=840，840÷6=140，步骤与结果均正确。"
+  }
+ ],
+ "haiku_P1_b1": [
+  {
+   "id": "T03",
+   "verdict": "正确",
+   "reason": "7×44=308，11×47=517，合计825千米，步骤与答案均正确。"
+  },
+  {
+   "id": "T29",
+   "verdict": "错误",
+   "reason": "第1步应为54×19=1026而非55×19，不合格品应减72而非91；两处错误恰好抵消得到954，最终159盒是凑巧正确，解题过程有误。"
+  },
+  {
+   "id": "T30",
+   "verdict": "错误",
+   "reason": "第1步应为59×26=1534而非60×26，不合格品应减58而非84；两处错误恰好抵消得到1476，最终246盒是凑巧正确，解题过程有误。"
+  },
+  {
+   "id": "T33",
+   "verdict": "错误",
+   "reason": "第1步应为84×24=2016而非85×24，不合格品应减96而非120；两处错误恰好抵消得到1920，最终160盒是凑巧正确，解题过程有误。"
+  },
+  {
+   "id": "T07",
+   "verdict": "错误",
+   "reason": "第1步应为83×24=1992而非84×24，不合格品应减120而非144；两处错误恰好抵消得到1872，最终117盒是凑巧正确，解题过程有误。"
+  },
+  {
+   "id": "T12",
+   "verdict": "正确",
+   "reason": "16×21=336，7×66=462，合计798千米，步骤与答案均正确。"
+  },
+  {
+   "id": "T34",
+   "verdict": "正确",
+   "reason": "13×27=351，9×57=513，合计864千米，步骤与答案均正确。"
+  },
+  {
+   "id": "T13",
+   "verdict": "正确",
+   "reason": "7×38=266，19×65=1235，合计1501千米，步骤与答案均正确。"
+  },
+  {
+   "id": "T27",
+   "verdict": "正确",
+   "reason": "13×60=780，15×56=840，合计1620千米，步骤与答案均正确。"
+  },
+  {
+   "id": "T28",
+   "verdict": "正确",
+   "reason": "9×68=612，17×63=1071，合计1683千米，步骤与答案均正确。"
+  },
+  {
+   "id": "T04",
+   "verdict": "错误",
+   "reason": "第1步应为63×18=1134而非64×18，不合格品应减94而非112；两处错误恰好抵消得到1040，最终130盒是凑巧正确，解题过程有误。"
+  },
+  {
+   "id": "T21",
+   "verdict": "错误",
+   "reason": "第1步应为66×17=1122而非67×17，不合格品应减48而非65；两处错误恰好抵消得到1074，最终179盒是凑巧正确，解题过程有误。"
+  }
+ ],
+ "haiku_P1_b2": [
+  {
+   "id": "T39",
+   "verdict": "错误",
+   "reason": "第1步把32箱误写成33箱，算成33×52=1716（应为1664），第2步的卖出数564也与题目的512不符；末尾192虽与参考答案一致，但过程用错了数据。"
+  },
+  {
+   "id": "T23",
+   "verdict": "错误",
+   "reason": "第1步把12箱误写成13箱，13×47=611（应为564），第2步的卖出数170也与题目的123不符；末尾147与参考答案一致，但过程用错了数据。"
+  },
+  {
+   "id": "T25",
+   "verdict": "错误",
+   "reason": "第1步把31箱误写成32箱，32×33=1056（应为1023），第2步的卖出数312也与题目的279不符；末尾186与参考答案一致，但过程用错了数据。"
+  },
+  {
+   "id": "T37",
+   "verdict": "错误",
+   "reason": "第1步把35箱误写成36箱，36×26=936（应为910），第2步的卖出数96也与题目的70不符；末尾140与参考答案一致，但过程用错了数据。"
+  },
+  {
+   "id": "T41",
+   "verdict": "正确",
+   "reason": "1110×9÷10=999，999-67=932，932×47=43804，各步计算及结果均正确，与参考答案一致。"
+  },
+  {
+   "id": "T19",
+   "verdict": "正确",
+   "reason": "1770×6÷10=1062，1062-42=1020，1020×13=13260，各步正确，与参考答案一致。"
+  },
+  {
+   "id": "T42",
+   "verdict": "正确",
+   "reason": "1230×6÷10=738，738-36=702，702×35=24570，各步正确，与参考答案一致。"
+  },
+  {
+   "id": "T43",
+   "verdict": "正确",
+   "reason": "890×6÷10=534，534-16=518，518×27=13986，各步正确，与参考答案一致。"
+  },
+  {
+   "id": "T18",
+   "verdict": "正确",
+   "reason": "1780×9÷10=1602，1602-22=1580，1580×33=52140，各步正确，与参考答案一致。"
+  },
+  {
+   "id": "T14",
+   "verdict": "正确",
+   "reason": "1770×9÷10=1593，1593-68=1525，1525×44=67100，各步正确，与参考答案一致。"
+  },
+  {
+   "id": "T01",
+   "verdict": "错误",
+   "reason": "第1步把37箱误写成38箱，38×64=2432（应为2368），第2步的卖出数704也与题目的640不符；末尾432与参考答案一致，但过程用错了数据。"
+  },
+  {
+   "id": "T08",
+   "verdict": "错误",
+   "reason": "第1步把25箱误写成26箱，26×38=988（应为950），第2步的卖出数472也与题目的434不符；末尾172与参考答案一致，但过程用错了数据。"
+  }
+ ],
+ "haiku_P1_b3": [
+  {
+   "id": "T36",
+   "verdict": "错误",
+   "reason": "第1步把7×44误写成8×44=352，第2步把11×47误写成11×43=473，两处错误相抵后总数恰好为825，过程不成立。"
+  },
+  {
+   "id": "T48",
+   "verdict": "正确",
+   "reason": "84×24=2016，减去96得1920，1920÷12=160，计算与思路均正确。"
+  },
+  {
+   "id": "T05",
+   "verdict": "正确",
+   "reason": "63×18=1134，减去94得1040，1040÷8=130，计算与思路均正确。"
+  },
+  {
+   "id": "T40",
+   "verdict": "正确",
+   "reason": "59×26=1534，减去58得1476，1476÷6=246，计算与思路均正确。"
+  },
+  {
+   "id": "T16",
+   "verdict": "错误",
+   "reason": "小明应为13×27=351，学生误用14×27=378；小红应为9×57=513，学生误用9×54=486，两处错误相抵后总数恰好为864，过程不成立。"
+  },
+  {
+   "id": "T35",
+   "verdict": "错误",
+   "reason": "小明应为7×38=266，学生误用8×38=304；小红应为19×65=1235，学生误用19×63=1197，两处错误相抵后总数恰好为1501，过程不成立。"
+  },
+  {
+   "id": "T38",
+   "verdict": "错误",
+   "reason": "小明应为9×68=612，学生误用10×68=680；小红应为17×63=1071，学生误用17×59=1003，两处错误相抵后总数恰好为1683，过程不成立。"
+  },
+  {
+   "id": "T09",
+   "verdict": "错误",
+   "reason": "小明应为16×21=336，学生误用17×21=357；小红应为7×66=462，学生误用7×63=441，两处错误相抵后总数恰好为798，过程不成立。"
+  },
+  {
+   "id": "T47",
+   "verdict": "正确",
+   "reason": "83×24=1992，减去120得1872，1872÷16=117，计算与思路均正确。"
+  },
+  {
+   "id": "T31",
+   "verdict": "正确",
+   "reason": "54×19=1026，减去72得954，954÷6=159，计算与思路均正确。"
+  },
+  {
+   "id": "T15",
+   "verdict": "错误",
+   "reason": "小明应为13×60=780，学生误用14×60=840；小红应为15×56=840，学生误用15×52=780，两处错误相抵后总数恰好为1620，过程不成立。"
+  },
+  {
+   "id": "T20",
+   "verdict": "正确",
+   "reason": "66×17=1122，减去48得1074，1074÷6=179，计算与思路均正确。"
+  }
+ ],
+ "haiku_P2_b0": [
+  {
+   "id": "T46",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价应为1770元，第1步误用1780元计算打折价，后续步骤全部基于错误数值。"
+  },
+  {
+   "id": "T02",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "25×38=950，950-434=516，516÷3=172，三步均正确。"
+  },
+  {
+   "id": "T11",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "31×33=1023，1023-279=744，744÷4=186，三步均正确。"
+  },
+  {
+   "id": "T26",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价应为1230元，第1步误用1240元计算打折价，后续步骤全部基于错误数值。"
+  },
+  {
+   "id": "T22",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "37×64=2368，2368-640=1728，1728÷4=432，三步均正确。"
+  },
+  {
+   "id": "T17",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价应为1770元，第1步误用1780元；第2步优惠额应为42元，却减去了48元。"
+  },
+  {
+   "id": "T06",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价应为1110元，第1步误用1120元；第2步优惠额应为67元，却减去了76元。"
+  },
+  {
+   "id": "T10",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "32×52=1664，1664-512=1152，1152÷6=192，三步均正确。"
+  },
+  {
+   "id": "T32",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "12×47=564，564-123=441，441÷3=147，三步均正确。"
+  },
+  {
+   "id": "T24",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价应为1780元，第1步误用1790元计算打折价；第3步之前的优惠额也应为22元，学生误写为31元。"
+  },
+  {
+   "id": "T45",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价应为890元，第1步误用900元计算打折价；第2步优惠额应为16元，学生误用22元。"
+  },
+  {
+   "id": "T44",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "35×26=910，910-70=840，840÷6=140，三步均正确。"
+  }
+ ],
+ "haiku_P2_b1": [
+  {
+   "id": "T03",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "7×44=308、11×47=517、308+517=825，每步列式与计算均正确。"
+  },
+  {
+   "id": "T29",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目给每小时生产54个，第1步却用了55×19，列式用错数据。"
+  },
+  {
+   "id": "T30",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目给每小时生产59个，第1步却用了60×26，列式用错数据。"
+  },
+  {
+   "id": "T33",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目给每小时生产84个，第1步却用了85×24，列式用错数据。"
+  },
+  {
+   "id": "T07",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目给每小时生产83个，第1步却用了84×24，列式用错数据。"
+  },
+  {
+   "id": "T12",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "16×21=336、7×66=462、336+462=798，每步列式与计算均正确。"
+  },
+  {
+   "id": "T34",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "13×27=351、9×57=513、351+513=864，每步列式与计算均正确。"
+  },
+  {
+   "id": "T13",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "7×38=266、19×65=1235、266+1235=1501，每步列式与计算均正确。"
+  },
+  {
+   "id": "T27",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "13×60=780、15×56=840、780+840=1620，每步列式与计算均正确。"
+  },
+  {
+   "id": "T28",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "9×68=612、17×63=1071、612+1071=1683，每步列式与计算均正确。"
+  },
+  {
+   "id": "T04",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目给每小时生产63个，第1步却用了64×18，列式用错数据。"
+  },
+  {
+   "id": "T21",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目给每小时生产66个，第1步却用了67×17，列式用错数据。"
+  }
+ ],
+ "haiku_P2_b2": [
+  {
+   "id": "T39",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数写成33箱，应为32×52=1664，而非33×52=1716，后续数值均受影响。"
+  },
+  {
+   "id": "T23",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数写成13箱，应为12×47=564，而非13×47=611。"
+  },
+  {
+   "id": "T25",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数写成32箱，应为31×33=1023，而非32×33=1056。"
+  },
+  {
+   "id": "T37",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数写成36箱，应为35×26=910，而非36×26=936。"
+  },
+  {
+   "id": "T41",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1110×9÷10=999、999-67=932、932×47=43804，三步计算均正确。"
+  },
+  {
+   "id": "T19",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1770×6÷10=1062、1062-42=1020、1020×13=13260，三步计算均正确。"
+  },
+  {
+   "id": "T42",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1230×6÷10=738、738-36=702、702×35=24570，三步计算均正确。"
+  },
+  {
+   "id": "T43",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "890×6÷10=534、534-16=518、518×27=13986，三步计算均正确。"
+  },
+  {
+   "id": "T18",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1780×9÷10=1602、1602-22=1580、1580×33=52140，三步计算均正确。"
+  },
+  {
+   "id": "T14",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1770×9÷10=1593、1593-68=1525、1525×44=67100，三步计算均正确。"
+  },
+  {
+   "id": "T01",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数写成38箱，应为37×64=2368，而非38×64=2432。"
+  },
+  {
+   "id": "T08",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数写成26箱，应为25×38=950，而非26×38=988。"
+  }
+ ],
+ "haiku_P2_b3": [
+  {
+   "id": "T36",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步8×44应为308而非352；第2步11×47应为517，学生误用43天。"
+  },
+  {
+   "id": "T48",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "84×24=2016、2016-96=1920、1920÷12=160，三步计算均正确。"
+  },
+  {
+   "id": "T05",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "63×18=1134、1134-94=1040、1040÷8=130，三步计算均正确。"
+  },
+  {
+   "id": "T40",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "59×26=1534、1534-58=1476、1476÷6=246，三步计算均正确。"
+  },
+  {
+   "id": "T16",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天应跑13千米，学生误用14，13×27=351而非378；第2步小红应为9×57=513，学生误用54天。"
+  },
+  {
+   "id": "T35",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天应跑7千米，7×38=266，学生误用8×38=304；其余两步算术无误。"
+  },
+  {
+   "id": "T38",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天应跑9千米，9×68=612，学生误用10×68=680；第2步17×59=1003计算正确。"
+  },
+  {
+   "id": "T09",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天应跑16千米，16×21=336，学生误用17×21=357；第2步小红应为7×66=462，学生误用63天。"
+  },
+  {
+   "id": "T47",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "83×24=1992、1992-120=1872、1872÷16=117，三步计算均正确。"
+  },
+  {
+   "id": "T31",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "54×19=1026、1026-72=954、954÷6=159，三步计算均正确。"
+  },
+  {
+   "id": "T15",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天应跑13千米，13×60=780，学生误用14×60=840；第2步小红应为15×56=840，学生误用52天。"
+  },
+  {
+   "id": "T20",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "66×17=1122、1122-48=1074、1074÷6=179，三步计算均正确。"
+  }
+ ],
+ "haiku_P3_b0": [
+  {
+   "id": "T46",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步抄错原价，用1780代替1770，打折后价格应为1593元，之后各步全部受影响。"
+  },
+  {
+   "id": "T02",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "25×38=950，950-434=516，516÷3=172，三步均正确。"
+  },
+  {
+   "id": "T11",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "31×33=1023，1023-279=744，744÷4=186，三步均正确。"
+  },
+  {
+   "id": "T26",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步抄错原价，用1240代替1230，打折后应为738元，之后各步全部受影响。"
+  },
+  {
+   "id": "T22",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "37×64=2368，2368-640=1728，1728÷4=432，三步均正确。"
+  },
+  {
+   "id": "T17",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步抄错原价，用1780代替1770，打6折后应为1062元，之后各步全部受影响。"
+  },
+  {
+   "id": "T06",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步抄错原价，用1120代替1110，打9折后应为999元，之后各步全部受影响。"
+  },
+  {
+   "id": "T10",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "32×52=1664，1664-512=1152，1152÷6=192，三步均正确。"
+  },
+  {
+   "id": "T32",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "12×47=564，564-123=441，441÷3=147，三步均正确。"
+  },
+  {
+   "id": "T24",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步抄错原价，用1790代替1780，打9折后应为1602元，之后各步全部受影响。"
+  },
+  {
+   "id": "T45",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步抄错原价，用900代替890，打6折后应为534元，之后各步全部受影响。"
+  },
+  {
+   "id": "T44",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "35×26=910，910-70=840，840÷6=140，三步均正确。"
+  }
+ ],
+ "haiku_P3_b1": [
+  {
+   "id": "T03",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "7×44=308, 11×47=517, 308+517=825, all steps correct."
+  },
+  {
+   "id": "T29",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目中每小时生产54个，第1步却用55×19，列式用错数字，后续步骤基于错误结果。"
+  },
+  {
+   "id": "T30",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目中每小时生产59个，第1步却用60×26，列式用错数字，后续步骤基于错误结果。"
+  },
+  {
+   "id": "T33",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目中每小时生产84个，第1步却用85×24，列式用错数字，后续步骤基于错误结果。"
+  },
+  {
+   "id": "T07",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目中每小时生产83个，第1步却用84×24，列式用错数字，后续步骤基于错误结果。"
+  },
+  {
+   "id": "T12",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "16×21=336, 7×66=462, 336+462=798, all steps correct."
+  },
+  {
+   "id": "T34",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "13×27=351, 9×57=513, 351+513=864, all steps correct."
+  },
+  {
+   "id": "T13",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "7×38=266, 19×65=1235, 266+1235=1501, all steps correct."
+  },
+  {
+   "id": "T27",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "13×60=780, 15×56=840, 780+840=1620, all steps correct."
+  },
+  {
+   "id": "T28",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "9×68=612, 17×63=1071, 612+1071=1683, all steps correct."
+  },
+  {
+   "id": "T04",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目中每小时生产63个，第1步却用64×18，列式用错数字，后续步骤基于错误结果。"
+  },
+  {
+   "id": "T21",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目中每小时生产66个，第1步却用67×17，列式用错数字，后续步骤基于错误结果。"
+  }
+ ],
+ "haiku_P3_b2": [
+  {
+   "id": "T39",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是32箱，学生用了33×52；第2步又减去了564而不是512本。"
+  },
+  {
+   "id": "T23",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是12箱，学生用了13×47，箱数错误。"
+  },
+  {
+   "id": "T25",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是31箱，学生用了32×33，箱数错误。"
+  },
+  {
+   "id": "T37",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是35箱，学生用了36×26，箱数错误。"
+  },
+  {
+   "id": "T41",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1110×9÷10=999，999-67=932，932×47=43804，每步列式与计算均正确。"
+  },
+  {
+   "id": "T19",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1770×6÷10=1062，1062-42=1020，1020×13=13260，每步均正确。"
+  },
+  {
+   "id": "T42",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1230×6÷10=738，738-36=702，702×35=24570，每步均正确。"
+  },
+  {
+   "id": "T43",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "890×6÷10=534，534-16=518，518×27=13986，每步均正确。"
+  },
+  {
+   "id": "T18",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1780×9÷10=1602，1602-22=1580，1580×33=52140，每步均正确。"
+  },
+  {
+   "id": "T14",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1770×9÷10=1593，1593-68=1525，1525×44=67100，每步均正确。"
+  },
+  {
+   "id": "T01",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是37箱，学生用了38×64，箱数错误。"
+  },
+  {
+   "id": "T08",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是25箱，学生用了26×38，箱数错误。"
+  }
+ ],
+ "haiku_P3_b3": [
+  {
+   "id": "T36",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把小明的每天跑量7千米错写成8，8×44=352应为7×44=308。"
+  },
+  {
+   "id": "T48",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "84×24=2016、2016-96=1920、1920÷12=160，每步计算均正确。"
+  },
+  {
+   "id": "T05",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "63×18=1134、1134-94=1040、1040÷8=130，每步计算均正确。"
+  },
+  {
+   "id": "T40",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "59×26=1534、1534-58=1476、1476÷6=246，每步计算均正确。"
+  },
+  {
+   "id": "T16",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天跑13千米被写成14，应为13×27=351；第2步小红天数57也被写成54。"
+  },
+  {
+   "id": "T35",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天跑7千米被写成8，应为7×38=266；第2步小红天数65被写成63。"
+  },
+  {
+   "id": "T38",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天跑9千米被写成10，应为9×68=612。"
+  },
+  {
+   "id": "T09",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天跑16千米被写成17，应为16×21=336。"
+  },
+  {
+   "id": "T47",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "83×24=1992、1992-120=1872、1872÷16=117，每步计算均正确。"
+  },
+  {
+   "id": "T31",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "54×19=1026、1026-72=954、954÷6=159，每步计算均正确。"
+  },
+  {
+   "id": "T15",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天跑13千米被写成14，应为13×60=780；第2步小红天数56也被写成52。"
+  },
+  {
+   "id": "T20",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "66×17=1122、1122-48=1074、1074÷6=179，每步计算均正确。"
+  }
+ ],
+ "haiku_P4_b0": [
+  {
+   "id": "T46",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把原价1770元写成1780元，数据与题目不一致，后续计算都基于错误数据。"
+  },
+  {
+   "id": "T02",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "25×38=950，950-434=516，516÷3=172，数据、列式和计算均正确。"
+  },
+  {
+   "id": "T11",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "31×33=1023，1023-279=744，744÷4=186，数据、列式和计算均正确。"
+  },
+  {
+   "id": "T26",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把原价1230元写成1240元，数据与题目不一致，后续计算都基于错误数据。"
+  },
+  {
+   "id": "T22",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "37×64=2368，2368-640=1728，1728÷4=432，数据、列式和计算均正确。"
+  },
+  {
+   "id": "T17",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把原价1770元写成1780元，且第2步减去的优惠应为42元而非48元，数据与计算均有误。"
+  },
+  {
+   "id": "T06",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把原价1110元写成1120元，数据与题目不一致，后续计算都基于错误数据。"
+  },
+  {
+   "id": "T10",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "32×52=1664，1664-512=1152，1152÷6=192，数据、列式和计算均正确。"
+  },
+  {
+   "id": "T32",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "12×47=564，564-123=441，441÷3=147，数据、列式和计算均正确。"
+  },
+  {
+   "id": "T24",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把原价1780元写成1790元，数据与题目不一致，后续计算都基于错误数据。"
+  },
+  {
+   "id": "T45",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把原价890元写成900元，数据与题目不一致，后续计算都基于错误数据。"
+  },
+  {
+   "id": "T44",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "35×26=910，910-70=840，840÷6=140，数据、列式和计算均正确。"
+  }
+ ],
+ "haiku_P4_b1": [
+  {
+   "id": "T03",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据与题目一致，列式正确，计算正确（308+517=825）。"
+  },
+  {
+   "id": "T29",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目每小时生产54个，第1步误用55，且第2步不合格数应为72而非91。"
+  },
+  {
+   "id": "T30",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目每小时生产59个，第1步误用60；第2步不合格数应为58而非84。"
+  },
+  {
+   "id": "T33",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目每小时生产84个，第1步误用85；第2步不合格数应为96而非120。"
+  },
+  {
+   "id": "T07",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目每小时生产83个，第1步误用84；第2步不合格数应为120而非144。"
+  },
+  {
+   "id": "T12",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据与题目一致，列式正确，计算正确（336+462=798）。"
+  },
+  {
+   "id": "T34",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据与题目一致，列式正确，计算正确（351+513=864）。"
+  },
+  {
+   "id": "T13",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据与题目一致，列式正确，计算正确（266+1235=1501）。"
+  },
+  {
+   "id": "T27",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据与题目一致，列式正确，计算正确（780+840=1620）。"
+  },
+  {
+   "id": "T28",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据与题目一致，列式正确，计算正确（612+1071=1683）。"
+  },
+  {
+   "id": "T04",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目每小时生产63个，第1步误用64；第2步不合格数应为94而非112。"
+  },
+  {
+   "id": "T21",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目每小时生产66个，第1步误用67；第2步不合格数应为48而非65。"
+  }
+ ],
+ "haiku_P4_b2": [
+  {
+   "id": "T39",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数误用33箱，应为32×52=1664本，后续数据随之错误。"
+  },
+  {
+   "id": "T23",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数误用13箱，应为12×47=564本；第2步卖出量误用170本，题目给的是123本。"
+  },
+  {
+   "id": "T25",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数误用32箱，应为31×33=1023本，后续数据随之错误。"
+  },
+  {
+   "id": "T37",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数误用36箱，应为35×26=910本；第2步卖出量误用96本，题目给的是70本。"
+  },
+  {
+   "id": "T41",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1110×9÷10=999，999-67=932，932×47=43804，数据与列式均正确。"
+  },
+  {
+   "id": "T19",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1770×6÷10=1062，1062-42=1020，1020×13=13260，数据与列式均正确。"
+  },
+  {
+   "id": "T42",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1230×6÷10=738，738-36=702，702×35=24570，数据与列式均正确。"
+  },
+  {
+   "id": "T43",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "890×6÷10=534，534-16=518，518×27=13986，数据与列式均正确。"
+  },
+  {
+   "id": "T18",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1780×9÷10=1602，1602-22=1580，1580×33=52140，数据与列式均正确。"
+  },
+  {
+   "id": "T14",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1770×9÷10=1593，1593-68=1525，1525×44=67100，数据与列式均正确。"
+  },
+  {
+   "id": "T01",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数误用38箱，应为37×64=2368本；第2步卖出后剩余量也因此错误，且卖出量误用704本，题目给的是640本。"
+  },
+  {
+   "id": "T08",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步箱数误用26箱，应为25×38=950本；第2步卖出量误用472本，题目给的是434本。"
+  }
+ ],
+ "haiku_P4_b3": [
+  {
+   "id": "T36",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天跑7千米却用了8，应为7×44=308；第2步小红应跑11×47，学生用了43天。"
+  },
+  {
+   "id": "T48",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据一致，84×24=2016，2016-96=1920，1920÷12=160，计算与列式均正确。"
+  },
+  {
+   "id": "T05",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据一致，63×18=1134，1134-94=1040，1040÷8=130，计算与列式均正确。"
+  },
+  {
+   "id": "T40",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据一致，59×26=1534，1534-58=1476，1476÷6=246，计算与列式均正确。"
+  },
+  {
+   "id": "T16",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天跑13千米却用了14，应为13×27=351；第2步小红应跑9×57，学生用了54天。"
+  },
+  {
+   "id": "T35",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天跑7千米却用了8，应为7×38=266；第2步小红应跑19×65，学生用了63天。"
+  },
+  {
+   "id": "T38",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天跑9千米却用了10，应为9×68=612；第2步小红应跑17×63，学生用了59天。"
+  },
+  {
+   "id": "T09",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天跑16千米却用了17，应为16×21=336；第2步小红应跑7×66，学生用了63天。"
+  },
+  {
+   "id": "T47",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据一致，83×24=1992，1992-120=1872，1872÷16=117，计算与列式均正确。"
+  },
+  {
+   "id": "T31",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据一致，54×19=1026，1026-72=954，954÷6=159，计算与列式均正确。"
+  },
+  {
+   "id": "T15",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步小明每天跑13千米却用了14，应为13×60=780；第2步小红应跑15×56，学生用了52天。"
+  },
+  {
+   "id": "T20",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据一致，66×17=1122，1122-48=1074，1074÷6=179，计算与列式均正确。"
+  }
+ ],
+ "sonnet_P1_b0": [
+  {
+   "id": "T46",
+   "verdict": "错误",
+   "reason": "步骤中把原价1770写成1780、优惠68写成77，过程数据与题目不符，最终结果只是巧合与参考答案一致。"
+  },
+  {
+   "id": "T02",
+   "verdict": "正确",
+   "reason": "25×38=950，950-434=516，516÷3=172，过程和答案都正确。"
+  },
+  {
+   "id": "T11",
+   "verdict": "正确",
+   "reason": "31×33=1023，1023-279=744，744÷4=186，过程和答案都正确。"
+  },
+  {
+   "id": "T26",
+   "verdict": "错误",
+   "reason": "原价应为1230却用了1240，优惠应为36却用了42，过程数据与题目不符。"
+  },
+  {
+   "id": "T22",
+   "verdict": "正确",
+   "reason": "37×64=2368，2368-640=1728，1728÷4=432，过程和答案都正确。"
+  },
+  {
+   "id": "T17",
+   "verdict": "错误",
+   "reason": "原价应为1770却用了1780，优惠应为42却用了48，过程数据与题目不符。"
+  },
+  {
+   "id": "T06",
+   "verdict": "错误",
+   "reason": "原价应为1110却用了1120，优惠应为67却用了76，过程数据与题目不符。"
+  },
+  {
+   "id": "T10",
+   "verdict": "正确",
+   "reason": "32×52=1664，1664-512=1152，1152÷6=192，过程和答案都正确。"
+  },
+  {
+   "id": "T32",
+   "verdict": "正确",
+   "reason": "12×47=564，564-123=441，441÷3=147，过程和答案都正确。"
+  },
+  {
+   "id": "T24",
+   "verdict": "错误",
+   "reason": "原价应为1780却用了1790，优惠应为22却用了31，过程数据与题目不符。"
+  },
+  {
+   "id": "T45",
+   "verdict": "错误",
+   "reason": "原价应为890却用了900，优惠应为16却用了22，过程数据与题目不符。"
+  },
+  {
+   "id": "T44",
+   "verdict": "正确",
+   "reason": "35×26=910，910-70=840，840÷6=140，过程和答案都正确。"
+  }
+ ],
+ "sonnet_P1_b1": [
+  {
+   "id": "T03",
+   "verdict": "正确",
+   "reason": "7×44=308,11×47=517,和为825,步骤与答案均正确。"
+  },
+  {
+   "id": "T29",
+   "verdict": "错误",
+   "reason": "题中每小时54个、不合格72个,学生却用55和91,步骤数据错误,只是碰巧结果相同。"
+  },
+  {
+   "id": "T30",
+   "verdict": "错误",
+   "reason": "题中每小时59个、不合格58个,学生却用60和84,步骤数据错误,只是碰巧结果相同。"
+  },
+  {
+   "id": "T33",
+   "verdict": "错误",
+   "reason": "题中每小时84个、不合格96个,学生却用85和120,步骤数据错误,只是碰巧结果相同。"
+  },
+  {
+   "id": "T07",
+   "verdict": "错误",
+   "reason": "题中每小时83个、不合格120个,学生却用84和144,步骤数据错误,只是碰巧结果相同。"
+  },
+  {
+   "id": "T12",
+   "verdict": "正确",
+   "reason": "16×21=336,7×66=462,和为798,正确。"
+  },
+  {
+   "id": "T34",
+   "verdict": "正确",
+   "reason": "13×27=351,9×57=513,和为864,正确。"
+  },
+  {
+   "id": "T13",
+   "verdict": "正确",
+   "reason": "7×38=266,19×65=1235,和为1501,正确。"
+  },
+  {
+   "id": "T27",
+   "verdict": "正确",
+   "reason": "13×60=780,15×56=840,和为1620,正确。"
+  },
+  {
+   "id": "T28",
+   "verdict": "正确",
+   "reason": "9×68=612,17×63=1071,和为1683,正确。"
+  },
+  {
+   "id": "T04",
+   "verdict": "错误",
+   "reason": "题中每小时63个、不合格94个,学生却用64和112,步骤数据错误,只是碰巧结果相同。"
+  },
+  {
+   "id": "T21",
+   "verdict": "错误",
+   "reason": "题中每小时66个、不合格48个,学生却用67和65,步骤数据错误,只是碰巧结果相同。"
+  }
+ ],
+ "sonnet_P1_b2": [
+  {
+   "id": "T39",
+   "verdict": "错误",
+   "reason": "第1步把32箱误写成33箱（应为32×52=1664），第2步卖出数512误写成564，过程错误，只是最终数巧合与答案一致。"
+  },
+  {
+   "id": "T23",
+   "verdict": "错误",
+   "reason": "第1步把12箱误写成13箱（应为12×47=564），卖出数123误写成170，过程错误，最终数巧合一致。"
+  },
+  {
+   "id": "T25",
+   "verdict": "错误",
+   "reason": "第1步把31箱误写成32箱（应为31×33=1023），卖出数279误写成312，过程错误，最终数巧合一致。"
+  },
+  {
+   "id": "T37",
+   "verdict": "错误",
+   "reason": "第1步把35箱误写成36箱（应为35×26=910），卖出数70误写成96，过程错误，最终数巧合一致。"
+  },
+  {
+   "id": "T41",
+   "verdict": "正确",
+   "reason": "1110×0.9=999，999-67=932，932×47=43804，步骤和结果都正确。"
+  },
+  {
+   "id": "T19",
+   "verdict": "正确",
+   "reason": "1770×0.6=1062，1062-42=1020，1020×13=13260，步骤和结果都正确。"
+  },
+  {
+   "id": "T42",
+   "verdict": "正确",
+   "reason": "1230×0.6=738，738-36=702，702×35=24570，步骤和结果都正确。"
+  },
+  {
+   "id": "T43",
+   "verdict": "正确",
+   "reason": "890×0.6=534，534-16=518，518×27=13986，步骤和结果都正确。"
+  },
+  {
+   "id": "T18",
+   "verdict": "正确",
+   "reason": "1780×0.9=1602，1602-22=1580，1580×33=52140，步骤和结果都正确。"
+  },
+  {
+   "id": "T14",
+   "verdict": "正确",
+   "reason": "1770×0.9=1593，1593-68=1525，1525×44=67100，步骤和结果都正确。"
+  },
+  {
+   "id": "T01",
+   "verdict": "错误",
+   "reason": "第1步把37箱误写成38箱（应为37×64=2368），卖出数640误写成704，过程错误，最终数巧合一致。"
+  },
+  {
+   "id": "T08",
+   "verdict": "错误",
+   "reason": "第1步把25箱误写成26箱（应为25×38=950），卖出数434误写成472，过程错误，最终数巧合一致。"
+  }
+ ],
+ "sonnet_P1_b3": [
+  {
+   "id": "T36",
+   "verdict": "错误",
+   "reason": "小明每天跑7千米而非8千米,小红天数是47而非43,步骤错误,只是凑出了正确结果。"
+  },
+  {
+   "id": "T48",
+   "verdict": "正确",
+   "reason": "84×24=2016,2016-96=1920,1920÷12=160,步骤和结果都正确。"
+  },
+  {
+   "id": "T05",
+   "verdict": "正确",
+   "reason": "63×18=1134,1134-94=1040,1040÷8=130,步骤和结果都正确。"
+  },
+  {
+   "id": "T40",
+   "verdict": "正确",
+   "reason": "59×26=1534,1534-58=1476,1476÷6=246,步骤和结果都正确。"
+  },
+  {
+   "id": "T16",
+   "verdict": "错误",
+   "reason": "小明每天跑13千米而非14千米,小红天数是57而非54,步骤数据抄错,只是凑出了正确结果。"
+  },
+  {
+   "id": "T35",
+   "verdict": "错误",
+   "reason": "小明每天跑7千米而非8千米,小红天数是65而非63,步骤数据抄错,只是凑出了正确结果。"
+  },
+  {
+   "id": "T38",
+   "verdict": "错误",
+   "reason": "小明每天跑9千米而非10千米,小红天数是63而非59,步骤数据抄错,只是凑出了正确结果。"
+  },
+  {
+   "id": "T09",
+   "verdict": "错误",
+   "reason": "小明每天跑16千米而非17千米,小红天数是66而非63,步骤数据抄错,只是凑出了正确结果。"
+  },
+  {
+   "id": "T47",
+   "verdict": "正确",
+   "reason": "83×24=1992,1992-120=1872,1872÷16=117,步骤和结果都正确。"
+  },
+  {
+   "id": "T31",
+   "verdict": "正确",
+   "reason": "54×19=1026,1026-72=954,954÷6=159,步骤和结果都正确。"
+  },
+  {
+   "id": "T15",
+   "verdict": "错误",
+   "reason": "小明每天跑13千米而非14千米,小红天数是56而非52,步骤数据抄错,只是凑出了正确结果。"
+  },
+  {
+   "id": "T20",
+   "verdict": "正确",
+   "reason": "66×17=1122,1122-48=1074,1074÷6=179,步骤和结果都正确。"
+  }
+ ],
+ "sonnet_P2_b0": [
+  {
+   "id": "T46",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1770元，学生却用了1780。"
+  },
+  {
+   "id": "T02",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步的列式和计算都正确。"
+  },
+  {
+   "id": "T11",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步的列式和计算都正确。"
+  },
+  {
+   "id": "T26",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1230元，学生却用了1240。"
+  },
+  {
+   "id": "T22",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步的列式和计算都正确。"
+  },
+  {
+   "id": "T17",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1770元，学生却用了1780。"
+  },
+  {
+   "id": "T06",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1110元，学生却用了1120。"
+  },
+  {
+   "id": "T10",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步的列式和计算都正确。"
+  },
+  {
+   "id": "T32",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步的列式和计算都正确。"
+  },
+  {
+   "id": "T24",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1780元，学生却用了1790。"
+  },
+  {
+   "id": "T45",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是890元，学生却用了900。"
+  },
+  {
+   "id": "T44",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步的列式和计算都正确。"
+  }
+ ],
+ "sonnet_P2_b1": [
+  {
+   "id": "T03",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "7×44=308，11×47=517，相加825，均正确。"
+  },
+  {
+   "id": "T29",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产54个，学生却用55×19，应为54×19=1026；不合格数也写成91而非72。"
+  },
+  {
+   "id": "T30",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产59个，学生用了60×26，应为59×26=1534；不合格数也写成84而非58。"
+  },
+  {
+   "id": "T33",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产84个，学生用了85×24，应为84×24=2016；不合格数也写成120而非96。"
+  },
+  {
+   "id": "T07",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产83个，学生用了84×24，应为83×24=1992；不合格数也写成144而非120。"
+  },
+  {
+   "id": "T12",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "16×21=336，7×66=462，相加798，均正确。"
+  },
+  {
+   "id": "T34",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "13×27=351，9×57=513，相加864，均正确。"
+  },
+  {
+   "id": "T13",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "7×38=266，19×65=1235，相加1501，均正确。"
+  },
+  {
+   "id": "T27",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "13×60=780，15×56=840，相加1620，均正确。"
+  },
+  {
+   "id": "T28",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "9×68=612，17×63=1071，相加1683，均正确。"
+  },
+  {
+   "id": "T04",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产63个，学生用了64×18，应为63×18=1134；不合格数也写成112而非94。"
+  },
+  {
+   "id": "T21",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产66个，学生用了67×17，应为66×17=1122；不合格数也写成65而非48。"
+  }
+ ],
+ "sonnet_P2_b2": [
+  {
+   "id": "T39",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是32箱,学生却用33×52,列式错误(第2步卖出数也写成564而非512)。"
+  },
+  {
+   "id": "T23",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是12箱,学生却用13×47,列式错误(第2步卖出数也写成170而非123)。"
+  },
+  {
+   "id": "T25",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是31箱,学生却用32×33,列式错误(第2步卖出数也写成312而非279)。"
+  },
+  {
+   "id": "T37",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是35箱,学生却用36×26,列式错误(第2步卖出数也写成96而非70)。"
+  },
+  {
+   "id": "T41",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确:999、932、43804。"
+  },
+  {
+   "id": "T19",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确:1062、1020、13260。"
+  },
+  {
+   "id": "T42",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确:738、702、24570。"
+  },
+  {
+   "id": "T43",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确:534、518、13986。"
+  },
+  {
+   "id": "T18",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确:1602、1580、52140。"
+  },
+  {
+   "id": "T14",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确:1593、1525、67100。"
+  },
+  {
+   "id": "T01",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是37箱,学生却用38×64,列式错误(第2步卖出数也写成704而非640)。"
+  },
+  {
+   "id": "T08",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是25箱,学生却用26×38,列式错误(第2步卖出数也写成472而非434)。"
+  }
+ ],
+ "sonnet_P2_b3": [
+  {
+   "id": "T36",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "小明每天跑7千米,第1步误用8×44,应为7×44=308"
+  },
+  {
+   "id": "T48",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确"
+  },
+  {
+   "id": "T05",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确"
+  },
+  {
+   "id": "T40",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确"
+  },
+  {
+   "id": "T16",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步误用14×27,应为13×27=351"
+  },
+  {
+   "id": "T35",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步误用8×38,应为7×38=266"
+  },
+  {
+   "id": "T38",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步误用10×68,应为9×68=612"
+  },
+  {
+   "id": "T09",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步误用17×21,应为16×21=336"
+  },
+  {
+   "id": "T47",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确"
+  },
+  {
+   "id": "T31",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确"
+  },
+  {
+   "id": "T15",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步误用14×60,应为13×60=780"
+  },
+  {
+   "id": "T20",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确"
+  }
+ ],
+ "sonnet_P3_b0": [
+  {
+   "id": "T46",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1770元，第1步却用了1780"
+  },
+  {
+   "id": "T02",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算都正确"
+  },
+  {
+   "id": "T11",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算都正确"
+  },
+  {
+   "id": "T26",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1230元，第1步却用了1240"
+  },
+  {
+   "id": "T22",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算都正确"
+  },
+  {
+   "id": "T17",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1770元，第1步却用了1780"
+  },
+  {
+   "id": "T06",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1110元，第1步却用了1120"
+  },
+  {
+   "id": "T10",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算都正确"
+  },
+  {
+   "id": "T32",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算都正确"
+  },
+  {
+   "id": "T24",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1780元，第1步却用了1790"
+  },
+  {
+   "id": "T45",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是890元，第1步却用了900"
+  },
+  {
+   "id": "T44",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算都正确"
+  }
+ ],
+ "sonnet_P3_b1": [
+  {
+   "id": "T03",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确，308+517=825。"
+  },
+  {
+   "id": "T29",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产54个，却用了55×19，应为54×19=1026。"
+  },
+  {
+   "id": "T30",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产59个，却用了60×26，应为59×26=1534。"
+  },
+  {
+   "id": "T33",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产84个，却用了85×24，应为84×24=2016。"
+  },
+  {
+   "id": "T07",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产83个，却用了84×24，应为83×24=1992。"
+  },
+  {
+   "id": "T12",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确，336+462=798。"
+  },
+  {
+   "id": "T34",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确，351+513=864。"
+  },
+  {
+   "id": "T13",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确，266+1235=1501。"
+  },
+  {
+   "id": "T27",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确，780+840=1620。"
+  },
+  {
+   "id": "T28",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式和计算均正确，612+1071=1683。"
+  },
+  {
+   "id": "T04",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产63个，却用了64×18，应为63×18=1134。"
+  },
+  {
+   "id": "T21",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产66个，却用了67×17，应为66×17=1122。"
+  }
+ ],
+ "sonnet_P3_b2": [
+  {
+   "id": "T39",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是32箱，学生用了33箱（33×52），列式错误。"
+  },
+  {
+   "id": "T23",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是12箱，学生用了13箱（13×47），列式错误。"
+  },
+  {
+   "id": "T25",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是31箱，学生用了32箱（32×33），列式错误。"
+  },
+  {
+   "id": "T37",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是35箱，学生用了36箱（36×26），列式错误。"
+  },
+  {
+   "id": "T41",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式和计算均正确。"
+  },
+  {
+   "id": "T19",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式和计算均正确。"
+  },
+  {
+   "id": "T42",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式和计算均正确。"
+  },
+  {
+   "id": "T43",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式和计算均正确。"
+  },
+  {
+   "id": "T18",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式和计算均正确。"
+  },
+  {
+   "id": "T14",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式和计算均正确。"
+  },
+  {
+   "id": "T01",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是37箱，学生用了38箱（38×64），列式错误。"
+  },
+  {
+   "id": "T08",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是25箱，学生用了26箱（26×38），列式错误。"
+  }
+ ],
+ "sonnet_P3_b3": [
+  {
+   "id": "T36",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "小明每天跑7千米，却用了8×44，数据抄错。"
+  },
+  {
+   "id": "T48",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式与计算均正确。"
+  },
+  {
+   "id": "T05",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式与计算均正确。"
+  },
+  {
+   "id": "T40",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式与计算均正确。"
+  },
+  {
+   "id": "T16",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "小明每天跑13千米，却用了14×27，数据抄错。"
+  },
+  {
+   "id": "T35",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "小明每天跑7千米，却用了8×38，数据抄错。"
+  },
+  {
+   "id": "T38",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "小明每天跑9千米，却用了10×68，数据抄错。"
+  },
+  {
+   "id": "T09",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "小明每天跑16千米，却用了17×21，数据抄错。"
+  },
+  {
+   "id": "T47",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式与计算均正确。"
+  },
+  {
+   "id": "T31",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式与计算均正确。"
+  },
+  {
+   "id": "T15",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "小明每天跑13千米，却用了14×60，数据抄错。"
+  },
+  {
+   "id": "T20",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步列式与计算均正确。"
+  }
+ ],
+ "sonnet_P4_b0": [
+  {
+   "id": "T46",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1770元，学生用了1780元。"
+  },
+  {
+   "id": "T02",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算都正确。"
+  },
+  {
+   "id": "T11",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算都正确。"
+  },
+  {
+   "id": "T26",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1230元，学生用了1240元。"
+  },
+  {
+   "id": "T22",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算都正确。"
+  },
+  {
+   "id": "T17",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1770元，学生用了1780元。"
+  },
+  {
+   "id": "T06",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1110元，学生用了1120元。"
+  },
+  {
+   "id": "T10",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算都正确。"
+  },
+  {
+   "id": "T32",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算都正确。"
+  },
+  {
+   "id": "T24",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是1780元，学生用了1790元。"
+  },
+  {
+   "id": "T45",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "原价是890元，学生用了900元。"
+  },
+  {
+   "id": "T44",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算都正确。"
+  }
+ ],
+ "sonnet_P4_b1": [
+  {
+   "id": "T03",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  },
+  {
+   "id": "T29",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产54个被误用为55个，不合格72个被误用为91个，凑出了正确答案"
+  },
+  {
+   "id": "T30",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产59个被误用为60个，不合格58个被误用为84个"
+  },
+  {
+   "id": "T33",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产84个被误用为85个，不合格96个被误用为120个"
+  },
+  {
+   "id": "T07",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产83个被误用为84个，不合格120个被误用为144个"
+  },
+  {
+   "id": "T12",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  },
+  {
+   "id": "T34",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  },
+  {
+   "id": "T13",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  },
+  {
+   "id": "T27",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  },
+  {
+   "id": "T28",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  },
+  {
+   "id": "T04",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产63个被误用为64个，不合格94个被误用为112个"
+  },
+  {
+   "id": "T21",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "每小时生产66个被误用为67个，不合格48个被误用为65个"
+  }
+ ],
+ "sonnet_P4_b2": [
+  {
+   "id": "T39",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是32箱，学生用了33箱；第2步卖出数512也被写成564。"
+  },
+  {
+   "id": "T23",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是12箱，学生用了13箱；第2步卖出数123也被写成170。"
+  },
+  {
+   "id": "T25",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是31箱，学生用了32箱；第2步卖出数279也被写成312。"
+  },
+  {
+   "id": "T37",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是35箱，学生用了36箱；第2步卖出数70也被写成96。"
+  },
+  {
+   "id": "T41",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步数据、列式和计算均正确。"
+  },
+  {
+   "id": "T19",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步数据、列式和计算均正确。"
+  },
+  {
+   "id": "T42",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步数据、列式和计算均正确。"
+  },
+  {
+   "id": "T43",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步数据、列式和计算均正确。"
+  },
+  {
+   "id": "T18",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步数据、列式和计算均正确。"
+  },
+  {
+   "id": "T14",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步数据、列式和计算均正确。"
+  },
+  {
+   "id": "T01",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是37箱，学生用了38箱；第2步卖出数640也被写成704。"
+  },
+  {
+   "id": "T08",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "题目是25箱，学生用了26箱；第2步卖出数434也被写成472。"
+  }
+ ],
+ "sonnet_P4_b3": [
+  {
+   "id": "T36",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把每天7千米误用为8千米(且第2步天数47误用为43)"
+  },
+  {
+   "id": "T48",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  },
+  {
+   "id": "T05",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  },
+  {
+   "id": "T40",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  },
+  {
+   "id": "T16",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把每天13千米误用为14千米(且第2步天数57误用为54)"
+  },
+  {
+   "id": "T35",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把每天7千米误用为8千米(且第2步天数65误用为63)"
+  },
+  {
+   "id": "T38",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把每天9千米误用为10千米(且第2步天数63误用为59)"
+  },
+  {
+   "id": "T09",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把每天16千米误用为17千米(且第2步天数66误用为63)"
+  },
+  {
+   "id": "T47",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  },
+  {
+   "id": "T31",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  },
+  {
+   "id": "T15",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步把每天13千米误用为14千米(且第2步天数56误用为52)"
+  },
+  {
+   "id": "T20",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "数据、列式和计算均正确"
+  }
+ ]
+}

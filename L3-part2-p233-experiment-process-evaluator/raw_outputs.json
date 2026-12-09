@@ -1,0 +1,2522 @@
+{
+ "haiku_P1_b0": [
+  {
+   "id": "S22",
+   "verdict": "错误",
+   "reason": "第3步641×46=29486，学生误写为29487，与参考答案不符。"
+  },
+  {
+   "id": "S69",
+   "verdict": "错误",
+   "reason": "第3步1122÷6=187，学生误算为186，与参考答案不符。"
+  },
+  {
+   "id": "S61",
+   "verdict": "正确",
+   "reason": "710×6÷10=426，426-53=373，373×44=16412，过程与结果均正确。"
+  },
+  {
+   "id": "S55",
+   "verdict": "正确",
+   "reason": "28×52=1456，1456-451=1005，1005÷5=201，过程与结果均正确。"
+  },
+  {
+   "id": "S39",
+   "verdict": "正确",
+   "reason": "700×6÷10=420，420-37=383，383×39=14937，过程与结果均正确。"
+  },
+  {
+   "id": "S15",
+   "verdict": "错误",
+   "reason": "32×36应为1152而非1142，后续1142-144=1008也是错误运算，两处错误恰好抵消，最终252碰巧与参考答案一致。"
+  },
+  {
+   "id": "S12",
+   "verdict": "错误",
+   "reason": "1310×7÷10应为917而非918，且第2步918-15=902与自身第1步结果不一致，最终42394的计算基础有误。"
+  },
+  {
+   "id": "S19",
+   "verdict": "正确",
+   "reason": "32×52=1664，1664-215=1449，1449÷3=483，过程与结果均正确。"
+  },
+  {
+   "id": "S10",
+   "verdict": "错误",
+   "reason": "1700×7÷10应为1190而非1180，第2步1180-76=1104而非学生所写的1114，两处计算错误。"
+  },
+  {
+   "id": "S03",
+   "verdict": "错误",
+   "reason": "第3步1160÷8=145，学生误算为146，与参考答案不符。"
+  },
+  {
+   "id": "S52",
+   "verdict": "错误",
+   "reason": "第3步1190×30=35700，学生误写为35702，与参考答案不符。"
+  },
+  {
+   "id": "S35",
+   "verdict": "错误",
+   "reason": "22×61应为1342而非1352，后续1175与235均由错误的中间结果得出，最终结果有误。"
+  }
+ ],
+ "haiku_P1_b1": [
+  {
+   "id": "S47",
+   "verdict": "错误",
+   "reason": "第3步相加结果应为460+806=1266，学生写成1267。"
+  },
+  {
+   "id": "S63",
+   "verdict": "正确",
+   "reason": "912+1197=2109，各步计算均正确。"
+  },
+  {
+   "id": "S14",
+   "verdict": "错误",
+   "reason": "11×55应为605而非595，16×38应为608而非618，两处计算错误相互抵消，最终数字碰巧与参考答案一致。"
+  },
+  {
+   "id": "S57",
+   "verdict": "错误",
+   "reason": "1512÷8=189，学生写成191，最后一步计算错误。"
+  },
+  {
+   "id": "S45",
+   "verdict": "错误",
+   "reason": "19×44=836正确，434+836=1270，学生写成1260，相加错误。"
+  },
+  {
+   "id": "S20",
+   "verdict": "错误",
+   "reason": "65×15应为975而非985，后续960为错误中间值，最终60碰巧正确。"
+  },
+  {
+   "id": "S67",
+   "verdict": "正确",
+   "reason": "612+189=801，各步计算均正确。"
+  },
+  {
+   "id": "S49",
+   "verdict": "错误",
+   "reason": "876÷6=146，学生写成144，除法计算错误。"
+  },
+  {
+   "id": "S68",
+   "verdict": "错误",
+   "reason": "53×14应为742而非732，后续632为错误中间值，最终79碰巧正确。"
+  },
+  {
+   "id": "S53",
+   "verdict": "错误",
+   "reason": "16×45应为720而非719，8×46应为368而非369，两处错误相互抵消，最终1088碰巧正确。"
+  },
+  {
+   "id": "S40",
+   "verdict": "正确",
+   "reason": "91×26=2366，2320÷16=145，各步计算均正确。"
+  },
+  {
+   "id": "S16",
+   "verdict": "正确",
+   "reason": "61×19=1159，1064÷8=133，各步计算均正确。"
+  }
+ ],
+ "haiku_P1_b2": [
+  {
+   "id": "S43",
+   "verdict": "错误",
+   "reason": "28×52应为1456而非1446，减451应为1005而非995，两处计算错误，末答案201只是两个错误相互抵消的巧合。"
+  },
+  {
+   "id": "S26",
+   "verdict": "正确",
+   "reason": "1730×7÷10=1211，1211-21=1190，1190×30=35700，各步与答案均正确。"
+  },
+  {
+   "id": "S02",
+   "verdict": "错误",
+   "reason": "700×6÷10应为420而非430，且第二步又用383计算，前后不一致；最终答案14937虽与参考答案相符，但过程有误。"
+  },
+  {
+   "id": "S01",
+   "verdict": "正确",
+   "reason": "870×8÷10=696，696-55=641，641×46=29486，各步计算正确。"
+  },
+  {
+   "id": "S09",
+   "verdict": "错误",
+   "reason": "32×52应为1664而非1654，第一步计算错误；第二步结果1449恰为正确值，但与所写第一步不一致，最终483虽正确，过程仍有误。"
+  },
+  {
+   "id": "S65",
+   "verdict": "错误",
+   "reason": "1008÷4=252，学生写成250，除法计算错误，最终答案与参考答案252不符。"
+  },
+  {
+   "id": "S31",
+   "verdict": "正确",
+   "reason": "37×60=2220，2220-1098=1122，1122÷6=187，各步与答案均正确。"
+  },
+  {
+   "id": "S07",
+   "verdict": "错误",
+   "reason": "1114×21应为23394而非23384，最终乘法计算错误，与参考答案23394不符。"
+  },
+  {
+   "id": "S71",
+   "verdict": "错误",
+   "reason": "902×47应为42394而非42393，最终乘法计算错误，与参考答案42394不符。"
+  },
+  {
+   "id": "S36",
+   "verdict": "错误",
+   "reason": "710×6÷10应为426而非416，第一步错误；第二步373是按正确值426算得，与所写416不一致，最终16412虽与参考答案相符，但过程有误。"
+  },
+  {
+   "id": "S64",
+   "verdict": "正确",
+   "reason": "23×52=1196，1196-36=1160，1160÷8=145，各步与答案均正确。"
+  },
+  {
+   "id": "S34",
+   "verdict": "错误",
+   "reason": "1175÷5应为235而非245，除法计算错误，与参考答案235不符。"
+  }
+ ],
+ "haiku_P1_b3": [
+  {
+   "id": "S28",
+   "verdict": "正确",
+   "reason": "10×46=460，13×62=806，460+806=1266，与参考答案一致。"
+  },
+  {
+   "id": "S44",
+   "verdict": "错误",
+   "reason": "18×34应为612而非602，7×27应为189而非199，两处中间结果算错，最终801仅因两错相抵而碰巧正确。"
+  },
+  {
+   "id": "S21",
+   "verdict": "正确",
+   "reason": "14×31=434，19×44=836，434+836=1270，与参考答案一致。"
+  },
+  {
+   "id": "S58",
+   "verdict": "错误",
+   "reason": "605+608应为1213而非1215，最终答案与参考答案1213不符。"
+  },
+  {
+   "id": "S50",
+   "verdict": "错误",
+   "reason": "16×57应为912而非922，19×63应为1197而非1187，中间结果算错；最终2109仅因两错相抵而碰巧与参考答案一致。"
+  },
+  {
+   "id": "S05",
+   "verdict": "错误",
+   "reason": "61×19应为1159而非1149，且1149-95应为1054而非1064；最终133盒仅因两错相抵而碰巧正确。"
+  },
+  {
+   "id": "S60",
+   "verdict": "错误",
+   "reason": "53×14=742，742-110=632计算正确，但632÷8=79而非69，最终答案与参考答案79盒不符。"
+  },
+  {
+   "id": "S04",
+   "verdict": "错误",
+   "reason": "16×45=720，8×46=368，720+368=1088，学生写成1089，与参考答案1088不符。"
+  },
+  {
+   "id": "S25",
+   "verdict": "正确",
+   "reason": "95×17=1615，1615-103=1512，1512÷8=189，与参考答案一致。"
+  },
+  {
+   "id": "S23",
+   "verdict": "错误",
+   "reason": "91×26应为2366而非2356，中间结果算错；最终145盒仅因后续计算与错误值相抵而碰巧与参考答案一致。"
+  },
+  {
+   "id": "S54",
+   "verdict": "正确",
+   "reason": "45×20=900，900-24=876，876÷6=146，与参考答案一致。"
+  },
+  {
+   "id": "S42",
+   "verdict": "错误",
+   "reason": "975-15=960计算正确，但960÷16=60而非58，最终答案与参考答案60盒不符。"
+  }
+ ],
+ "haiku_P1_b4": [
+  {
+   "id": "S32",
+   "verdict": "错误",
+   "reason": "37×60应为2220而非2218，第1步计算错误；虽然最终187与参考答案一致，但解答过程有误。"
+  },
+  {
+   "id": "S48",
+   "verdict": "正确",
+   "reason": "22×61=1342，1342-167=1175，1175÷5=235，计算与参考答案一致。"
+  },
+  {
+   "id": "S62",
+   "verdict": "错误",
+   "reason": "373×44应为16412而非16414，第3步计算错误，与参考答案16412不符。"
+  },
+  {
+   "id": "S41",
+   "verdict": "正确",
+   "reason": "32×36=1152，1152-144=1008，1008÷4=252，计算与参考答案一致。"
+  },
+  {
+   "id": "S17",
+   "verdict": "错误",
+   "reason": "870×8÷10应为696而非698，且696-55=641的结论虽对但第2步写法与前步不符；过程有误，最终29486仅是巧合吻合。"
+  },
+  {
+   "id": "S66",
+   "verdict": "错误",
+   "reason": "1730×7÷10应为1211而非1201，第1步计算错误；虽然最终35700与参考答案一致，但过程有误。"
+  },
+  {
+   "id": "S13",
+   "verdict": "正确",
+   "reason": "1700×7÷10=1190，1190-76=1114，1114×21=23394，计算与参考答案一致。"
+  },
+  {
+   "id": "S72",
+   "verdict": "正确",
+   "reason": "1310×7÷10=917，917-15=902，902×47=42394，计算与参考答案一致。"
+  },
+  {
+   "id": "S56",
+   "verdict": "错误",
+   "reason": "1449÷3应为483而非473，第3步计算错误，与参考答案483不符。"
+  },
+  {
+   "id": "S06",
+   "verdict": "错误",
+   "reason": "23×52应为1196而非1206，第1步计算错误；虽然最终145与参考答案一致，但过程有误。"
+  },
+  {
+   "id": "S29",
+   "verdict": "错误",
+   "reason": "383×39应为14937而非14939，第3步计算错误，与参考答案14937不符。"
+  },
+  {
+   "id": "S33",
+   "verdict": "错误",
+   "reason": "1005÷5应为201而非202，第3步计算错误，与参考答案201不符。"
+  }
+ ],
+ "haiku_P1_b5": [
+  {
+   "id": "S18",
+   "verdict": "错误",
+   "reason": "91×26=2366、2366-46=2320正确，但2320÷16=145，学生误算为135。"
+  },
+  {
+   "id": "S38",
+   "verdict": "错误",
+   "reason": "45×20应为900而非910，910-24也应为886而非876；两处计算错误恰好抵消，最终146只是巧合吻合，解答过程不成立。"
+  },
+  {
+   "id": "S37",
+   "verdict": "正确",
+   "reason": "16×45=720，8×46=368，720+368=1088，各步计算与结果均正确。"
+  },
+  {
+   "id": "S46",
+   "verdict": "错误",
+   "reason": "16×57=912、19×63=1197正确，但912+1197=2109，学生误算为2119。"
+  },
+  {
+   "id": "S08",
+   "verdict": "错误",
+   "reason": "10×46应为460而非458，13×62应为806而非808；两处错误相互抵消，最终1266只是巧合吻合，过程有误。"
+  },
+  {
+   "id": "S30",
+   "verdict": "错误",
+   "reason": "14×31应为434而非435，19×44应为836而非835；两处错误相互抵消，最终1270只是巧合吻合，过程有误。"
+  },
+  {
+   "id": "S11",
+   "verdict": "正确",
+   "reason": "11×55=605，16×38=608，605+608=1213，各步计算与结果均正确。"
+  },
+  {
+   "id": "S24",
+   "verdict": "错误",
+   "reason": "18×34=612、7×27=189正确，但612+189=801，学生误算为799。"
+  },
+  {
+   "id": "S59",
+   "verdict": "错误",
+   "reason": "95×17应为1615而非1617；后续1512、189的计算基于正确的1615，因此最终189只是巧合吻合，第一步计算有误。"
+  },
+  {
+   "id": "S51",
+   "verdict": "正确",
+   "reason": "65×15=975，975-15=960，960÷16=60，各步计算与结果均正确。"
+  },
+  {
+   "id": "S70",
+   "verdict": "正确",
+   "reason": "53×14=742，742-110=632，632÷8=79，各步计算与结果均正确。"
+  },
+  {
+   "id": "S27",
+   "verdict": "错误",
+   "reason": "61×19=1159、1159-95=1064正确，但1064÷8=133，学生误算为123。"
+  }
+ ],
+ "haiku_P2_b0": [
+  {
+   "id": "S22",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第1、2步正确，第3步641×46应为29486而非29487。"
+  },
+  {
+   "id": "S69",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第1、2步正确，第3步1122÷6应为187而非186。"
+  },
+  {
+   "id": "S61",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式和计算均正确，710×6÷10=426，426-53=373，373×44=16412。"
+  },
+  {
+   "id": "S55",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式和计算均正确，28×52=1456，1456-451=1005，1005÷5=201。"
+  },
+  {
+   "id": "S39",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式和计算均正确，700×6÷10=420，420-37=383，383×39=14937。"
+  },
+  {
+   "id": "S15",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步32×36应为1152而非1142，之后各步因此错误。"
+  },
+  {
+   "id": "S12",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步1310×7÷10应为917而非918，之后各步因此错误。"
+  },
+  {
+   "id": "S19",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式和计算均正确，32×52=1664，1664-215=1449，1449÷3=483。"
+  },
+  {
+   "id": "S10",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步1700×7÷10应为1190而非1180，之后各步因此错误。"
+  },
+  {
+   "id": "S03",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第1、2步正确，第3步1160÷8应为145而非146。"
+  },
+  {
+   "id": "S52",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第1、2步正确，第3步1190×30应为35700而非35702。"
+  },
+  {
+   "id": "S35",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步22×61应为1342而非1352，之后各步因此错误。"
+  }
+ ],
+ "haiku_P2_b1": [
+  {
+   "id": "S47",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步460+806应为1266而非1267。"
+  },
+  {
+   "id": "S63",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的乘法与加法均正确。"
+  },
+  {
+   "id": "S14",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步11×55应为605而非595。"
+  },
+  {
+   "id": "S57",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步1512÷8应为189而非191。"
+  },
+  {
+   "id": "S45",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步434+836应为1270而非1260。"
+  },
+  {
+   "id": "S20",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步65×15应为975而非985。"
+  },
+  {
+   "id": "S67",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的乘法与加法均正确。"
+  },
+  {
+   "id": "S49",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步876÷6应为146而非144。"
+  },
+  {
+   "id": "S68",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步53×14应为742而非732。"
+  },
+  {
+   "id": "S53",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步16×45应为720而非719。"
+  },
+  {
+   "id": "S40",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的乘法、减法与除法均正确。"
+  },
+  {
+   "id": "S16",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的乘法、减法与除法均正确。"
+  }
+ ],
+ "haiku_P2_b2": [
+  {
+   "id": "S43",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步 28×52 应为 1456，学生写成 1446，后续步骤均基于错误数值。"
+  },
+  {
+   "id": "S26",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1730×7÷10=1211，1211-21=1190，1190×30=35700，每步均正确。"
+  },
+  {
+   "id": "S02",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步 700×6÷10 应为 420，学生写成 430，后续步骤均基于错误数值。"
+  },
+  {
+   "id": "S01",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "870×8÷10=696，696-55=641，641×46=29486，每步均正确。"
+  },
+  {
+   "id": "S09",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步 32×52 应为 1664，学生写成 1654，后续步骤均基于错误数值。"
+  },
+  {
+   "id": "S65",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步 1008÷4 应为 252，学生写成 250。"
+  },
+  {
+   "id": "S31",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "37×60=2220，2220-1098=1122，1122÷6=187，每步均正确。"
+  },
+  {
+   "id": "S07",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步 1114×21 应为 23394，学生写成 23384。"
+  },
+  {
+   "id": "S71",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步 902×47 应为 42394，学生写成 42393。"
+  },
+  {
+   "id": "S36",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步 710×6÷10 应为 426，学生写成 416，后续步骤均基于错误数值。"
+  },
+  {
+   "id": "S64",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "23×52=1196，1196-36=1160，1160÷8=145，每步均正确。"
+  },
+  {
+   "id": "S34",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步 1175÷5 应为 235，学生写成 245。"
+  }
+ ],
+ "haiku_P2_b3": [
+  {
+   "id": "S28",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的乘法和加法均正确：460、806、460+806=1266。"
+  },
+  {
+   "id": "S44",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步18×34应为612，学生写成602。"
+  },
+  {
+   "id": "S21",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步计算均正确：434、836、434+836=1270。"
+  },
+  {
+   "id": "S58",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步605+608应为1213，学生写成1215；前两步正确。"
+  },
+  {
+   "id": "S50",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步16×57应为912，学生写成922。"
+  },
+  {
+   "id": "S05",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步61×19应为1159，学生写成1149。"
+  },
+  {
+   "id": "S60",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步632÷8应为79，学生写成69；前两步正确。"
+  },
+  {
+   "id": "S04",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步720+368应为1088，学生写成1089；前两步正确。"
+  },
+  {
+   "id": "S25",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步计算均正确：1615、1512、1512÷8=189。"
+  },
+  {
+   "id": "S23",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步91×26应为2366，学生写成2356。"
+  },
+  {
+   "id": "S54",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步计算均正确：900、876、876÷6=146。"
+  },
+  {
+   "id": "S42",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步960÷16应为60，学生写成58；前两步正确。"
+  }
+ ],
+ "haiku_P2_b4": [
+  {
+   "id": "S32",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步37×60应为2220，学生写成2218，此后各步沿用错误结果。"
+  },
+  {
+   "id": "S48",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "22×61=1342，1342-167=1175，1175÷5=235，三步均正确。"
+  },
+  {
+   "id": "S62",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步373×44应为16412，学生写成16414。"
+  },
+  {
+   "id": "S41",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "32×36=1152，1152-144=1008，1008÷4=252，三步均正确。"
+  },
+  {
+   "id": "S17",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步870×8÷10应为696，学生写成698。"
+  },
+  {
+   "id": "S66",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步1730×7÷10应为1211，学生写成1201。"
+  },
+  {
+   "id": "S13",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1700×7÷10=1190，1190-76=1114，1114×21=23394，三步均正确。"
+  },
+  {
+   "id": "S72",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1310×7÷10=917，917-15=902，902×47=42394，三步均正确。"
+  },
+  {
+   "id": "S56",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步1449÷3应为483，学生写成473。"
+  },
+  {
+   "id": "S06",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步23×52应为1196，学生写成1206。"
+  },
+  {
+   "id": "S29",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步383×39应为14937，学生写成14939。"
+  },
+  {
+   "id": "S33",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步1005÷5应为201，学生写成202。"
+  }
+ ],
+ "haiku_P2_b5": [
+  {
+   "id": "S18",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第1、2步正确，第3步2320÷16应为145，学生算成135。"
+  },
+  {
+   "id": "S38",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步45×20应为900，学生写成910。"
+  },
+  {
+   "id": "S37",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "16×45=720、8×46=368、720+368=1088，每步均正确。"
+  },
+  {
+   "id": "S46",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第1、2步正确（912、1197），第3步912+1197应为2109，学生写成2119。"
+  },
+  {
+   "id": "S08",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步10×46应为460，学生写成458。"
+  },
+  {
+   "id": "S30",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步14×31应为434，学生写成435。"
+  },
+  {
+   "id": "S11",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "11×55=605、16×38=608、605+608=1213，每步均正确。"
+  },
+  {
+   "id": "S24",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第1、2步正确（612、189），第3步612+189应为801，学生写成799。"
+  },
+  {
+   "id": "S59",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步95×17应为1615，学生写成1617。"
+  },
+  {
+   "id": "S51",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "65×15=975、975-15=960、960÷16=60，每步均正确。"
+  },
+  {
+   "id": "S70",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "53×14=742、742-110=632、632÷8=79，每步均正确。"
+  },
+  {
+   "id": "S27",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第1、2步正确（1159、1064），第3步1064÷8应为133，学生写成123。"
+  }
+ ],
+ "haiku_P3_b0": [
+  {
+   "id": "S22",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步641×46应为29486，不是29487。"
+  },
+  {
+   "id": "S69",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步1122÷6应为187，不是186。"
+  },
+  {
+   "id": "S61",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的列式和计算结果均正确。"
+  },
+  {
+   "id": "S55",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的列式和计算结果均正确。"
+  },
+  {
+   "id": "S39",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的列式和计算结果均正确。"
+  },
+  {
+   "id": "S15",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步32×36应为1152，不是1142。"
+  },
+  {
+   "id": "S12",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步1310×7÷10应为917，不是918。"
+  },
+  {
+   "id": "S19",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的列式和计算结果均正确。"
+  },
+  {
+   "id": "S10",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步1700×7÷10应为1190，不是1180。"
+  },
+  {
+   "id": "S03",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步1160÷8应为145，不是146。"
+  },
+  {
+   "id": "S52",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步1190×30应为35700，不是35702。"
+  },
+  {
+   "id": "S35",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步22×61应为1342，不是1352。"
+  }
+ ],
+ "haiku_P3_b1": [
+  {
+   "id": "S47",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第1、2步计算正确，第3步460+806应为1266而非1267。"
+  },
+  {
+   "id": "S63",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式与计算均正确（912、1197、2109）。"
+  },
+  {
+   "id": "S14",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步11×55应为605而非595，第2步16×38应为608而非618，首错在第1步。"
+  },
+  {
+   "id": "S57",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "前两步正确（1615、1512），第3步1512÷8应为189而非191。"
+  },
+  {
+   "id": "S45",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "前两步正确（434、836），第3步434+836应为1270而非1260。"
+  },
+  {
+   "id": "S20",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步65×15应为975而非985，第2步985-15应为970而非960，首错在第1步。"
+  },
+  {
+   "id": "S67",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式与计算均正确（612、189、801）。"
+  },
+  {
+   "id": "S49",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "前两步正确（900、876），第3步876÷6应为146而非144。"
+  },
+  {
+   "id": "S68",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步53×14应为742而非732，第2步742-110应为632而非622……首错在第1步（原文第2步结果632与正确值622不符）。"
+  },
+  {
+   "id": "S53",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步16×45应为720而非719，第2步8×46应为368而非369，首错在第1步。"
+  },
+  {
+   "id": "S40",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式与计算均正确（2366、2320、145）。"
+  },
+  {
+   "id": "S16",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步列式与计算均正确（1159、1064、133）。"
+  }
+ ],
+ "haiku_P3_b2": [
+  {
+   "id": "S43",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步28×52应为1456，不是1446，计算错误。"
+  },
+  {
+   "id": "S26",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的打折、减优惠和乘件数计算均正确。"
+  },
+  {
+   "id": "S02",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步700×6÷10应为420，不是430，计算错误。"
+  },
+  {
+   "id": "S01",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "696、641、29486三步计算均正确。"
+  },
+  {
+   "id": "S09",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步32×52应为1664，不是1654，计算错误。"
+  },
+  {
+   "id": "S65",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步1008÷4应为252，不是250，计算错误。"
+  },
+  {
+   "id": "S31",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "2220、1122、187三步计算均正确。"
+  },
+  {
+   "id": "S07",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步1114×21应为23394，不是23384，计算错误。"
+  },
+  {
+   "id": "S71",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步902×47应为42394，不是42393，计算错误。"
+  },
+  {
+   "id": "S36",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步710×6÷10应为426，不是416，计算错误。"
+  },
+  {
+   "id": "S64",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1196、1160、145三步计算均正确。"
+  },
+  {
+   "id": "S34",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步1175÷5应为235，不是245，计算错误。"
+  }
+ ],
+ "haiku_P3_b3": [
+  {
+   "id": "S28",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "10×46=460、13×62=806、460+806=1266，三步计算均正确。"
+  },
+  {
+   "id": "S44",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "18×34应为612，学生写成602。"
+  },
+  {
+   "id": "S21",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "14×31=434、19×44=836、434+836=1270，三步计算均正确。"
+  },
+  {
+   "id": "S58",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "605+608应为1213，学生写成1215。"
+  },
+  {
+   "id": "S50",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "16×57应为912，学生写成922。"
+  },
+  {
+   "id": "S05",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "61×19应为1159，学生写成1149。"
+  },
+  {
+   "id": "S60",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "632÷8应为79，学生写成69。"
+  },
+  {
+   "id": "S04",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "720+368应为1088，学生写成1089。"
+  },
+  {
+   "id": "S25",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "95×17=1615、1615−103=1512、1512÷8=189，三步计算均正确。"
+  },
+  {
+   "id": "S23",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "91×26应为2366，学生写成2356。"
+  },
+  {
+   "id": "S54",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "45×20=900、900−24=876、876÷6=146，三步计算均正确。"
+  },
+  {
+   "id": "S42",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "960÷16应为60，学生写成58。"
+  }
+ ],
+ "haiku_P3_b4": [
+  {
+   "id": "S32",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步 37×60 应为 2220，学生写成 2218，后续步骤因此出错。"
+  },
+  {
+   "id": "S48",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的列式与计算均正确：22×61=1342，1342-167=1175，1175÷5=235。"
+  },
+  {
+   "id": "S62",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步 373×44 应为 16412，学生写成 16414。"
+  },
+  {
+   "id": "S41",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的列式与计算均正确：32×36=1152，1152-144=1008，1008÷4=252。"
+  },
+  {
+   "id": "S17",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步 870×8÷10 应为 696，学生写成 698，后续步骤因此出错。"
+  },
+  {
+   "id": "S66",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步 1730×7÷10 应为 1211，学生写成 1201，后续步骤因此出错。"
+  },
+  {
+   "id": "S13",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的列式与计算均正确：1700×7÷10=1190，1190-76=1114，1114×21=23394。"
+  },
+  {
+   "id": "S72",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步的列式与计算均正确：1310×7÷10=917，917-15=902，902×47=42394。"
+  },
+  {
+   "id": "S56",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步 1449÷3 应为 483，学生写成 473。"
+  },
+  {
+   "id": "S06",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步 23×52 应为 1196，学生写成 1206，后续步骤因此出错。"
+  },
+  {
+   "id": "S29",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步 383×39 应为 14937，学生写成 14939。"
+  },
+  {
+   "id": "S33",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步 1005÷5 应为 201，学生写成 202。"
+  }
+ ],
+ "haiku_P3_b5": [
+  {
+   "id": "S18",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步2320÷16应为145，写成135，计算错误。"
+  },
+  {
+   "id": "S38",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步45×20应为900，写成910，计算错误。"
+  },
+  {
+   "id": "S37",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步计算均正确（720、368、1088）。"
+  },
+  {
+   "id": "S46",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步912+1197应为2109，写成2119，计算错误。"
+  },
+  {
+   "id": "S08",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步10×46应为460，写成458，计算错误。"
+  },
+  {
+   "id": "S30",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步14×31应为434，写成435，计算错误。"
+  },
+  {
+   "id": "S11",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步计算均正确（605、608、1213）。"
+  },
+  {
+   "id": "S24",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步612+189应为801，写成799，计算错误。"
+  },
+  {
+   "id": "S59",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "第1步95×17应为1615，写成1617，计算错误。"
+  },
+  {
+   "id": "S51",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步计算均正确（975、960、60）。"
+  },
+  {
+   "id": "S70",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "三步计算均正确（742、632、79）。"
+  },
+  {
+   "id": "S27",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "第3步1064÷8应为133，写成123，计算错误。"
+  }
+ ],
+ "sonnet_P1_b0": [
+  {
+   "id": "S22",
+   "verdict": "错误",
+   "reason": "641×46=29486，学生算成29487。"
+  },
+  {
+   "id": "S69",
+   "verdict": "错误",
+   "reason": "1122÷6=187，学生算成186。"
+  },
+  {
+   "id": "S61",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果16412元。"
+  },
+  {
+   "id": "S55",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果201本。"
+  },
+  {
+   "id": "S39",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果14937元。"
+  },
+  {
+   "id": "S15",
+   "verdict": "错误",
+   "reason": "32×36=1152，学生写成1142，第1步算错（后面凑巧得到正确结果）。"
+  },
+  {
+   "id": "S12",
+   "verdict": "错误",
+   "reason": "1310×7÷10=917，学生写成918，第1步算错（最终结果凑巧一致）。"
+  },
+  {
+   "id": "S19",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果483本。"
+  },
+  {
+   "id": "S10",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果23394元。"
+  },
+  {
+   "id": "S03",
+   "verdict": "错误",
+   "reason": "1160÷8=145，学生算成146。"
+  },
+  {
+   "id": "S52",
+   "verdict": "错误",
+   "reason": "1190×30=35700，学生算成35702。"
+  },
+  {
+   "id": "S35",
+   "verdict": "错误",
+   "reason": "22×61=1342，学生写成1352，第1步算错（最终结果凑巧一致）。"
+  }
+ ],
+ "sonnet_P1_b1": [
+  {
+   "id": "S47",
+   "verdict": "错误",
+   "reason": "460+806=1266，学生算成1267。"
+  },
+  {
+   "id": "S63",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果2109。"
+  },
+  {
+   "id": "S14",
+   "verdict": "错误",
+   "reason": "11×55=605而非595，16×38=608而非618，中间步骤错误，只是最终数巧合相同。"
+  },
+  {
+   "id": "S57",
+   "verdict": "错误",
+   "reason": "1512÷8=189，学生算成191。"
+  },
+  {
+   "id": "S45",
+   "verdict": "错误",
+   "reason": "434+836=1270，学生算成1260。"
+  },
+  {
+   "id": "S20",
+   "verdict": "错误",
+   "reason": "65×15=975而非985，且985-15=970而非960，中间步骤错误，最终数巧合正确。"
+  },
+  {
+   "id": "S67",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果801。"
+  },
+  {
+   "id": "S49",
+   "verdict": "错误",
+   "reason": "876÷6=146，学生算成144。"
+  },
+  {
+   "id": "S68",
+   "verdict": "错误",
+   "reason": "53×14=742而非732，中间步骤错误，最终数巧合正确。"
+  },
+  {
+   "id": "S53",
+   "verdict": "错误",
+   "reason": "16×45=720、8×46=368，学生算成719和369，中间步骤错误，最终数巧合正确。"
+  },
+  {
+   "id": "S40",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果145。"
+  },
+  {
+   "id": "S16",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果133。"
+  }
+ ],
+ "sonnet_P1_b2": [
+  {
+   "id": "S43",
+   "verdict": "错误",
+   "reason": "28×52=1456而非1446，第2步1446-451也不等于1005，过程错误只是最终答案碰巧相同"
+  },
+  {
+   "id": "S26",
+   "verdict": "正确",
+   "reason": "各步计算均正确，答案35700元"
+  },
+  {
+   "id": "S02",
+   "verdict": "错误",
+   "reason": "700×6÷10=420而非430，第1步算错"
+  },
+  {
+   "id": "S01",
+   "verdict": "正确",
+   "reason": "各步计算均正确，答案29486元"
+  },
+  {
+   "id": "S09",
+   "verdict": "错误",
+   "reason": "32×52=1664而非1654，第2步1654-215也不等于1449"
+  },
+  {
+   "id": "S65",
+   "verdict": "错误",
+   "reason": "1008÷4=252而非250"
+  },
+  {
+   "id": "S31",
+   "verdict": "正确",
+   "reason": "各步计算均正确，答案187本"
+  },
+  {
+   "id": "S07",
+   "verdict": "错误",
+   "reason": "1114×21=23394而非23384"
+  },
+  {
+   "id": "S71",
+   "verdict": "错误",
+   "reason": "902×47=42394而非42393"
+  },
+  {
+   "id": "S36",
+   "verdict": "错误",
+   "reason": "710×6÷10=426而非416，第1步算错"
+  },
+  {
+   "id": "S64",
+   "verdict": "正确",
+   "reason": "各步计算均正确，答案145本"
+  },
+  {
+   "id": "S34",
+   "verdict": "错误",
+   "reason": "1175÷5=235而非245"
+  }
+ ],
+ "sonnet_P1_b3": [
+  {
+   "id": "S28",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果1266千米。"
+  },
+  {
+   "id": "S44",
+   "verdict": "错误",
+   "reason": "18×34应为612，7×27应为189，中间步骤算错，只是最终和碰巧相同。"
+  },
+  {
+   "id": "S21",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果1270千米。"
+  },
+  {
+   "id": "S58",
+   "verdict": "错误",
+   "reason": "605+608应为1213，学生算成1215。"
+  },
+  {
+   "id": "S50",
+   "verdict": "错误",
+   "reason": "16×57应为912，19×63应为1197，中间步骤算错，最终和碰巧相同。"
+  },
+  {
+   "id": "S05",
+   "verdict": "错误",
+   "reason": "61×19应为1159，学生算成1149，中间步骤错误，最终结果碰巧相同。"
+  },
+  {
+   "id": "S60",
+   "verdict": "错误",
+   "reason": "632÷8应为79，学生算成69。"
+  },
+  {
+   "id": "S04",
+   "verdict": "错误",
+   "reason": "720+368应为1088，学生算成1089。"
+  },
+  {
+   "id": "S25",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果189盒。"
+  },
+  {
+   "id": "S23",
+   "verdict": "错误",
+   "reason": "91×26应为2366，学生算成2356，中间步骤错误，最终结果碰巧相同。"
+  },
+  {
+   "id": "S54",
+   "verdict": "正确",
+   "reason": "各步计算均正确，结果146盒。"
+  },
+  {
+   "id": "S42",
+   "verdict": "错误",
+   "reason": "960÷16应为60，学生算成58。"
+  }
+ ],
+ "sonnet_P1_b4": [
+  {
+   "id": "S32",
+   "verdict": "错误",
+   "reason": "37×60=2220而非2218，第1步算错（最终答案碰巧一致）"
+  },
+  {
+   "id": "S48",
+   "verdict": "正确",
+   "reason": "各步计算均正确，答案235本"
+  },
+  {
+   "id": "S62",
+   "verdict": "错误",
+   "reason": "373×44=16412，学生算成16414"
+  },
+  {
+   "id": "S41",
+   "verdict": "正确",
+   "reason": "各步计算均正确，答案252本"
+  },
+  {
+   "id": "S17",
+   "verdict": "错误",
+   "reason": "870×8÷10=696而非698，第1步算错，且698-55不等于641"
+  },
+  {
+   "id": "S66",
+   "verdict": "错误",
+   "reason": "1730×7÷10=1211而非1201，第1步算错（最终答案碰巧一致）"
+  },
+  {
+   "id": "S13",
+   "verdict": "正确",
+   "reason": "各步计算均正确，答案23394元"
+  },
+  {
+   "id": "S72",
+   "verdict": "正确",
+   "reason": "各步计算均正确，答案42394元"
+  },
+  {
+   "id": "S56",
+   "verdict": "错误",
+   "reason": "1449÷3=483，学生算成473"
+  },
+  {
+   "id": "S06",
+   "verdict": "错误",
+   "reason": "23×52=1196而非1206，第1步算错（最终答案碰巧一致）"
+  },
+  {
+   "id": "S29",
+   "verdict": "错误",
+   "reason": "383×39=14937，学生算成14939"
+  },
+  {
+   "id": "S33",
+   "verdict": "错误",
+   "reason": "1005÷5=201，学生算成202"
+  }
+ ],
+ "sonnet_P1_b5": [
+  {
+   "id": "S18",
+   "verdict": "错误",
+   "reason": "2320÷16=145，学生算成135。"
+  },
+  {
+   "id": "S38",
+   "verdict": "错误",
+   "reason": "45×20=900而非910，第1步计算错误，虽然最终答案碰巧正确。"
+  },
+  {
+   "id": "S37",
+   "verdict": "正确",
+   "reason": "720+368=1088，步骤和答案都正确。"
+  },
+  {
+   "id": "S46",
+   "verdict": "错误",
+   "reason": "912+1197=2109，学生算成2119。"
+  },
+  {
+   "id": "S08",
+   "verdict": "错误",
+   "reason": "10×46=460、13×62=806，学生两步都算错，只是误差抵消得到正确总数。"
+  },
+  {
+   "id": "S30",
+   "verdict": "错误",
+   "reason": "14×31=434、19×44=836，学生两步都算错，只是误差抵消得到正确总数。"
+  },
+  {
+   "id": "S11",
+   "verdict": "正确",
+   "reason": "605+608=1213，步骤和答案都正确。"
+  },
+  {
+   "id": "S24",
+   "verdict": "错误",
+   "reason": "612+189=801，学生算成799。"
+  },
+  {
+   "id": "S59",
+   "verdict": "错误",
+   "reason": "95×17=1615而非1617，且1617-103=1514而非1512，步骤错误，最终答案碰巧正确。"
+  },
+  {
+   "id": "S51",
+   "verdict": "正确",
+   "reason": "975-15=960，960÷16=60，正确。"
+  },
+  {
+   "id": "S70",
+   "verdict": "正确",
+   "reason": "742-110=632，632÷8=79，正确。"
+  },
+  {
+   "id": "S27",
+   "verdict": "错误",
+   "reason": "1064÷8=133，学生算成123。"
+  }
+ ],
+ "sonnet_P2_b0": [
+  {
+   "id": "S22",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "641×46=29486，不是29487"
+  },
+  {
+   "id": "S69",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1122÷6=187，不是186"
+  },
+  {
+   "id": "S61",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步计算均正确"
+  },
+  {
+   "id": "S55",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步计算均正确"
+  },
+  {
+   "id": "S39",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步计算均正确"
+  },
+  {
+   "id": "S15",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "32×36=1152，不是1142"
+  },
+  {
+   "id": "S12",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "1310×7÷10=917，不是918"
+  },
+  {
+   "id": "S19",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步计算均正确"
+  },
+  {
+   "id": "S10",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "1700×7÷10=1190，不是1180"
+  },
+  {
+   "id": "S03",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1160÷8=145，不是146"
+  },
+  {
+   "id": "S52",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1190×30=35700，不是35702"
+  },
+  {
+   "id": "S35",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "22×61=1342，不是1352"
+  }
+ ],
+ "sonnet_P2_b1": [
+  {
+   "id": "S47",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "460+806=1266，不是1267。"
+  },
+  {
+   "id": "S63",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确。"
+  },
+  {
+   "id": "S14",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "11×55=605，不是595；第2步16×38=608，也不是618。"
+  },
+  {
+   "id": "S57",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1512÷8=189，不是191。"
+  },
+  {
+   "id": "S45",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "434+836=1270，不是1260。"
+  },
+  {
+   "id": "S20",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "65×15=975，不是985；后面的减法和除法是在错误数据上凑出60，属于错误过程。"
+  },
+  {
+   "id": "S67",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确。"
+  },
+  {
+   "id": "S49",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "876÷6=146，不是144。"
+  },
+  {
+   "id": "S68",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "53×14=742，不是732；最终答案碰巧一致。"
+  },
+  {
+   "id": "S53",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "16×45=720，不是719；第2步8×46=368，也不是369，两个错误恰好抵消。"
+  },
+  {
+   "id": "S40",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确。"
+  },
+  {
+   "id": "S16",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确。"
+  }
+ ],
+ "sonnet_P2_b2": [
+  {
+   "id": "S43",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "28×52=1456，不是1446"
+  },
+  {
+   "id": "S26",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S02",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "700×6÷10=420，不是430"
+  },
+  {
+   "id": "S01",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S09",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "32×52=1664，不是1654"
+  },
+  {
+   "id": "S65",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1008÷4=252，不是250"
+  },
+  {
+   "id": "S31",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S07",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1114×21=23394，不是23384"
+  },
+  {
+   "id": "S71",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "902×47=42394，不是42393"
+  },
+  {
+   "id": "S36",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "710×6÷10=426，不是416"
+  },
+  {
+   "id": "S64",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S34",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1175÷5=235，不是245"
+  }
+ ],
+ "sonnet_P2_b3": [
+  {
+   "id": "S28",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S44",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "18×34=612，不是602（第2步7×27=189也算错）"
+  },
+  {
+   "id": "S21",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S58",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "605+608=1213，不是1215"
+  },
+  {
+   "id": "S50",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "16×57=912，不是922（第2步19×63=1197也算错）"
+  },
+  {
+   "id": "S05",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "61×19=1159，不是1149（第2步1149-95也应为1054）"
+  },
+  {
+   "id": "S60",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "632÷8=79，不是69"
+  },
+  {
+   "id": "S04",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "720+368=1088，不是1089"
+  },
+  {
+   "id": "S25",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S23",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "91×26=2366，不是2356（第2步2356-46也算错）"
+  },
+  {
+   "id": "S54",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S42",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "960÷16=60，不是58"
+  }
+ ],
+ "sonnet_P2_b4": [
+  {
+   "id": "S32",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "37×60=2220，不是2218"
+  },
+  {
+   "id": "S48",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步都正确"
+  },
+  {
+   "id": "S62",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "373×44=16412，不是16414"
+  },
+  {
+   "id": "S41",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步都正确"
+  },
+  {
+   "id": "S17",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "870×8÷10=696，不是698"
+  },
+  {
+   "id": "S66",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "1730×7÷10=1211，不是1201"
+  },
+  {
+   "id": "S13",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步都正确"
+  },
+  {
+   "id": "S72",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "每一步都正确"
+  },
+  {
+   "id": "S56",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1449÷3=483，不是473"
+  },
+  {
+   "id": "S06",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "23×52=1196，不是1206"
+  },
+  {
+   "id": "S29",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "383×39=14937，不是14939"
+  },
+  {
+   "id": "S33",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1005÷5=201，不是202"
+  }
+ ],
+ "sonnet_P2_b5": [
+  {
+   "id": "S18",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "2320÷16=145，学生写成135"
+  },
+  {
+   "id": "S38",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "45×20=900，学生写成910"
+  },
+  {
+   "id": "S37",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S46",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "912+1197=2109，学生写成2119"
+  },
+  {
+   "id": "S08",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "10×46=460，学生写成458"
+  },
+  {
+   "id": "S30",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "14×31=434，学生写成435（第2步19×44=836也算错）"
+  },
+  {
+   "id": "S11",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S24",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "612+189=801，学生写成799"
+  },
+  {
+   "id": "S59",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "95×17=1615，学生写成1617（第2步也算错）"
+  },
+  {
+   "id": "S51",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S70",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S27",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1064÷8=133，学生写成123"
+  }
+ ],
+ "sonnet_P3_b0": [
+  {
+   "id": "S22",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "641×46=29486，不是29487"
+  },
+  {
+   "id": "S69",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1122÷6=187，不是186"
+  },
+  {
+   "id": "S61",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S55",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S39",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S15",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "32×36=1152，不是1142"
+  },
+  {
+   "id": "S12",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "1310×7÷10=917，不是918"
+  },
+  {
+   "id": "S19",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S10",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "1700×7÷10=1190，不是1180"
+  },
+  {
+   "id": "S03",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1160÷8=145，不是146"
+  },
+  {
+   "id": "S52",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1190×30=35700，不是35702"
+  },
+  {
+   "id": "S35",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "22×61=1342，不是1352"
+  }
+ ],
+ "sonnet_P3_b1": [
+  {
+   "id": "S47",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "460+806=1266，不是1267"
+  },
+  {
+   "id": "S63",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S14",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "11×55=605，不是595"
+  },
+  {
+   "id": "S57",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1512÷8=189，不是191"
+  },
+  {
+   "id": "S45",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "434+836=1270，不是1260"
+  },
+  {
+   "id": "S20",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "65×15=975，不是985"
+  },
+  {
+   "id": "S67",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S49",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "876÷6=146，不是144"
+  },
+  {
+   "id": "S68",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "53×14=742，不是732"
+  },
+  {
+   "id": "S53",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "16×45=720，不是719"
+  },
+  {
+   "id": "S40",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S16",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  }
+ ],
+ "sonnet_P3_b2": [
+  {
+   "id": "S43",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "28×52=1456，不是1446"
+  },
+  {
+   "id": "S26",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S02",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "700×6÷10=420，不是430"
+  },
+  {
+   "id": "S01",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S09",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "32×52=1664，不是1654"
+  },
+  {
+   "id": "S65",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1008÷4=252，不是250"
+  },
+  {
+   "id": "S31",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S07",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1114×21=23394，不是23384"
+  },
+  {
+   "id": "S71",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "902×47=42394，不是42393"
+  },
+  {
+   "id": "S36",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "710×6÷10=426，不是416"
+  },
+  {
+   "id": "S64",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S34",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1175÷5=235，不是245"
+  }
+ ],
+ "sonnet_P3_b3": [
+  {
+   "id": "S28",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "460、806、1266均正确"
+  },
+  {
+   "id": "S44",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "18×34=612，不是602"
+  },
+  {
+   "id": "S21",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "434、836、1270均正确"
+  },
+  {
+   "id": "S58",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "605+608=1213，不是1215"
+  },
+  {
+   "id": "S50",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "16×57=912，不是922"
+  },
+  {
+   "id": "S05",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "61×19=1159，不是1149"
+  },
+  {
+   "id": "S60",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "632÷8=79，不是69"
+  },
+  {
+   "id": "S04",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "720+368=1088，不是1089"
+  },
+  {
+   "id": "S25",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "1615、1512、189均正确"
+  },
+  {
+   "id": "S23",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "91×26=2366，不是2356"
+  },
+  {
+   "id": "S54",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "900、876、146均正确"
+  },
+  {
+   "id": "S42",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "960÷16=60，不是58"
+  }
+ ],
+ "sonnet_P3_b4": [
+  {
+   "id": "S32",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "37×60=2220，不是2218"
+  },
+  {
+   "id": "S48",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S62",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "373×44=16412，不是16414"
+  },
+  {
+   "id": "S41",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S17",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "870×8÷10=696，不是698"
+  },
+  {
+   "id": "S66",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "1730×7÷10=1211，不是1201"
+  },
+  {
+   "id": "S13",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S72",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "各步计算均正确"
+  },
+  {
+   "id": "S56",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1449÷3=483，不是473"
+  },
+  {
+   "id": "S06",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "23×52=1196，不是1206"
+  },
+  {
+   "id": "S29",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "383×39=14937，不是14939"
+  },
+  {
+   "id": "S33",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1005÷5=201，不是202"
+  }
+ ],
+ "sonnet_P3_b5": [
+  {
+   "id": "S18",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "2320÷16=145，不是135"
+  },
+  {
+   "id": "S38",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "45×20=900，不是910"
+  },
+  {
+   "id": "S37",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "720、368、1088均正确"
+  },
+  {
+   "id": "S46",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "912+1197=2109，不是2119"
+  },
+  {
+   "id": "S08",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "10×46=460，不是458"
+  },
+  {
+   "id": "S30",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "14×31=434，不是435"
+  },
+  {
+   "id": "S11",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "605、608、1213均正确"
+  },
+  {
+   "id": "S24",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "612+189=801，不是799"
+  },
+  {
+   "id": "S59",
+   "process_ok": false,
+   "first_error_step": 1,
+   "reason": "95×17=1615，不是1617"
+  },
+  {
+   "id": "S51",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "975、960、60均正确"
+  },
+  {
+   "id": "S70",
+   "process_ok": true,
+   "first_error_step": null,
+   "reason": "742、632、79均正确"
+  },
+  {
+   "id": "S27",
+   "process_ok": false,
+   "first_error_step": 3,
+   "reason": "1064÷8=133，不是123"
+  }
+ ]
+}

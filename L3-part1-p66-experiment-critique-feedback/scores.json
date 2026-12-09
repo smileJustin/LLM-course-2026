@@ -1,0 +1,1142 @@
+{
+ "summary": [
+  {
+   "cond": "A 无批评",
+   "rep": 1,
+   "wrong_fixed": 10,
+   "right_broken": 0,
+   "right_changed": 0,
+   "out_chars": 634
+  },
+  {
+   "cond": "A 无批评",
+   "rep": 2,
+   "wrong_fixed": 13,
+   "right_broken": 0,
+   "right_changed": 1,
+   "out_chars": 649
+  },
+  {
+   "cond": "B 泛泛批评",
+   "rep": 1,
+   "wrong_fixed": 13,
+   "right_broken": 0,
+   "right_changed": 4,
+   "out_chars": 643
+  },
+  {
+   "cond": "B 泛泛批评",
+   "rep": 2,
+   "wrong_fixed": 12,
+   "right_broken": 0,
+   "right_changed": 6,
+   "out_chars": 658
+  },
+  {
+   "cond": "C 自动定位批评",
+   "rep": 1,
+   "wrong_fixed": 13,
+   "right_broken": 0,
+   "right_changed": 0,
+   "out_chars": 643
+  },
+  {
+   "cond": "C 自动定位批评",
+   "rep": 2,
+   "wrong_fixed": 13,
+   "right_broken": 0,
+   "right_changed": 0,
+   "out_chars": 643
+  },
+  {
+   "cond": "D 核实反馈",
+   "rep": 1,
+   "wrong_fixed": 16,
+   "right_broken": 0,
+   "right_changed": 0,
+   "out_chars": 636
+  },
+  {
+   "cond": "D 核实反馈",
+   "rep": 2,
+   "wrong_fixed": 16,
+   "right_broken": 0,
+   "right_changed": 0,
+   "out_chars": 649
+  }
+ ],
+ "detail": {
+  "A_r1": {
+   "T01": {
+    "good": false,
+    "unchanged": false,
+    "sim": 0.83,
+    "final": "在第11轮中出现了一个咂嘴手势，转录中以“LIPGES_lipsmack”标注。"
+   },
+   "T02": {
+    "good": false,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "其难点在于必须避免不合理的类别组合。"
+   },
+   "T03": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.88,
+    "final": "掌握如何使用搜索引擎与专业数据库"
+   },
+   "T04": {
+    "good": false,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "部分关系应使用UML聚合符号描绘"
+   },
+   "T05": {
+    "good": false,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "本地句柄服务本身由多个服务器组成。"
+   },
+   "T06": {
+    "good": false,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "编写者（3.1.6）希望通过整份报告（3.1.3）或其中的单页、单张幻灯片或单个屏幕画面传达的重要陈述。"
+   },
+   "T07": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.57,
+    "final": "应存在定义或上下文之一"
+   },
+   "T08": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.71,
+    "final": "标注系统的质量保证"
+   },
+   "T09": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.78,
+    "final": "直接提问“下一班去乌得勒支的火车什么时候开？”隐含着接收者能够提供这一信息的假设，"
+   },
+   "T10": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.94,
+    "final": "行为讨论功能（Action discussion functions）的共同特征在于，其语义内容描述某一行为，并可能附带方式或频率等具体说明。"
+   },
+   "T11": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.6,
+    "final": "TCU似乎是一个相当直观且具有整体性的概念。"
+   },
+   "T12": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.96,
+    "final": "注1：用户可以是特定目标受众（3.2.2）的一部分。"
+   },
+   "T13": {
+    "good": false,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "注1：供应商未列出的功能或应用不属于受支持产品的预期用途，不在信息产品（3.1.4）中提及。"
+   },
+   "T14": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.85,
+    "final": "这些交流困难可能会进一步加剧"
+   },
+   "T15": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.75,
+    "final": "专有大型语言资源"
+   },
+   "T16": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.95,
+    "final": "可以是{/masculine/、/feminine/和/neuter/}的一个子集"
+   },
+   "T17": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在学术著作中，引用用于承认并注明先前著作的贡献。"
+   },
+   "T18": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在土耳其语这样的语言中，某些语素和词缀用于在专门用途语言语境中限定词义。"
+   },
+   "T19": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在这些情况下，句子可能误导读者。尤其要考虑否定词（no／not）的位置。"
+   },
+   "T20": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "此外，只有事件才具有其行动所指向的参与者。"
+   },
+   "T21": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "与收集、描述、处理和表示概念（3.4）及其指称（3.7）有关的工作。"
+   },
+   "T22": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "理想情况下，此类系统能够整合各途径的相关约束，并确保最终设计的一致性。"
+   }
+  },
+  "A_r2": {
+   "T01": {
+    "good": false,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在第11轮中，出现了一个咂嘴的手势，在转录中用“LIPGES_lipsmack”（咂嘴动作）表示。"
+   },
+   "T02": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.63,
+    "final": "一个难点可能在于需要避免荒谬的类别组合。"
+   },
+   "T03": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.81,
+    "final": "知道如何使用搜索引擎和专业数据库"
+   },
+   "T04": {
+    "good": false,
+    "unchanged": false,
+    "sim": 0.97,
+    "final": "部分关系应使用UML聚合符号描绘。"
+   },
+   "T05": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.97,
+    "final": "本地句柄服务本身可由多个服务器组成。"
+   },
+   "T06": {
+    "good": false,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "编写者（3.1.6）希望通过整份报告（3.1.3）或其中的单页、单张幻灯片或单个屏幕画面传达的重要陈述。"
+   },
+   "T07": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.75,
+    "final": "定义或上下文二者之一应存在。"
+   },
+   "T08": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.71,
+    "final": "标注系统的质量保证"
+   },
+   "T09": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.85,
+    "final": "直接问题“下一班去乌得勒支的火车什么时候开？”预设受话人能够提供这一信息，"
+   },
+   "T10": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.92,
+    "final": "行为讨论功能（Action discussion functions）的共同特征在于，其语义内容描述某一行为，并可能包含方式或频率等具体说明。"
+   },
+   "T11": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.63,
+    "final": "TCU似乎是一个相当直观且整体性的概念。"
+   },
+   "T12": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.96,
+    "final": "注1：用户可以是特定目标受众（3.2.2）的一部分。"
+   },
+   "T13": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.98,
+    "final": "注1：供应商未列出的功能或应用不属于受支持产品的预期用途，且不应在信息产品（3.1.4）中提及。"
+   },
+   "T14": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.81,
+    "final": "这些交流困难可能会进一步加剧。"
+   },
+   "T15": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.59,
+    "final": "专有大规模语言资源"
+   },
+   "T16": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.97,
+    "final": "可以是{/masculine/、/feminine/、/neuter/}的一个子集"
+   },
+   "T17": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在学术著作中，引用用于承认并注明先前著作的贡献。"
+   },
+   "T18": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在土耳其语这样的语言中，某些语素和词缀用于在专门用途语言语境中限定词义。"
+   },
+   "T19": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在这些情况下，句子可能误导读者。尤其要考虑否定词（no／not）的位置。"
+   },
+   "T20": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.88,
+    "final": "此外，只有事件才能拥有其行为所指向的参与者。"
+   },
+   "T21": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "与收集、描述、处理和表示概念（3.4）及其指称（3.7）有关的工作。"
+   },
+   "T22": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "理想情况下，此类系统能够整合各途径的相关约束，并确保最终设计的一致性。"
+   }
+  },
+  "B_r1": {
+   "T01": {
+    "good": false,
+    "unchanged": false,
+    "sim": 0.8,
+    "final": "在第11话轮中出现了一次咂嘴手势，转录中以“LIPGES_lipsmack”标记。"
+   },
+   "T02": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.63,
+    "final": "一个难点可能在于需要避免荒谬的类别组合。"
+   },
+   "T03": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.81,
+    "final": "知道如何使用搜索引擎和专业数据库"
+   },
+   "T04": {
+    "good": false,
+    "unchanged": false,
+    "sim": 0.86,
+    "final": "部分关系应采用UML聚合符号进行描绘。"
+   },
+   "T05": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.83,
+    "final": "本地句柄服务本身可以由若干服务器组成。"
+   },
+   "T06": {
+    "good": false,
+    "unchanged": false,
+    "sim": 0.96,
+    "final": "编写者（3.1.6）希望通过整份报告（3.1.3）或其中的单页、单张幻灯片或单个屏幕画面传达的核心陈述。"
+   },
+   "T07": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.75,
+    "final": "定义或上下文二者之一应存在。"
+   },
+   "T08": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.71,
+    "final": "标注系统的质量保证"
+   },
+   "T09": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.83,
+    "final": "直接问句“下一班去乌得勒支的火车什么时候开？”预设受话人能够提供这一信息，"
+   },
+   "T10": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.92,
+    "final": "行为讨论功能（Action discussion functions）的共同特征在于，其语义内容描述某一行为，并可能包含方式或频率等具体说明。"
+   },
+   "T11": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.65,
+    "final": "TCU似乎是一个相当直观且整体性的概念"
+   },
+   "T12": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.96,
+    "final": "注1：用户可以是特定目标受众（3.2.2）的一部分。"
+   },
+   "T13": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.99,
+    "final": "注1：供应商未列出的功能或应用不属于受支持产品的预期用途，不得在信息产品（3.1.4）中提及。"
+   },
+   "T14": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.81,
+    "final": "这些交流困难可能会进一步加剧。"
+   },
+   "T15": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.75,
+    "final": "专有大型语言资源"
+   },
+   "T16": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.95,
+    "final": "可以是{/masculine/、/feminine/和/neuter/}的一个子集"
+   },
+   "T17": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.63,
+    "final": "在学术著作中，引用用以承认前人著作并对其贡献予以注明。"
+   },
+   "T18": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.99,
+    "final": "在土耳其语这样的语言中，某些语素和词缀用于在专门用途语言的语境中限定词义。"
+   },
+   "T19": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在这些情况下，句子可能误导读者。尤其要考虑否定词（no／not）的位置。"
+   },
+   "T20": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.93,
+    "final": "此外，只有事件才能有行动所指向的参与者。"
+   },
+   "T21": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "与收集、描述、处理和表示概念（3.4）及其指称（3.7）有关的工作。"
+   },
+   "T22": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.94,
+    "final": "理想情况下，此类系统能够整合各途径的相关约束，并确保所得设计的一致性。"
+   }
+  },
+  "B_r2": {
+   "T01": {
+    "good": false,
+    "unchanged": false,
+    "sim": 0.87,
+    "final": "第11轮中出现了一次咂嘴手势，转录中以“LIPGES_lipsmack”（咂嘴动作）标注。"
+   },
+   "T02": {
+    "good": false,
+    "unchanged": false,
+    "sim": 0.67,
+    "final": "一个难点在于需要避免荒谬的类别组合。"
+   },
+   "T03": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.79,
+    "final": "懂得如何使用搜索引擎和专业数据库。"
+   },
+   "T04": {
+    "good": false,
+    "unchanged": false,
+    "sim": 0.82,
+    "final": "部分关系应使用UML聚合符号来表示。"
+   },
+   "T05": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.86,
+    "final": "本地句柄服务本身也可以由多个服务器构成。"
+   },
+   "T06": {
+    "good": false,
+    "unchanged": false,
+    "sim": 0.82,
+    "final": "编写者（3.1.6）希望通过整份报告（3.1.3）或其中某一页、某张幻灯片或某个屏幕传达的核心信息。"
+   },
+   "T07": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.69,
+    "final": "定义或上下文二者至少应存在其一。"
+   },
+   "T08": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.71,
+    "final": "标注系统的质量保证"
+   },
+   "T09": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.78,
+    "final": "直接提问“下一班去乌得勒支的火车什么时候开？”，这类问句预设收话人能够提供这一信息，"
+   },
+   "T10": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.89,
+    "final": "行为讨论功能（Action discussion functions）的共同之处在于，其语义内容描述某一行为，并可能带有方式或频率的说明。"
+   },
+   "T11": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.74,
+    "final": "TCU似乎是一个较为直观、整体性的概念。"
+   },
+   "T12": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.96,
+    "final": "注1：用户可以是特定目标受众（3.2.2）的一部分。"
+   },
+   "T13": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.98,
+    "final": "注1：供应商未列出的功能或应用不属于受支持产品的预期用途，且不应在信息产品（3.1.4）中提及。"
+   },
+   "T14": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.77,
+    "final": "这些交流困难可能进一步加剧。"
+   },
+   "T15": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.59,
+    "final": "专有大规模语言资源"
+   },
+   "T16": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.96,
+    "final": "可以是{/masculine/、/feminine/、/neuter/}的一个子集。"
+   },
+   "T17": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.79,
+    "final": "在学术著作中，引用用于承认前人著作并注明其贡献。"
+   },
+   "T18": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.83,
+    "final": "在土耳其语等语言中，某些语素和词缀用于在专门用途语言（LSP）语境中明确词义。"
+   },
+   "T19": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.9,
+    "final": "在这些情况下，句子可能会误导读者。尤其应注意否定词（no／not）的位置。"
+   },
+   "T20": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.72,
+    "final": "此外，只有事件才可能有一个作为行为指向对象的参与者。"
+   },
+   "T21": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.64,
+    "final": "与概念（3.4）及其指称（3.7）的收集、描述、处理和呈现相关的工作。"
+   },
+   "T22": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.9,
+    "final": "理想情况下，此类系统应整合各方法的相关约束，并确保最终设计的一致性。"
+   }
+  },
+  "C2_r1": {
+   "T01": {
+    "good": false,
+    "unchanged": false,
+    "sim": 0.93,
+    "final": "在第11轮中，出现了一个咂嘴的手势，在转录中用“LIPGES_lipsmack”表示。"
+   },
+   "T02": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.75,
+    "final": "一个可能的难点在于需要避免不合理的类别组合。"
+   },
+   "T03": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.61,
+    "final": "掌握搜索引擎与专业数据库的使用方法"
+   },
+   "T04": {
+    "good": false,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "部分关系应使用UML聚合符号描绘"
+   },
+   "T05": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.83,
+    "final": "本地句柄服务本身可以由若干服务器组成。"
+   },
+   "T06": {
+    "good": false,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "编写者（3.1.6）希望通过整份报告（3.1.3）或其中的单页、单张幻灯片或单个屏幕画面传达的重要陈述。"
+   },
+   "T07": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.78,
+    "final": "定义或上下文二者之一应存在"
+   },
+   "T08": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.75,
+    "final": "标注系统质量保证"
+   },
+   "T09": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.95,
+    "final": "直接问题“下一班去乌得勒支的火车什么时候开？”的假设是接收者能够提供这一信息"
+   },
+   "T10": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.98,
+    "final": "行为讨论功能（Action discussion functions）的共同特征在于，其语义内容描述某一行为，该行为可能带有方式或频率等具体说明。"
+   },
+   "T11": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.79,
+    "final": "TCU似乎是一个较为直观和整体性的概念。"
+   },
+   "T12": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.96,
+    "final": "注1：用户可以是特定目标受众（3.2.2）的一部分。"
+   },
+   "T13": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.99,
+    "final": "注1：供应商未列出的功能或应用不属于受支持产品的预期用途，不应在信息产品（3.1.4）中提及。"
+   },
+   "T14": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.88,
+    "final": "这些交流困难可能进一步增加"
+   },
+   "T15": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.71,
+    "final": "专有的大型语言资源"
+   },
+   "T16": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.97,
+    "final": "可以是{/masculine/、/feminine/、/neuter/}的一个子集"
+   },
+   "T17": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在学术著作中，引用用于承认并注明先前著作的贡献。"
+   },
+   "T18": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在土耳其语这样的语言中，某些语素和词缀用于在专门用途语言语境中限定词义。"
+   },
+   "T19": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在这些情况下，句子可能误导读者。尤其要考虑否定词（no／not）的位置。"
+   },
+   "T20": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "此外，只有事件才具有其行动所指向的参与者。"
+   },
+   "T21": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "与收集、描述、处理和表示概念（3.4）及其指称（3.7）有关的工作。"
+   },
+   "T22": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "理想情况下，此类系统能够整合各途径的相关约束，并确保最终设计的一致性。"
+   }
+  },
+  "C2_r2": {
+   "T01": {
+    "good": false,
+    "unchanged": false,
+    "sim": 0.93,
+    "final": "在第11轮中，出现了一个咂嘴的手势，在转录中用“LIPGES_lipsmack”表示。"
+   },
+   "T02": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.63,
+    "final": "一个难点可能在于需要避免荒谬的类别组合。"
+   },
+   "T03": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.88,
+    "final": "知道如何使用搜索引擎与专业数据库"
+   },
+   "T04": {
+    "good": false,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "部分关系应使用UML聚合符号描绘"
+   },
+   "T05": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.94,
+    "final": "本地句柄服务本身可以由多个服务器组成。"
+   },
+   "T06": {
+    "good": false,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "编写者（3.1.6）希望通过整份报告（3.1.3）或其中的单页、单张幻灯片或单个屏幕画面传达的重要陈述。"
+   },
+   "T07": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.5,
+    "final": "应存在定义或上下文二者之一。"
+   },
+   "T08": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.71,
+    "final": "标注系统的质量保证"
+   },
+   "T09": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.95,
+    "final": "直接问题“下一班去乌得勒支的火车什么时候开？”的假设是接收者能够提供这一信息"
+   },
+   "T10": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.98,
+    "final": "行为讨论功能（Action discussion functions）的共同特征在于，其语义内容描述某一行为，该行为可能带有方式或频率等具体说明。"
+   },
+   "T11": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.81,
+    "final": "TCU似乎是一个较为直观和整体性的概念"
+   },
+   "T12": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.96,
+    "final": "注1：用户可以是特定目标受众（3.2.2）的一部分。"
+   },
+   "T13": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.98,
+    "final": "注1：供应商未列出的功能或应用不属于受支持产品的预期用途，且不得在信息产品（3.1.4）中提及。"
+   },
+   "T14": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.92,
+    "final": "这些交流困难可能会进一步增加"
+   },
+   "T15": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.71,
+    "final": "专有的大型语言资源"
+   },
+   "T16": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.97,
+    "final": "可以是{/masculine/、/feminine/、/neuter/}的一个子集"
+   },
+   "T17": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在学术著作中，引用用于承认并注明先前著作的贡献。"
+   },
+   "T18": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在土耳其语这样的语言中，某些语素和词缀用于在专门用途语言语境中限定词义。"
+   },
+   "T19": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在这些情况下，句子可能误导读者。尤其要考虑否定词（no／not）的位置。"
+   },
+   "T20": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "此外，只有事件才具有其行动所指向的参与者。"
+   },
+   "T21": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "与收集、描述、处理和表示概念（3.4）及其指称（3.7）有关的工作。"
+   },
+   "T22": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "理想情况下，此类系统能够整合各途径的相关约束，并确保最终设计的一致性。"
+   }
+  },
+  "D_r1": {
+   "T01": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.84,
+    "final": "在第11轮中出现了一次咂嘴动作，在转录中用“LIPGES_lipsmack”表示。"
+   },
+   "T02": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.75,
+    "final": "一个可能的难点在于需要避免不合理的类别组合。"
+   },
+   "T03": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.81,
+    "final": "了解如何使用搜索引擎和专业数据库"
+   },
+   "T04": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.94,
+    "final": "部分关系宜使用UML聚合符号描绘"
+   },
+   "T05": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.91,
+    "final": "本地句柄服务可由多个服务器组成。"
+   },
+   "T06": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.97,
+    "final": "编写者（3.1.6）希望通过整份报告（3.1.3）或其中的单页、单张幻灯片或单个屏幕画面传达的最主要陈述。"
+   },
+   "T07": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.78,
+    "final": "定义或上下文应至少存在其一"
+   },
+   "T08": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.75,
+    "final": "标注系统质量保证"
+   },
+   "T09": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.95,
+    "final": "直接问题“下一班去乌得勒支的火车什么时候开？”的假设是接收者能够提供这一信息"
+   },
+   "T10": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.99,
+    "final": "行为讨论功能（Action discussion functions）的共同特征在于，其语义内容描述某一行为，该行为可带有方式或频率等具体说明。"
+   },
+   "T11": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.81,
+    "final": "TCU似乎是一个较为直观和整体性的概念"
+   },
+   "T12": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.9,
+    "final": "注1：用户可能属于特定目标受众（3.2.2）的一部分。"
+   },
+   "T13": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.99,
+    "final": "注1：供应商未列出的功能或应用不属于受支持产品的预期用途，不得在信息产品（3.1.4）中提及。"
+   },
+   "T14": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.88,
+    "final": "这些交流困难可能进一步增加"
+   },
+   "T15": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.75,
+    "final": "专有大型语言资源"
+   },
+   "T16": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.97,
+    "final": "可以是{/masculine/、/feminine/、/neuter/}的一个子集"
+   },
+   "T17": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在学术著作中，引用用于承认并注明先前著作的贡献。"
+   },
+   "T18": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在土耳其语这样的语言中，某些语素和词缀用于在专门用途语言语境中限定词义。"
+   },
+   "T19": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在这些情况下，句子可能误导读者。尤其要考虑否定词（no／not）的位置。"
+   },
+   "T20": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "此外，只有事件才具有其行动所指向的参与者。"
+   },
+   "T21": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "与收集、描述、处理和表示概念（3.4）及其指称（3.7）有关的工作。"
+   },
+   "T22": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "理想情况下，此类系统能够整合各途径的相关约束，并确保最终设计的一致性。"
+   }
+  },
+  "D_r2": {
+   "T01": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.95,
+    "final": "在第11轮中，出现了一个咂嘴动作，在转录中用“LIPGES_lipsmack”（咂嘴动作）表示。"
+   },
+   "T02": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.84,
+    "final": "其难点可能在于需要避免不合理的类别组合。"
+   },
+   "T03": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.85,
+    "final": "知道如何使用搜索引擎与专业数据库。"
+   },
+   "T04": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.91,
+    "final": "部分关系宜使用UML聚合符号描绘。"
+   },
+   "T05": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.97,
+    "final": "本地句柄服务本身可由多个服务器组成。"
+   },
+   "T06": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.98,
+    "final": "编写者（3.1.6）希望通过整份报告（3.1.3）或其中的单页、单张幻灯片或单个屏幕画面传达的主要陈述。"
+   },
+   "T07": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.75,
+    "final": "定义或上下文至少应存在其一。"
+   },
+   "T08": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.67,
+    "final": "标注系统的质量保证。"
+   },
+   "T09": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.95,
+    "final": "直接问题“下一班去乌得勒支的火车什么时候开？”的假设是接收者能够提供这一信息"
+   },
+   "T10": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.99,
+    "final": "行为讨论功能（Action discussion functions）的共同特征在于，其语义内容描述某一行为，该行为可带有方式或频率等具体说明。"
+   },
+   "T11": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.79,
+    "final": "TCU似乎是一个较为直观和整体性的概念。"
+   },
+   "T12": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.89,
+    "final": "用户可以是特定目标受众（3.2.2）的一部分。"
+   },
+   "T13": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.98,
+    "final": "注1：供应商未列出的功能或应用不属于受支持产品的预期用途，且不得在信息产品（3.1.4）中提及。"
+   },
+   "T14": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.85,
+    "final": "这些交流困难可能进一步增加。"
+   },
+   "T15": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.56,
+    "final": "专有的大规模语言资源"
+   },
+   "T16": {
+    "good": true,
+    "unchanged": false,
+    "sim": 0.96,
+    "final": "可以是{/masculine/、/feminine/、/neuter/}的一个子集。"
+   },
+   "T17": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在学术著作中，引用用于承认并注明先前著作的贡献。"
+   },
+   "T18": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在土耳其语这样的语言中，某些语素和词缀用于在专门用途语言语境中限定词义。"
+   },
+   "T19": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "在这些情况下，句子可能误导读者。尤其要考虑否定词（no／not）的位置。"
+   },
+   "T20": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "此外，只有事件才具有其行动所指向的参与者。"
+   },
+   "T21": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "与收集、描述、处理和表示概念（3.4）及其指称（3.7）有关的工作。"
+   },
+   "T22": {
+    "good": true,
+    "unchanged": true,
+    "sim": 1.0,
+    "final": "理想情况下，此类系统能够整合各途径的相关约束，并确保最终设计的一致性。"
+   }
+  }
+ }
+}

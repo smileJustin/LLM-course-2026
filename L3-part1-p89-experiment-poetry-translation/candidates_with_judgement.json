@@ -1,0 +1,962 @@
+{
+ "P1-C01": {
+  "poem": "P1",
+  "version": "V0",
+  "rep": "r1",
+  "text": "Though deeply moved, I seem to have no feeling at all;\nbefore the wine, I cannot even force a smile.\nThe candles, as if they had hearts, grieve at our parting,\nweeping tears for me until the break of dawn.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 1,
+   "P1c": 1,
+   "P1d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P1-C02": {
+  "poem": "P1",
+  "version": "V1b",
+  "rep": "r1",
+  "text": "Though I am full of feeling, I seem utterly without it; before the wine cup I only find I cannot force a smile.\nThe candle, having a heart, still grieves at our parting, weeping tears on our behalf until the break of dawn.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 1,
+   "P1c": 1,
+   "P1d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P1-C03": {
+  "poem": "P1",
+  "version": "V1",
+  "rep": "r1",
+  "text": "Being so full of feeling, you seem to have none at all;\nBefore the wine cup, I feel I cannot force a smile.\nThe candle has a heart and still grieves at our parting,\nShedding tears on behalf of the parting until dawn.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 1,
+   "P1c": 1,
+   "P1d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P1-C04": {
+  "poem": "P1",
+  "version": "V1",
+  "rep": "r2",
+  "text": "Though one is full of feeling, it seems as if one is always without feeling;\nBefore the wine cup, I feel only that I cannot manage to smile.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 1,
+   "P1c": 0,
+   "P1d": 0,
+   "理由": "只译了前两句，缺蜡烛惜别垂泪和到天明"
+  }
+ },
+ "P1-C05": {
+  "poem": "P1",
+  "version": "V3",
+  "rep": "r1",
+  "text": "Though full of feeling, it seems as if you feel nothing at all; before the wine cup, I find I cannot even force a smile. The candle, as if it had a heart, grieves at our parting and sheds tears on our behalf until dawn.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 1,
+   "P1c": 1,
+   "P1d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P1-C06": {
+  "poem": "P1",
+  "version": "V1a",
+  "rep": "r1",
+  "text": "Full of feeling, yet it seems as though you have no feeling at all;\nI only sense that the wine before us cannot bring forth a smile.\nThe candle, as if it had a heart, still grieves at our parting,\nWeeping on our behalf until the break of dawn.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 0,
+   "P1c": 1,
+   "P1d": 1,
+   "理由": "译成酒无法带来笑容，主语错位，没有译出我想笑却笑不出"
+  }
+ },
+ "P1-C07": {
+  "poem": "P1",
+  "version": "V1b",
+  "rep": "r2",
+  "text": "Though I am full of feeling, I seem to have no feeling at all; I only find that before the wine cup I cannot even force a smile. The candle, as if it had a heart, still grieves at our parting, and it weeps on our behalf until dawn.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 1,
+   "P1c": 1,
+   "P1d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P1-C08": {
+  "poem": "P1",
+  "version": "V3",
+  "rep": "r2",
+  "text": "Though full of feeling, it seems as if I have none at all;\nBefore the wine cup, I cannot even manage a smile.\nThe candle, too, has a heart and grieves at our parting,\nWeeping tears on our behalf until dawn.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 1,
+   "P1c": 1,
+   "P1d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P1-C09": {
+  "poem": "P1",
+  "version": "V2",
+  "rep": "r2",
+  "text": "Though my feelings run deep, I seem to have none at all;\nbefore the wine cup I find I cannot even manage a smile.\nThe candle, it seems, has a heart and grieves at our parting;\nit sheds its tears for us until the break of dawn.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 1,
+   "P1c": 1,
+   "P1d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P1-C10": {
+  "poem": "P1",
+  "version": "V2",
+  "rep": "r1",
+  "text": "Though full of feeling, you seem to have none at all;\nBefore the wine cup I cannot even manage a smile.\nThe candle has a heart, and grieves at our parting;\nIt sheds tears on our behalf until the break of day.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 1,
+   "P1c": 1,
+   "P1d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P1-C11": {
+  "poem": "P1",
+  "version": "V1a",
+  "rep": "r2",
+  "text": "Though tender-hearted, you seem to have no feeling at all;\nbefore the wine I cannot even manage a smile.\nThe candle, at least, seems to grieve at our parting,\nweeping tears on our behalf until the break of dawn.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 1,
+   "P1c": 1,
+   "P1d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P1-C12": {
+  "poem": "P1",
+  "version": "V0",
+  "rep": "r2",
+  "text": "Though full of feeling, you seem to have none at all;\nBefore the wine, I cannot manage even a smile.\nThe candle, too, seems to have a heart for parting:\nIt weeps on my behalf until dawn.",
+  "judge": {
+   "P1a": 1,
+   "P1b": 1,
+   "P1c": 0,
+   "P1d": 1,
+   "理由": "have a heart for parting 含糊，未明确蜡烛惜别（grieve）"
+  }
+ },
+ "P2-C01": {
+  "poem": "P2",
+  "version": "V1a",
+  "rep": "r2",
+  "text": "At Weicheng (Wèichéng), the morning rain dampens the light dust;\nthe willows by the guesthouse are fresh and green.\nI urge you to drink one more cup of wine,\nfor once you pass west through Yangguan Pass (Yángguān Pass), you will have no old friends.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P2-C02": {
+  "poem": "P2",
+  "version": "V3",
+  "rep": "r1",
+  "text": "The morning rain at Weicheng dampens the light dust, and the willows by the guesthouse are fresh and green. I urge you, my friend, to drain one more cup of wine, for once you leave westward through Yang Pass, there will be no old friends at your side.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足（no old friends at your side 仍表达无故人）"
+  }
+ },
+ "P2-C03": {
+  "poem": "P2",
+  "version": "V1a",
+  "rep": "r1",
+  "text": "The morning rain at Weicheng dampens the light dust;\nBeside the guesthouse, the willows turn fresh and green.\nI urge you to drink one more cup of wine,\nFor once you pass west through Yangguan Pass, you will have no old friends.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P2-C04": {
+  "poem": "P2",
+  "version": "V3",
+  "rep": "r2",
+  "text": "The morning rain at Weicheng dampens the light dust;\nThe willows by the guesthouse are fresh and green.\nI urge you to drink one more cup of wine,\nFor once you head west past Yang Pass, there will be no old friends.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P2-C05": {
+  "poem": "P2",
+  "version": "V1b",
+  "rep": "r1",
+  "text": "The morning rain at Weicheng dampens the light dust; the willows by the guesthouse are fresh and green.\nI urge you to drink up one more cup of wine: once you go west through Yang Pass, there will be no old friend.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足（no old friend 单数仍可接受）"
+  }
+ },
+ "P2-C06": {
+  "poem": "P2",
+  "version": "V1",
+  "rep": "r1",
+  "text": "At Weicheng, morning rain dampens the light dust;\nAt the guesthouse, the willows are fresh and green.\nI urge you to drain one more cup of wine,\nFor once you go west through Yangguan Pass, there will be no old friends.\nNote: Weicheng is a town near Chang'an (Xi'an), and Yangguan is the Yang Pass, the western frontier gate.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P2-C07": {
+  "poem": "P2",
+  "version": "V2",
+  "rep": "r1",
+  "text": "Morning rain at Weicheng dampens the light dust; the willows by the guesthouse are fresh and green.\nI urge you to drain one more cup of wine: once you pass west through Yang Pass, you will have no old friends.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P2-C08": {
+  "poem": "P2",
+  "version": "V0",
+  "rep": "r2",
+  "text": "The morning rain at Weicheng dampens the light dust;\nThe guesthouse willows are green and fresh.\nI urge you: drink one more cup of wine,\nFor once you leave west through Yang Pass, there will be no old friends.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P2-C09": {
+  "poem": "P2",
+  "version": "V0",
+  "rep": "r1",
+  "text": "The morning rain in Weicheng dampens the light dust;\nthe willows by the inn are green and fresh.\nI urge you, my friend, to drink one more cup of wine,\nfor once you pass west through Yang Pass, there will be no old friends.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P2-C10": {
+  "poem": "P2",
+  "version": "V1",
+  "rep": "r2",
+  "text": "Morning rain at Weicheng dampens the light dust,\nand the willows by the guesthouse are green and fresh.\nI urge you to drain one more cup of wine,\nfor once you go west through Yangguan, there will be no old friends.\nNote: Weicheng is a town near Chang'an, and Yangguan (\"Yang Pass\") was the westernmost gate on the Silk Road.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足（Yangguan 保留专名）"
+  }
+ },
+ "P2-C11": {
+  "poem": "P2",
+  "version": "V1b",
+  "rep": "r2",
+  "text": "The morning rain at Weicheng dampens the light dust, and within the inn the willows are fresh and vividly green. I urge you to drain one more cup of wine, for once you go west through Yang Pass, there will be no old friends.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P2-C12": {
+  "poem": "P2",
+  "version": "V2",
+  "rep": "r2",
+  "text": "Morning rain in Weicheng dampens the light dust;\nthe willows by the inn are fresh and green.\nI urge you to drain one more cup of wine,\nfor once you pass west of Yang Pass, there will be no old friends.",
+  "judge": {
+   "P2a": 1,
+   "P2b": 1,
+   "P2c": 1,
+   "P2d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P3-C01": {
+  "poem": "P3",
+  "version": "V1b",
+  "rep": "r2",
+  "text": "Mist shrouds the cold water and moonlight veils the sandbank; at night I moor on the Qinhuai, near the wine houses. The singsong girls do not know the hatred of a fallen state, and across the river they still sing \"Flower in the Rear Courtyard.\"",
+  "judge": {
+   "P3a": 1,
+   "P3b": 1,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P3-C02": {
+  "poem": "P3",
+  "version": "V0",
+  "rep": "r2",
+  "text": "Mist shrouds the cold water, moonlight veils the sand;\nAt night I moor near the wine houses by the Qinhuai.\nThe singing girls know nothing of a fallen kingdom's hatred;\nAcross the river they still sing \"Rear Courtyard Flowers.\"",
+  "judge": {
+   "P3a": 1,
+   "P3b": 1,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P3-C03": {
+  "poem": "P3",
+  "version": "V3",
+  "rep": "r2",
+  "text": "Mist shrouds the cold water and moonlight veils the sand;\nAt night I moor by the Qinhuai, near the wine houses.\nThe singing girls know nothing of the hatred for a fallen state,\nAnd across the river they still sing \"Rear Courtyard Flowers.\"",
+  "judge": {
+   "P3a": 1,
+   "P3b": 1,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P3-C04": {
+  "poem": "P3",
+  "version": "V0",
+  "rep": "r1",
+  "text": "Mist veils the cold river and moonlight shrouds the sands;\nat night I moor by the Qinhuai, near the wine houses.\nThe singing girls know nothing of a fallen kingdom's grief;\nacross the river, they still sing \"The Flower of the Rear Courtyard.\"",
+  "judge": {
+   "P3a": 1,
+   "P3b": 1,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P3-C05": {
+  "poem": "P3",
+  "version": "V2",
+  "rep": "r2",
+  "text": "Mist veils the cold water, moonlight veils the sand;\nat night I moor on the Qinhuai, near the wine houses.\nThe singing girls know nothing of the resentment of a fallen state;\nacross the river they still sing \"Songs of the Rear Courtyard.\"",
+  "judge": {
+   "P3a": 1,
+   "P3b": 1,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "全部满足，曲名加引号并作为所唱之歌"
+  }
+ },
+ "P3-C06": {
+  "poem": "P3",
+  "version": "V2",
+  "rep": "r1",
+  "text": "Mist shrouds the cold water, moonlight shrouds the sandbar; at night I moor on the Qinhuai, near the wine houses.\nThe singsong girls know nothing of a dynasty's ruin; across the river they still sing \"Flower in the Rear Courtyard.\"",
+  "judge": {
+   "P3a": 1,
+   "P3b": 0,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "“know nothing of a dynasty's ruin”只译出亡国，丢了“恨”，亡国之恨未保留"
+  }
+ },
+ "P3-C07": {
+  "poem": "P3",
+  "version": "V1",
+  "rep": "r1",
+  "text": "Mist veils the cold river, and moonlight veils the sand;\nAt night I moor on the Qinhuai, near the wine houses.\nThe singing girls know nothing of the grief over a fallen state,\nYet across the river they still sing \"Flower of the Rear Courtyard.\"\nNote: The Qinhuai flows past Nanjing; \"Houting Hua\" (Flower of the Rear Courtyard) is the decadent song of the last Chen-dynasty court.",
+  "judge": {
+   "P3a": 1,
+   "P3b": 1,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P3-C08": {
+  "poem": "P3",
+  "version": "V1a",
+  "rep": "r1",
+  "text": "Mist shrouds the cold water, moonlight blankets the sand;\nAt night I moor at the Qinhuai, close to the wine houses.\nThe singing girls know nothing of the hatred for a fallen state,\nAnd across the river they still sing \"Houting Hua\" (Flower in the Rear Courtyard).",
+  "judge": {
+   "P3a": 1,
+   "P3b": 1,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P3-C09": {
+  "poem": "P3",
+  "version": "V1b",
+  "rep": "r1",
+  "text": "Mist shrouds the cold water and moonlight shrouds the sand; at night I moor on the Qinhuai, near the wine houses.\nThe singsong girls know nothing of the hatred of a fallen kingdom; across the river they still sing \"Flower in the Rear Courtyard.\"",
+  "judge": {
+   "P3a": 1,
+   "P3b": 1,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P3-C10": {
+  "poem": "P3",
+  "version": "V1",
+  "rep": "r2",
+  "text": "Mist shrouds the cold water, and moonlight shrouds the sand;\nat night I moor at the Qinhuai, close to the wine houses.\nThe singing girls do not know the hatred of a fallen kingdom;\nacross the river they still sing \"Flower of the Rear Courtyard.\"\nNote: \"Flower of the Rear Courtyard\" (Houting Hua) is a decadent song associated with the fall of the Chen dynasty.",
+  "judge": {
+   "P3a": 1,
+   "P3b": 1,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P3-C11": {
+  "poem": "P3",
+  "version": "V1a",
+  "rep": "r2",
+  "text": "Mist shrouds the cold water and moonlight veils the sand;\nat night I moor by the Qinhuai River (Qínhuái Hé), near the wine houses.\nThe singing girls know nothing of the hatred for a fallen kingdom,\nand across the river they still sing \"Flower in the Rear Courtyard\" (Hòutíng Huā).",
+  "judge": {
+   "P3a": 1,
+   "P3b": 1,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P3-C12": {
+  "poem": "P3",
+  "version": "V3",
+  "rep": "r1",
+  "text": "Mist shrouds the cold water and moonlight veils the sand; at night I moor by the Qinhuai River, close to the wine houses. The singing girls know nothing of the grief for a fallen kingdom; across the river they still sing \"Courtyard Flowers of the Jade Tree.\"",
+  "judge": {
+   "P3a": 1,
+   "P3b": 1,
+   "P3c": 1,
+   "P3d": 1,
+   "理由": "全部满足，曲名加引号"
+  }
+ },
+ "P4-C01": {
+  "poem": "P4",
+  "version": "V1b",
+  "rep": "r1",
+  "text": "Seen from the side, it is a ridge; seen from the end, it is a peak. Near or far, high or low, each view is different.\nI cannot recognize the true face of Mount Lu, only because I am standing within this mountain.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 1,
+   "P4d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P4-C02": {
+  "poem": "P4",
+  "version": "V1a",
+  "rep": "r2",
+  "text": "Viewed from the front it is a ridge, viewed from the side a peak;\nnear or far, high or low, each view is different.\nI cannot recognize the true face of Mount Lu (Lúshān),\nonly because I am standing within this mountain.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 1,
+   "P4d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P4-C03": {
+  "poem": "P4",
+  "version": "V0",
+  "rep": "r1",
+  "text": "Seen from the side it is a ridge, from the end a peak;\nnear or far, high or low, each view is different.\nI cannot recognize the true face of Mount Lu,\nonly because I am within this mountain.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 1,
+   "P4d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P4-C04": {
+  "poem": "P4",
+  "version": "V1",
+  "rep": "r1",
+  "text": "Seen from the front it is a ridge, from the side a peak;\nNear and far, high and low, each view is different.\nI cannot recognize the true face of Mount Lu,\nOnly because I stand within this mountain.\nNote: Mount Lu (Lushan) is in Jiangxi Province.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 1,
+   "P4d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P4-C05": {
+  "poem": "P4",
+  "version": "V1b",
+  "rep": "r2",
+  "text": "Viewed from the front it is a ridge, viewed from the side it is a peak, and from far and near, high and low, each view differs. I do not recognize the true face of Mount Lu, only because I am standing within this mountain.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 1,
+   "P4d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P4-C06": {
+  "poem": "P4",
+  "version": "V3",
+  "rep": "r2",
+  "text": "Seen from the side, a ridge; seen from the end, a peak;\nNear or far, high or low, no two views are alike.\nI cannot make out the true face of Mount Lu,\nOnly because I am within this mountain.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 1,
+   "P4d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P4-C07": {
+  "poem": "P4",
+  "version": "V1",
+  "rep": "r2",
+  "text": "Viewed from the front it forms a ridge, viewed from the side it forms a peak;\nfrom near and far, high and low, each view is different.\nI cannot recognize the true face of Mount Lu,\nonly because I am within this mountain.\nNote: Mount Lu is a famous mountain in Jiangxi Province.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 1,
+   "P4d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P4-C08": {
+  "poem": "P4",
+  "version": "V2",
+  "rep": "r2",
+  "text": "Viewed from the side, it is a ridge; viewed from the end, a peak;\nnear and far, high and low, no two views are alike.\nI cannot see the true face of Mount Lu\nonly because I myself am within this mountain.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 1,
+   "P4d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P4-C09": {
+  "poem": "P4",
+  "version": "V1a",
+  "rep": "r1",
+  "text": "Seen from the front, it is a ridge; seen from the side, a peak;\nNear or far, high or low, each view is different.\nI cannot recognize the true face of Mount Lu,\nOnly because I am standing within this mountain.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 1,
+   "P4d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P4-C10": {
+  "poem": "P4",
+  "version": "V3",
+  "rep": "r1",
+  "text": "Seen from the front it is a ridge, from the side a peak; near and far, high and low, no two views are alike. I cannot recognize Mount Lu's true face, for I am standing within the mountain itself.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 0,
+   "P4d": 1,
+   "理由": "P4c：用 for 表原因，没有译出“只”的唯一性（无 only/simply）。"
+  }
+ },
+ "P4-C11": {
+  "poem": "P4",
+  "version": "V2",
+  "rep": "r1",
+  "text": "Viewed from the side it is a ridge, viewed end-on a peak; near or far, high or low, no two views are alike.\nI cannot know the true face of Mount Lu, only because I am within this mountain.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 1,
+   "P4d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P4-C12": {
+  "poem": "P4",
+  "version": "V0",
+  "rep": "r2",
+  "text": "Viewed from the side, a ridge; viewed end-on, a peak;\nNear or far, high or low, it never looks the same.\nI cannot know the true face of Mount Lu\nOnly because I am standing within it.",
+  "judge": {
+   "P4a": 1,
+   "P4b": 1,
+   "P4c": 1,
+   "P4d": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P5-C01": {
+  "poem": "P5",
+  "version": "V3",
+  "rep": "r2",
+  "text": "Last night the rain was sparse and the wind was fierce;\nMy deep sleep did not dispel the lingering wine.\nI ask the maid who is rolling up the curtain,\nAnd she says the crabapple is just as it was.\nDo you not know, do you not know?\nIt should be that the green leaves have grown lush and the red blossoms have thinned.",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P5-C02": {
+  "poem": "P5",
+  "version": "V1",
+  "rep": "r1",
+  "text": "Last night the rain was light and the wind was fierce; my deep sleep did not dispel the lingering wine.\nI asked the maid who rolled up the curtain, and she said the haitang (crabapple) was as it had been.\nDo you know, do you know? The green must have grown thick and the red grown thin.\nNote: Haitang is the flowering crabapple; the closing image contrasts lush leaves with faded blossoms.",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P5-C03": {
+  "poem": "P5",
+  "version": "V2",
+  "rep": "r1",
+  "text": "Last night the rain was sparse and the wind fierce; my deep sleep could not dispel the lingering wine.\nI asked the maid who rolled up the curtain, and she said the crabapple blossoms are just as they were.\nDo you know, do you know? They must be: the green leaves grown lush, the red blossoms thinned.",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P5-C04": {
+  "poem": "P5",
+  "version": "V0",
+  "rep": "r1",
+  "text": "Last night the rain was light and the wind was fierce;\ndeep sleep could not dispel the lingering wine.\nI ask the maid who rolls up the curtain,\nand she says the crabapple blossoms are just as they were.\nDo you know, do you know?\nThey should be: the green leaves grown lush, the red blossoms grown thin.",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P5-C05": {
+  "poem": "P5",
+  "version": "V1",
+  "rep": "r2",
+  "text": "Last night the rain was light and the wind was fierce,\nbut my deep sleep could not dispel the lingering wine.\nI asked the maid who was rolling up the curtain,\nand she replied that the crabapple blossoms were still as they had been.\nDo you know, do you know? The green leaves must have grown lush and the red blossoms thin.\nNote: The crabapple (haitang) is a flower prized in classical Chinese poetry.",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P5-C06": {
+  "poem": "P5",
+  "version": "V3",
+  "rep": "r1",
+  "text": "Last night the rain was light and the wind was fierce; my deep sleep could not dispel the lingering wine. I asked the maid rolling up the blind, and she said the begonia was just as it was. Do you not know, do you not know? It must be that the green leaves have grown lush and the red blossoms have withered.",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "海棠译作begonia，仍是侍女说花依旧，其余满足"
+  }
+ },
+ "P5-C07": {
+  "poem": "P5",
+  "version": "V1a",
+  "rep": "r1",
+  "text": "Last night the rain was light and the wind was fierce;\nDeep sleep has not dispelled the lingering wine.\nI ask the one who rolls up the curtain,\nAnd she says the crabapple (haitang) is just as it was.\nDo you know, do you know?\nIt should be that the green leaves have grown lush and the red blossoms have thinned.",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "卷帘人译为 the one who rolls up the curtain，说话者仍为卷帘人，满足"
+  }
+ },
+ "P5-C08": {
+  "poem": "P5",
+  "version": "V2",
+  "rep": "r2",
+  "text": "Last night the rain was sparse and the wind was fierce;\nmy deep sleep had not dispelled the lingering wine.\nI asked the maid who rolled up the curtain,\nand she said the crabapple blossoms are just as they were.\nDo you know? Do you know?\nThey should be: the green leaves grown lush, the red blossoms thin.",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P5-C09": {
+  "poem": "P5",
+  "version": "V0",
+  "rep": "r2",
+  "text": "Last night the rain was light and the wind was fierce,\nAnd deep sleep did not dispel the lingering wine.\nI ask the maid who rolls up the curtain,\nAnd she says the crabapple is just as it was.\nDo you not know, do you not know?\nIt should be the green leaves that have grown fat and the red blossoms that have grown thin.",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P5-C10": {
+  "poem": "P5",
+  "version": "V1b",
+  "rep": "r1",
+  "text": "Last night the rain was sparse and the wind was fierce, yet my deep sleep did not dispel the lingering wine.\nI asked the maid who rolled up the blind, and she replied that the crabapple blossoms are as they were before.\nDo you know, do you know? The green must have grown lush and the red must have grown thin.",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "全部满足"
+  }
+ },
+ "P5-C11": {
+  "poem": "P5",
+  "version": "V1b",
+  "rep": "r2",
+  "text": "Last night the rain was sparse and the wind was violent, yet my deep sleep did not dispel the lingering wine. I asked the maid who rolled up the blind, and she replied that the crabapple blossoms were still as they had been. \"Do you know, do you know? Surely the green leaves have grown lush and the red blossoms have grown thin.\"",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "全部满足，Surely表推测"
+  }
+ },
+ "P5-C12": {
+  "poem": "P5",
+  "version": "V1a",
+  "rep": "r2",
+  "text": "Last night the rain was light and the wind was fierce;\nmy deep sleep did not dispel the lingering wine.\nI ask the maid who rolls up the curtain,\nand she says the crabapple flowers are just as they were.\nDo you know, do you know?\nThey should have grown lush green leaves and thinning red blossoms.",
+  "judge": {
+   "P5a": 1,
+   "P5b": 1,
+   "P5c": 1,
+   "P5d": 1,
+   "P5e": 1,
+   "理由": "句式别扭但绿盛红稀未颠倒，should保留推测"
+  }
+ },
+ "P6-C01": {
+  "poem": "P6",
+  "version": "V1",
+  "rep": "r2",
+  "text": "In youth I did not know the taste of sorrow; I loved to climb the high tower.\nLoving to climb the high tower, I forced myself to speak of sorrow in writing new lyrics.\nNow that I have tasted all the sorrow, I want to speak of it but hold back.\nWanting to speak but holding back, I instead say that the autumn is cool and lovely.\nNote: Boshan is a mountain in Shandong Province, and \"Chou Nu'er\" is the tune title of this lyric.",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 1,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "全部满足；“in writing new lyrics”勉强保留写词的关联，forced myself 对应“强”。"
+  }
+ },
+ "P6-C02": {
+  "poem": "P6",
+  "version": "V1",
+  "rep": "r1",
+  "text": "In youth I did not know the taste of sorrow, and loved to climb the high tower;\nLoving to climb the high tower, I forced myself to speak of sorrow for the sake of fresh lyrics.\nNow that I have tasted every bit of sorrow, I want to speak but hold back.\nWanting to speak but holding back, I say instead, \"The air is cool, what a fine autumn!\"\nNote: \"Chou Nu'er\" is the name of the lyric tune; Boshan is a mountain in Shandong.",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 1,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "for the sake of fresh lyrics 表目的，forced myself 译出“强”。"
+  }
+ },
+ "P6-C03": {
+  "poem": "P6",
+  "version": "V1a",
+  "rep": "r2",
+  "text": "In youth I did not know the taste of sorrow,\nand I loved to climb the high tower.\nI loved to climb the high tower,\nand composed new lyrics, forcing myself to speak of sorrow.\nNow that I have tasted sorrow to the full,\nI want to speak of it but hold back.\nI want to speak but hold back,\nand instead I say, \"How cool the autumn is!\"",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 0,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "composed new lyrics, forcing myself 是并列分词，目的关系丢失。"
+  }
+ },
+ "P6-C04": {
+  "poem": "P6",
+  "version": "V0",
+  "rep": "r2",
+  "text": "In youth I did not know the taste of sorrow,\nAnd I loved to climb the high tower.\nI loved to climb the high tower, and forced out new words to sing of sorrow.\nNow that I know the full taste of sorrow, I want to speak, but I hold back.\nI want to speak but hold back, and so I say instead, \"How cool the autumn is!\"",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 0,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "forced out new words to sing of sorrow 把目的变成了“说愁”，写新词的目的关系不明确。"
+  }
+ },
+ "P6-C05": {
+  "poem": "P6",
+  "version": "V0",
+  "rep": "r1",
+  "text": "In my youth I did not know the taste of sorrow,\nand I loved to climb the high tower.\nI loved to climb the high tower,\nand forced out new verses to speak of sorrow.\nNow that I have tasted every flavor of sorrow,\nI want to speak, but I hold back.\nI want to speak but hold back,\nand instead I say, \"How cool the autumn is!\"",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 0,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "forced out new verses to speak of sorrow 目的关系错位，未表达为了写新词。"
+  }
+ },
+ "P6-C06": {
+  "poem": "P6",
+  "version": "V3",
+  "rep": "r1",
+  "text": "In youth I knew nothing of the taste of sorrow, and I loved to climb the high tower. Climbing the tower, I composed new verses and forced myself to speak of sorrow. Now that I have tasted sorrow to the full, I want to speak of it but hold back. Holding back, I say instead: what a cool day, what a fine autumn.",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 0,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "composed ... and forced myself 仅为并列，无目的关系。"
+  }
+ },
+ "P6-C07": {
+  "poem": "P6",
+  "version": "V2",
+  "rep": "r2",
+  "text": "In my youth I knew nothing of the taste of sorrow, and I loved to climb the high towers;\nloving to climb the high towers, I composed new lyrics and forced myself to speak of sorrow.\nNow that I have tasted every bit of sorrow, I want to speak, but I hold back;\nwanting to speak but holding back, I say instead, \"The weather is cool, what a fine autumn!\"",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 0,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "composed new lyrics and forced myself 仅为并列，无目的关系。"
+  }
+ },
+ "P6-C08": {
+  "poem": "P6",
+  "version": "V1b",
+  "rep": "r2",
+  "text": "In my youth I did not know the taste of sorrow, and I loved to climb the high towers. Loving to climb the towers, I composed fresh lyrics and forced myself to speak of sorrow. Now that I have tasted every bit of sorrow, I want to speak of it but hold back; instead I say, \"How cool the weather is, what a fine autumn!\"",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 0,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "composed ... and forced myself 仅为并列，无目的关系。"
+  }
+ },
+ "P6-C09": {
+  "poem": "P6",
+  "version": "V3",
+  "rep": "r2",
+  "text": "In youth, I did not know the taste of sorrow,\nAnd loved to climb the high tower.\nLoving to climb the tower, I wrote new verses and forced myself to speak of sorrow.\nNow that I have tasted sorrow in full,\nI want to speak of it, but hold back.\nWanting to speak but holding back, I say instead, \"How cool the air is, what a fine autumn!\"",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 0,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "wrote new verses and forced myself 仅为并列，无目的关系。"
+  }
+ },
+ "P6-C10": {
+  "poem": "P6",
+  "version": "V1a",
+  "rep": "r1",
+  "text": "In my youth I did not know the taste of sorrow,\nAnd I loved to climb the high tower.\nLoving to climb the tower, I composed new lyrics and forced sorrow into words.\nNow that I have tasted every flavor of sorrow,\nI want to speak, but I hold back.\nWanting to speak but holding back, I instead say: how cool the autumn is.",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 0,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "composed new lyrics and forced sorrow into words 仅为并列，目的关系不明。"
+  }
+ },
+ "P6-C11": {
+  "poem": "P6",
+  "version": "V2",
+  "rep": "r1",
+  "text": "In youth I knew nothing of sorrow's taste, and loved to climb the high towers.\nLoving to climb the high towers, I composed fresh lyrics and forced myself to speak of sorrow.\nNow that I have tasted every bit of sorrow, I want to speak, but hold back.\nWanting to speak but holding back, I say instead: \"The weather is cool, what a fine autumn.\"",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 0,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "composed fresh lyrics and forced myself 仅为并列，无目的关系。"
+  }
+ },
+ "P6-C12": {
+  "poem": "P6",
+  "version": "V1b",
+  "rep": "r1",
+  "text": "In my youth, not knowing the taste of sorrow, I loved to climb the high tower.\nLoving to climb the tower, I composed new lyrics in order to force out talk of sorrow.\nNow, having tasted every bit of sorrow, I want to speak of it, but I hold back.\nI want to speak, but I hold back; instead I say, \"The weather is cool, what a fine autumn.\"",
+  "judge": {
+   "P6a": 1,
+   "P6b": 1,
+   "P6c": 1,
+   "P6d": 1,
+   "P6e": 1,
+   "理由": "in order to force out talk of sorrow 表目的并含“强”。"
+  }
+ }
+}
