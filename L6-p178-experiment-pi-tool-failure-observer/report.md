@@ -4,12 +4,11 @@
 
 学号:2601210358
 
-对应课件：L6 第 178–194 页小组作业。代码包位置：`LLM-course-2026/L6-p178-experiment-pi-tool-failure-observer/`（下文路径不带前缀时都相对这个文件夹）。
-
 > **小组分工:本小组只有李俊辰2601210358一人**
 
+地址:https://github.com/smileJustin/LLM-course-2026/tree/master/L6-p178-experiment-pi-tool-failure-observer
 
-
+对应课件：L6 第 178–194 页小组作业。代码包位置：`LLM-course-2026/L6-p178-experiment-pi-tool-failure-observer/`（下文路径不带前缀时都相对这个文件夹）。
 
 
 ## 1 任务与验收条件
@@ -41,8 +40,6 @@
 | 实验分支 | 固定提交之上的三个本地提交，以 `patch/0001`–`0003` 三个补丁文件交付 |
 
 **替身的位置。** 被替换的只有两处：产品入口（测试直接调用 `agentLoop()`，不经过命令行）和模型（`streamFn` 返回固定回复）。循环、参数准备、校验、钩子、工具执行、事件发出和结果消息的构造，运行的都是 Pi 的真实代码。因此本报告的结论只覆盖 `packages/agent` 这一层的代码路径，不覆盖终端界面、会话文件落盘和真实模型的行为。
-
-**一条环境限制。** `packages/agent/test/agent.test.ts` 在云端无法加载，原因是缺少生成的模型目录数据，生成脚本要访问 models.dev，被云端网络策略拒绝。这个失败在未打补丁的固定提交上同样出现，证据是 `trace/env-agent-test-missing-model-data.log`。回归范围因此限定为 `agent-loop.test.ts`、`agent-tool-typebox.test.ts` 和本作业用例。
 
 ## 3 调用路径
 
