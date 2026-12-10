@@ -1,0 +1,105 @@
+
+> @earendil-works/pi-agent-core@1.6.0 test
+> vitest --run test/course/tool-failure-observer.test.ts
+
+
+ RUN  v4.1.12 /home/user/work/pi/packages/agent
+
+·xx·x·xx
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/course/tool-failure-observer.test.ts > course: tool failure path > fault: a missing required argument is rejected before the tool runs
+AssertionError: expected [ 'system', 'user', 'assistant', …(1) ] to deeply equal [ 'user', 'assistant', 'toolResult' ]
+
+- Expected
++ Received
+
+  [
++   "system",
+    "user",
+    "assistant",
+    "toolResult",
+  ]
+
+ ❯ test/course/tool-failure-observer.test.ts:248:51
+    246|   // The loop keeps going: the model is asked again and sees the error…
+    247|   expect(run.modelRequests).toHaveLength(2);
+    248|   expect(run.modelRequests[1].map((m) => m.role)).toEqual(["user", "as…
+       |                                                   ^
+    249|  });
+    250|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  test/course/tool-failure-observer.test.ts > course: tool failure path > observer: records the validation failure under its tool call id
+AssertionError: expected [] to have a length of 1 but got +0
+
+- Expected
++ Received
+
+- 1
++ 0
+
+ ❯ test/course/tool-failure-observer.test.ts:254:32
+    252|   const run = await runScenario(SCENARIOS.missingRequired);
+    253|
+    254|   expect(run.observer.records).toHaveLength(1);
+       |                                ^
+    255|   expect(run.observer.failureFor(TOOL_CALL_ID)).toMatchObject({
+    256|    toolCallId: TOOL_CALL_ID,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  test/course/tool-failure-observer.test.ts > course: tool failure path > neighbor: 'unknown-tool' fails and the observer records it
+ FAIL  test/course/tool-failure-observer.test.ts > course: tool failure path > neighbor: 'blocked-by-hook' fails and the observer records it
+AssertionError: expected [] to have a length of 1 but got +0
+
+- Expected
++ Received
+
+- 1
++ 0
+
+ ❯ test/course/tool-failure-observer.test.ts:287:32
+    285|   expect(run.afterHookCalls).toBe(afterHookCalls);
+    286|   expect(toolEnd(run)).toMatchObject({ toolCallId: TOOL_CALL_ID, isErr…
+    287|   expect(run.observer.records).toHaveLength(1);
+       |                                ^
+    288|   const failure = run.observer.failureFor(TOOL_CALL_ID);
+    289|   expect(failure).toMatchObject({ isError: true, executed: executeCoun…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  test/course/tool-failure-observer.test.ts > course: tool failure path > neighbor: a wrong-typed argument (number for string)
+AssertionError: expected [ { value: '123' } ] to have a length of +0 but got 1
+
+- Expected
++ Received
+
+- 0
++ 1
+
+ ❯ test/course/tool-failure-observer.test.ts:297:27
+    295|
+    296|   // Prediction P2: rejected by validation, tool not executed.
+    297|   expect(run.executeArgs).toHaveLength(0);
+       |                           ^
+    298|   expect(toolEnd(run)).toMatchObject({ toolCallId: TOOL_CALL_ID, isErr…
+    299|  });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  5 failed | 3 passed (8)
+   Start at  10:31:26
+   Duration  535ms (transform 307ms, setup 0ms, import 385ms, tests 21ms, environment 0ms)
+
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path /home/user/work/pi/packages/agent
+npm error workspace @earendil-works/pi-agent-core@1.6.0
+npm error location /home/user/work/pi/packages/agent
+npm error command failed
+npm error command sh -c vitest --run test/course/tool-failure-observer.test.ts

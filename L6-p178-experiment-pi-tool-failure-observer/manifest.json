@@ -1,0 +1,39 @@
+{
+  "mainProject": {
+    "name": "Pi coding agent",
+    "repo": "https://github.com/earendil-works/pi",
+    "tag": "v1.6.0",
+    "commit": "faac585884ae2c013a6b1400f3e9e77f10b34bac",
+    "license": "MIT",
+    "package": "@earendil-works/pi-agent-core 1.6.0 (packages/agent)"
+  },
+  "experimentBranchCommits": {
+    "note": "本地提交，未推送到任何远端；用 patch/ 下三个补丁可在固定提交上重建",
+    "0001 夹具+测试+观测器v1（含最初预测）": "10c97e528a76df5151d59b86185374f1649ac9c2",
+    "0002 修正两处预测": "44cf24a109dd791c841a0267a823b6232ac1ec67",
+    "0003 最小补丁（观测器v2）": "93379c65bb69496302da9f1d351bbdd69c853f1f"
+  },
+  "environment": {
+    "os": "Ubuntu 24.04 LTS (Linux x86_64, 云端容器)",
+    "node": "v22.23.5",
+    "npm": "10.9.9",
+    "testRunner": "vitest 4.1.12",
+    "install": "npm ci --ignore-scripts"
+  },
+  "model": {
+    "kind": "替身模型（测试内固定的 streamFn）",
+    "realModelCalls": 0,
+    "apiKeys": "不需要",
+    "cost": 0
+  },
+  "staticReadOnly": [
+    { "name": "OpenClaw", "repo": "https://github.com/openclaw/openclaw", "tag": "v2026.11.7", "commit": "e31bbf056de321127988ec5c1a36ff1b59297de0", "ran": false },
+    { "name": "DeepSeek Harness", "repo": "https://github.com/deepseek-ai/deepseek-harness", "tag": "dsh-v0.2.3-alpha.2", "commit": "4b399c39a6d1479cd84ca591b4d7c88e24d38a96", "ran": false },
+    { "name": "Claude Code 源码深度分析（Wang Yanshu）", "repo": "https://github.com/catyans/claude-code-source-analysis", "commit": "80caeac20d00885688cda5b953310da579ac37cb", "scope": "CLI v2.1.88 历史快照的第三方分析", "ran": false },
+    { "name": "Claude Code 官方文档 Hooks reference", "url": "https://code.claude.com/docs/en/hooks.md", "sha256OfFetchedCopy": "5a6948cbc4d050c49231caf3850fd893ed193248ece497e5e1857f30bbfe0e03", "scope": "现行公开行为，不对应 v2.1.88", "ran": false }
+  ],
+  "knownEnvironmentLimits": [
+    "packages/agent/test/agent.test.ts 在云端无法加载：缺少生成的模型目录数据 packages/ai/src/providers/data/*.json，生成脚本需要访问 models.dev，云端网络策略拒绝（代理返回 403）。该失败在未打补丁的固定提交上同样出现，证据见 trace/env-agent-test-missing-model-data.log。回归范围因此限定为 agent-loop.test.ts、agent-tool-typebox.test.ts 和本作业用例。",
+    "未在 Windows 上运行过。"
+  ]
+}

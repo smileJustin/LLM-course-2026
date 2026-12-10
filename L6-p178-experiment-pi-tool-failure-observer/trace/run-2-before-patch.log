@@ -1,0 +1,85 @@
+
+> @earendil-works/pi-agent-core@1.6.0 test
+> vitest --run test/course/tool-failure-observer.test.ts
+
+
+ RUN  v4.1.12 /home/user/work/pi/packages/agent
+
+··x·x·x·x
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/course/tool-failure-observer.test.ts > course: tool failure path > observer: records the validation failure under its tool call id
+AssertionError: expected [] to have a length of 1 but got +0
+
+- Expected
++ Received
+
+- 1
++ 0
+
+ ❯ test/course/tool-failure-observer.test.ts:259:32
+    257|   const run = await runScenario(SCENARIOS.missingRequired);
+    258|
+    259|   expect(run.observer.records).toHaveLength(1);
+       |                                ^
+    260|   expect(run.observer.failureFor(TOOL_CALL_ID)).toMatchObject({
+    261|    toolCallId: TOOL_CALL_ID,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  test/course/tool-failure-observer.test.ts > course: tool failure path > neighbor: 'unknown-tool' fails and the observer records it
+ FAIL  test/course/tool-failure-observer.test.ts > course: tool failure path > neighbor: 'blocked-by-hook' fails and the observer records it
+AssertionError: expected [] to have a length of 1 but got +0
+
+- Expected
++ Received
+
+- 1
++ 0
+
+ ❯ test/course/tool-failure-observer.test.ts:289:33
+    287|    expect(run.afterHookCalls).toBe(afterHookCalls);
+    288|    expect(toolEnd(run)).toMatchObject({ toolCallId: TOOL_CALL_ID, isEr…
+    289|    expect(run.observer.records).toHaveLength(1);
+       |                                 ^
+    290|    const failure = run.observer.failureFor(TOOL_CALL_ID);
+    291|    expect(failure).toMatchObject({ isError: true, executed: executeCou…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  test/course/tool-failure-observer.test.ts > course: tool failure path > neighbor: an uncoercible wrong type (object for string) is rejected and recorded
+AssertionError: expected undefined to match object { isError: true, executed: false }
+
+- Expected:
+{
+  "executed": false,
+  "isError": true,
+}
+
++ Received:
+undefined
+
+ ❯ test/course/tool-failure-observer.test.ts:316:49
+    314|   expect(run.afterHookCalls).toBe(0);
+    315|   expect(toolEnd(run)).toMatchObject({ toolCallId: TOOL_CALL_ID, isErr…
+    316|   expect(run.observer.failureFor(TOOL_CALL_ID)).toMatchObject({ isErro…
+       |                                                 ^
+    317|  });
+    318| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  4 failed | 5 passed (9)
+   Start at  10:32:35
+   Duration  638ms (transform 395ms, setup 0ms, import 485ms, tests 29ms, environment 0ms)
+
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path /home/user/work/pi/packages/agent
+npm error workspace @earendil-works/pi-agent-core@1.6.0
+npm error location /home/user/work/pi/packages/agent
+npm error command failed
+npm error command sh -c vitest --run test/course/tool-failure-observer.test.ts

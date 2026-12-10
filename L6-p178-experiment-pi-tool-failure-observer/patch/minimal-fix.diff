@@ -1,0 +1,65 @@
+diff --git a/packages/agent/test/course/tool-failure-observer.ts b/packages/agent/test/course/tool-failure-observer.ts
+index f86d79c..a17bf9f 100644
+--- a/packages/agent/test/course/tool-failure-observer.ts
++++ b/packages/agent/test/course/tool-failure-observer.ts
+@@ -1,10 +1,12 @@
+ /**
+  * Course exercise: a small observer that counts finished tool calls and their failures.
+  *
+- * Version 1 (observation gap): it only listens on the `afterToolCall` hook, which the loop
+- * calls from `finalizeExecutedToolCall()` after `tool.execute()` returned or threw.
++ * Version 2: it records from the `tool_execution_end` event. The loop emits that event for
++ * every tool call it finalizes, including calls that never reach `tool.execute()` (unknown
++ * tool, argument validation failure, `beforeToolCall` block, abort, truncated message).
++ * Version 1 listened on `afterToolCall`, which only runs after `tool.execute()`.
+  */
+-import type { AfterToolCallContext, AgentEvent, AgentLoopConfig } from "../../src/types.ts";
++import type { AgentEvent, AgentLoopConfig } from "../../src/types.ts";
+ 
+ export interface ToolCallRecord {
+ 	toolCallId: string;
+@@ -21,27 +23,27 @@ function firstText(result: { content?: Array<{ type: string; text?: string }> }
+ 
+ export class ToolFailureObserver {
+ 	readonly records: ToolCallRecord[] = [];
++	private readonly seen = new Set<string>();
+ 
+-	/** Wire the observer into a loop config. Existing hooks keep running. */
++	/** Kept for callers of version 1. The observer no longer needs a hook, so the config is returned as is. */
+ 	install(config: AgentLoopConfig): AgentLoopConfig {
+-		const previous = config.afterToolCall;
+-		return {
+-			...config,
+-			afterToolCall: async (context: AfterToolCallContext, signal?: AbortSignal) => {
+-				this.records.push({
+-					toolCallId: context.toolCall.id,
+-					toolName: context.toolCall.name,
+-					isError: context.isError,
+-					executed: true,
+-					...(context.isError ? { errorText: firstText(context.result) } : {}),
+-				});
+-				return previous?.(context, signal);
+-			},
+-		};
++		return config;
+ 	}
+ 
+-	/** Feed every loop event to the observer. Version 1 ignores events. */
+-	handleEvent(_event: AgentEvent): void {}
++	/** Feed every loop event to the observer. Only `tool_execution_end` is recorded, once per tool call id. */
++	handleEvent(event: AgentEvent): void {
++		if (event.type !== "tool_execution_end") return;
++		if (this.seen.has(event.toolCallId)) return;
++		this.seen.add(event.toolCallId);
++		this.records.push({
++			toolCallId: event.toolCallId,
++			toolName: event.toolName,
++			isError: event.isError,
++			// `durationMs` is only present when `execute()` ran (see AgentEvent in types.ts).
++			executed: event.durationMs !== undefined,
++			...(event.isError ? { errorText: firstText(event.result) } : {}),
++		});
++	}
+ 
+ 	get failures(): ToolCallRecord[] {
+ 		return this.records.filter((record) => record.isError);

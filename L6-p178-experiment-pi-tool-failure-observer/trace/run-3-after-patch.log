@@ -1,0 +1,14 @@
+
+> @earendil-works/pi-agent-core@1.6.0 test
+> vitest --run test/course/tool-failure-observer.test.ts
+
+
+ RUN  v4.1.12 /home/user/work/pi/packages/agent
+
+·········
+
+ Test Files  1 passed (1)
+      Tests  9 passed (9)
+   Start at  10:32:37
+   Duration  551ms (transform 356ms, setup 0ms, import 442ms, tests 21ms, environment 0ms)
+

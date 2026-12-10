@@ -1,0 +1,109 @@
+From 44cf24a109dd791c841a0267a823b6232ac1ec67 Mon Sep 17 00:00:00 2001
+From: course <course@example.invalid>
+Date: Wed, 9 Dec 2026 10:31:45 +0000
+Subject: [PATCH 2/3] course: correct two predictions (system message, argument
+ coercion)
+
+---
+ .../test/course/tool-failure-observer.test.ts | 60 ++++++++++++-------
+ 1 file changed, 39 insertions(+), 21 deletions(-)
+
+diff --git a/packages/agent/test/course/tool-failure-observer.test.ts b/packages/agent/test/course/tool-failure-observer.test.ts
+index 2f1ef4e..839e56c 100644
+--- a/packages/agent/test/course/tool-failure-observer.test.ts
++++ b/packages/agent/test/course/tool-failure-observer.test.ts
+@@ -34,7 +34,8 @@ interface Scenario {
+ const SCENARIOS = {
+ 	normal: { name: "normal", toolName: "echo", args: { value: "hello" } },
+ 	missingRequired: { name: "missing-required", toolName: "echo", args: {} },
+-	wrongType: { name: "wrong-type", toolName: "echo", args: { value: 123 } },
++	coercibleType: { name: "coercible-type", toolName: "echo", args: { value: 123 } },
++	uncoercibleType: { name: "uncoercible-type", toolName: "echo", args: { value: { nested: 1 } } },
+ 	unknownTool: { name: "unknown-tool", toolName: "nope", args: { value: "hello" } },
+ 	executeThrows: { name: "execute-throws", toolName: "echo", args: { value: "hello" }, executeThrows: true },
+ 	blocked: { name: "blocked-by-hook", toolName: "echo", args: { value: "hello" }, blockInBeforeHook: true },
+@@ -209,7 +210,9 @@ function toolResultMessage(run: ScenarioRun) {
+ }
+ 
+ function eventTypes(run: ScenarioRun): string[] {
+-	return run.events.map((e) => (e.type === "message_start" || e.type === "message_end" ? `${e.type}:${e.message.role}` : e.type));
++	return run.events.map((e) =>
++		e.type === "message_start" || e.type === "message_end" ? `${e.type}:${e.message.role}` : e.type,
++	);
+ }
+ 
+ describe("course: tool failure path", () => {
+@@ -245,7 +248,9 @@ describe("course: tool failure path", () => {
+ 		expect(JSON.stringify(result.content)).toContain("value");
+ 		// The loop keeps going: the model is asked again and sees the error result.
+ 		expect(run.modelRequests).toHaveLength(2);
+-		expect(run.modelRequests[1].map((m) => m.role)).toEqual(["user", "assistant", "toolResult"]);
++		// First prediction missed the leading system message: declareToolChanges() declares the
++		// tool loadout to the model as a system message before the first request.
++		expect(run.modelRequests[1].map((m) => m.role)).toEqual(["system", "user", "assistant", "toolResult"]);
+ 	});
+ 
+ 	it("observer: records the validation failure under its tool call id", async () => {
+@@ -273,28 +278,41 @@ describe("course: tool failure path", () => {
+ 		{ scenario: SCENARIOS.unknownTool, executeCount: 0, afterHookCalls: 0, errorIncludes: "not found" },
+ 		{ scenario: SCENARIOS.executeThrows, executeCount: 1, afterHookCalls: 1, errorIncludes: "echo exploded" },
+ 		{ scenario: SCENARIOS.blocked, executeCount: 0, afterHookCalls: 0, errorIncludes: "blocked by policy" },
+-	])("neighbor: $scenario.name fails and the observer records it", async ({
+-		scenario,
+-		executeCount,
+-		afterHookCalls,
+-		errorIncludes,
+-	}) => {
+-		const run = await runScenario(scenario);
+-
+-		expect(run.executeArgs).toHaveLength(executeCount);
+-		expect(run.afterHookCalls).toBe(afterHookCalls);
+-		expect(toolEnd(run)).toMatchObject({ toolCallId: TOOL_CALL_ID, isError: true });
+-		expect(run.observer.records).toHaveLength(1);
+-		const failure = run.observer.failureFor(TOOL_CALL_ID);
+-		expect(failure).toMatchObject({ isError: true, executed: executeCount === 1 });
+-		expect(failure?.errorText).toContain(errorIncludes);
++	])(
++		"neighbor: $scenario.name fails and the observer records it",
++		async ({ scenario, executeCount, afterHookCalls, errorIncludes }) => {
++			const run = await runScenario(scenario);
++
++			expect(run.executeArgs).toHaveLength(executeCount);
++			expect(run.afterHookCalls).toBe(afterHookCalls);
++			expect(toolEnd(run)).toMatchObject({ toolCallId: TOOL_CALL_ID, isError: true });
++			expect(run.observer.records).toHaveLength(1);
++			const failure = run.observer.failureFor(TOOL_CALL_ID);
++			expect(failure).toMatchObject({ isError: true, executed: executeCount === 1 });
++			expect(failure?.errorText).toContain(errorIncludes);
++		},
++	);
++
++	it("neighbor: a coercible wrong type (number for string) is coerced and executed", async () => {
++		const run = await runScenario(SCENARIOS.coercibleType);
++
++		// First prediction (rejected) was wrong: validateToolArguments() compiles the schema with
++		// `coerce: true`, so 123 reaches the tool as "123". The transcript keeps the raw 123.
++		expect(run.executeArgs).toEqual([{ value: "123" }]);
++		expect(toolEnd(run)).toMatchObject({ toolCallId: TOOL_CALL_ID, isError: false });
++		const start = run.events.find((e) => e.type === "tool_execution_start");
++		expect(start).toMatchObject({ args: { value: 123 } });
++		expect(run.observer.records).toEqual([
++			{ toolCallId: TOOL_CALL_ID, toolName: "echo", isError: false, executed: true },
++		]);
+ 	});
+ 
+-	it("neighbor: a wrong-typed argument (number for string)", async () => {
+-		const run = await runScenario(SCENARIOS.wrongType);
++	it("neighbor: an uncoercible wrong type (object for string) is rejected and recorded", async () => {
++		const run = await runScenario(SCENARIOS.uncoercibleType);
+ 
+-		// Prediction P2: rejected by validation, tool not executed.
+ 		expect(run.executeArgs).toHaveLength(0);
++		expect(run.afterHookCalls).toBe(0);
+ 		expect(toolEnd(run)).toMatchObject({ toolCallId: TOOL_CALL_ID, isError: true });
++		expect(run.observer.failureFor(TOOL_CALL_ID)).toMatchObject({ isError: true, executed: false });
+ 	});
+ });
+-- 
+2.43.0
+

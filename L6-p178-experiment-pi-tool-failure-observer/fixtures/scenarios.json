@@ -1,0 +1,17 @@
+{
+  "fixture": {
+    "tool": { "name": "echo", "sideEffects": "none", "parameters": { "type": "object", "properties": { "value": { "type": "string" } }, "required": ["value"] } },
+    "userPrompt": "echo something",
+    "mockModel": "第 1 次请求固定返回一条 toolCall（id=tool-1），第 2 次请求返回文本 done",
+    "singleVariable": "只改变 toolCall 块里的 name / arguments，或开关 executeThrows / blockInBeforeHook"
+  },
+  "scenarios": [
+    { "name": "normal", "role": "正常基线", "toolName": "echo", "arguments": { "value": "hello" }, "expected": { "executeCount": 1, "isError": false, "observerRecords": 1 } },
+    { "name": "missing-required", "role": "单变量故障", "toolName": "echo", "arguments": {}, "expected": { "executeCount": 0, "isError": true, "observerRecords": 1, "observerExecuted": false } },
+    { "name": "coercible-type", "role": "相邻边界", "toolName": "echo", "arguments": { "value": 123 }, "expected": { "executeCount": 1, "executeArgs": { "value": "123" }, "isError": false } },
+    { "name": "uncoercible-type", "role": "相邻边界", "toolName": "echo", "arguments": { "value": { "nested": 1 } }, "expected": { "executeCount": 0, "isError": true, "observerRecords": 1 } },
+    { "name": "unknown-tool", "role": "相邻边界", "toolName": "nope", "arguments": { "value": "hello" }, "expected": { "executeCount": 0, "isError": true, "observerRecords": 1 } },
+    { "name": "execute-throws", "role": "相邻反例（补丁前后都应记到）", "toolName": "echo", "arguments": { "value": "hello" }, "executeThrows": true, "expected": { "executeCount": 1, "isError": true, "observerRecords": 1, "observerExecuted": true } },
+    { "name": "blocked-by-hook", "role": "相邻边界", "toolName": "echo", "arguments": { "value": "hello" }, "blockInBeforeHook": true, "expected": { "executeCount": 0, "isError": true, "observerRecords": 1 } }
+  ]
+}

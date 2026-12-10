@@ -1,0 +1,14 @@
+
+> @earendil-works/pi-agent-core@1.6.0 test
+> vitest --run test/agent-loop.test.ts test/agent-tool-typebox.test.ts test/course
+
+
+ RUN  v4.1.12 /home/user/work/pi/packages/agent
+
+··················································
+
+ Test Files  3 passed (3)
+      Tests  50 passed (50)
+   Start at  10:32:38
+   Duration  935ms (transform 819ms, setup 0ms, import 1.03s, tests 375ms, environment 0ms)
+
